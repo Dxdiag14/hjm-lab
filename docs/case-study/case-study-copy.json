@@ -5,68 +5,186 @@
     "excerpt": "I moved my WordPress and Elementor portfolio to a fully static Astro site on Vercel: same design, same URLs, 0 script files and 474 KB instead of 1,143 KB on the home page."
   },
   "widgets": {
-    "ce9dc2c": { "title": "Case study · Astro · WordPress migration" },
-    "72dfcab": { "title": "Moving my WordPress site to static Astro" },
-    "0b44c4e": { "editor": "<p>The U.S. agency I work with moves client sites from WordPress to static Astro sites on Vercel. Before offering to help, I wanted to learn the process on a site I own, so I moved my own portfolio across: every page, image and form, with the same design and the same URLs.</p>" },
-
-    "633169c": { "title_text": "Role", "description_text": "Migration, build and QA" },
-    "6a3ba69": { "title_text": "Timeline", "description_text": "Dec 2026 · practice project" },
-    "29b2c65": { "title_text": "Platform", "description_text": "Astro · Vercel · WordPress REST API · Resend" },
-    "042236e": { "title_text": "Result", "description_text": "20 pages, same design, 0 script files" },
-
-    "6fbff57": { "title_text": "1,143 → 474 KB", "description_text": "Home page weight on mobile" },
-    "bdb9a64": { "title": "53 requests down to 12" },
-    "f70d10f": { "title_text": "36 → 0", "description_text": "JavaScript files on the home page" },
-    "476900f": { "title": "the menu and forms work without them" },
-    "061cbef": { "title_text": "590 → 111 KB", "description_text": "CSS per page" },
-    "e3e12e3": { "title": "unused rules removed page by page" },
-    "94fc7c4": { "title_text": "20 / 20", "description_text": "Old URLs kept" },
-    "241a3f3": { "title": "plus 73 redirects for feeds, IDs and images" },
-    "2756727": { "title_text": "100", "description_text": "Mobile PageSpeed" },
-    "5c538c2": { "title": "LCP 1.2 s to 0.9 s on a case study" },
-
-    "7f8075e": { "title": "The goal" },
-    "ebf728a": { "title": "Learn the agency’s pattern on a site I own" },
-    "5f0fafe": { "editor": "<p>The pattern is simple to describe: export the WordPress content and images into the project, build every page from data with one shared template, ship almost no JavaScript, and host it as plain HTML on Vercel. I wanted to know each step well enough to help our Astro developer, not just watch.</p>" },
-    "dc7e160": { "editor": "<ul><li><strong>Same look.</strong> Visitors shouldn’t be able to tell which version they’re on.</li><li><strong>No WordPress at runtime.</strong> Plain HTML on a CDN, with images optimized when the site is built.</li><li><strong>Keep the SEO.</strong> Every old URL still works, with the same titles, descriptions and schema.</li><li><strong>Forms still work.</strong> Without Contact Form 7, and without needing JavaScript.</li></ul>" },
-    "6f084aa": { "title": "Astro" },
-    "5a247c8": { "title": "Vercel" },
-    "929184e": { "title": "WordPress REST API" },
-    "77ab0b5": { "title": "Elementor" },
-    "70c9566": { "title": "Node.js" },
-    "8c94f39": { "title": "PurgeCSS" },
-    "0fabd2b": { "title": "Resend" },
-    "dc1825e": { "title": "Playwright" },
-
-    "18d006d": { "title": "What I built" },
-    "81037a0": { "title": "One template, every page from data" },
-    "fb1b0ca": { "editor": "<p>A few small Node scripts and one Astro template. The scripts pull everything out of WordPress and turn it into data. The template, GenPage, turns that data back into pages. Adding a page means adding a data file, not writing a new layout.</p>" },
-    "7de1da6": { "editor": "<ul><li><strong>Export.</strong> Pages, Yoast SEO data and all 64 images come out of the WordPress REST API. LiteSpeed Cache bundles the CSS, so the script asks for each page before optimization to get the original stylesheets.</li><li><strong>Convert.</strong> Each Elementor page becomes a tree of containers and widgets that keeps Elementor’s class names, so the original styles still apply without loading Elementor.</li><li><strong>Build.</strong> Astro renders all 20 pages and turns the images into optimized WebP files. PurgeCSS then keeps only the CSS each page uses.</li><li><strong>Forms.</strong> The Contact Form 7 forms now post to a small Vercel Function that emails me through Resend, with hidden spam traps instead of a CAPTCHA.</li></ul>" },
-    "646845a": { "editor": "<p class=\"hjm-shot-cap\" style=\"margin:0;font:400 13px/1.5 'Geist Mono',ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)\">Measured on Dec 17, 2026. Scores from PageSpeed Insights, weight and requests from Chrome on a phone-sized screen.</p>" },
-
-    "bae4663": { "title": "How it works" },
-    "69d6fe0": { "title": "Export once, then WordPress steps aside" },
-    "acd8c75": { "editor": "<p>The whole migration runs as one command: export from WordPress, convert the pages to data, write the redirects, build the site and check it. Vercel then serves plain HTML from its edge network, and a full build takes under 30 seconds.</p>" },
-    "4047c33": { "editor": "<ul><li><strong>Scripts replaced with CSS.</strong> The full-screen mobile menu used to be built by a script on click. Now it’s built ahead of time and opens with a hidden checkbox.</li><li><strong>Redirects for everything WordPress made.</strong> Old ?page_id links, feeds, category pages, Yoast sitemaps and resized image URLs all point to the right place.</li><li><strong>Checked before it ships.</strong> A checker opens every page, follows every link and image, and flags anything that still points at WordPress.</li></ul>" },
-
-    "ab87e5a": { "title": "What went wrong, and how I fixed it" },
-    "8891974": { "title_text": "The real CSS was hidden", "description_text": "LiteSpeed Cache serves one bundled stylesheet per page. Asking for each page with ?LSCWP_CTRL=before_optm returned the original files, so I could copy them one by one." },
-    "e60397d": { "title_text": "Two sections only existed in JavaScript", "description_text": "The FAQ and the About story were printed after the footer, then moved into place by a script. The build now puts them where they belong, with no script." },
-    "e70f7aa": { "title_text": "The CSS trimmer kept almost everything", "description_text": "Pages still carried 428 KB of CSS after trimming, because the trimmer was reading the CSS itself as page content. Leaving it out of the scan brought it down to 111 KB." },
-    "3cd92de": { "title_text": "The font went missing on simple pages", "description_text": "Pages that only used Geist in inline styles lost the font rules during trimming. I caught it on the thank-you page and now keep every font rule." },
-
-    "3325699": { "title": "What I learned" },
-    "efb23dd": { "title": "The design was the easy part" },
-    "cc9a305": { "editor": "<p>Keeping Elementor’s class names meant the design came across almost untouched. The real work was everything WordPress did quietly: the cache, scripts that move sections around, forms and old URLs. Comparing screenshots of both versions page by page, on desktop and mobile, is what caught those.</p>" },
-    "078b281": { "editor": "<p>Move the AI tools on this site (the audit, project planner and post generator) from WordPress to Vercel Functions, so the Astro version runs without WordPress at all. <a href=\"https://hjmiranda-astro.vercel.app/\" target=\"_blank\" rel=\"noopener\">Browse the Astro version</a>.</p>" },
-
-    "8903776": { "title": "Moving a site off WordPress?" },
-    "14652a2": { "editor": "Tell me about the site, or about a role you’re hiring for. I reply within one business day." },
-    "e7641a2": { "text": "See the Astro version", "link": { "url": "https://hjmiranda-astro.vercel.app/", "is_external": "on", "nofollow": "", "custom_attributes": "" } }
+    "ce9dc2c": {
+      "title": "Case study · Astro · WordPress migration"
+    },
+    "72dfcab": {
+      "title": "Moving my WordPress site to static Astro"
+    },
+    "0b44c4e": {
+      "editor": "<p>The U.S. agency I work with moves client sites from WordPress to static Astro sites on Vercel. Before offering to help, I wanted to learn the process on a site I own, so I moved my own portfolio across: every page, image and form, with the same design and the same URLs.</p>"
+    },
+    "633169c": {
+      "title_text": "Role",
+      "description_text": "Migration, build and QA"
+    },
+    "6a3ba69": {
+      "title_text": "Timeline",
+      "description_text": "Dec 2026 · practice project"
+    },
+    "29b2c65": {
+      "title_text": "Platform",
+      "description_text": "Astro · Vercel · WordPress REST API · Resend"
+    },
+    "042236e": {
+      "title_text": "Result",
+      "description_text": "20 pages, same design, 0 script files"
+    },
+    "6fbff57": {
+      "title_text": "474 KB",
+      "description_text": "Home page weight on mobile"
+    },
+    "bdb9a64": {
+      "title": "down from 1,143 KB, and 53 requests to 12"
+    },
+    "f70d10f": {
+      "title_text": "36 → 0",
+      "description_text": "JavaScript files on the home page"
+    },
+    "476900f": {
+      "title": "the menu and forms work without them"
+    },
+    "061cbef": {
+      "title_text": "590 → 111 KB",
+      "description_text": "CSS per page"
+    },
+    "e3e12e3": {
+      "title": "unused rules removed page by page"
+    },
+    "94fc7c4": {
+      "title_text": "20 / 20",
+      "description_text": "Old URLs kept"
+    },
+    "241a3f3": {
+      "title": "plus 73 redirects for feeds, IDs and images"
+    },
+    "2756727": {
+      "title_text": "100",
+      "description_text": "Mobile PageSpeed"
+    },
+    "5c538c2": {
+      "title": "LCP 1.2 s to 0.9 s on a case study"
+    },
+    "7f8075e": {
+      "title": "The goal"
+    },
+    "ebf728a": {
+      "title": "Learn the agency’s pattern on a site I own"
+    },
+    "5f0fafe": {
+      "editor": "<p>The pattern is simple to describe: export the WordPress content and images into the project, build every page from data with one shared template, ship almost no JavaScript, and host it as plain HTML on Vercel. I wanted to know each step well enough to help our Astro developer, not just watch.</p>"
+    },
+    "dc7e160": {
+      "editor": "<ul><li><strong>Same look.</strong> Visitors shouldn’t be able to tell which version they’re on.</li><li><strong>No WordPress at runtime.</strong> Plain HTML on a CDN, with images optimized when the site is built.</li><li><strong>Keep the SEO.</strong> Every old URL still works, with the same titles, descriptions and schema.</li><li><strong>Forms still work.</strong> Without Contact Form 7, and without needing JavaScript.</li></ul>"
+    },
+    "6f084aa": {
+      "title": "Astro"
+    },
+    "5a247c8": {
+      "title": "Vercel"
+    },
+    "929184e": {
+      "title": "WordPress REST API"
+    },
+    "77ab0b5": {
+      "title": "Elementor"
+    },
+    "70c9566": {
+      "title": "Node.js"
+    },
+    "8c94f39": {
+      "title": "PurgeCSS"
+    },
+    "0fabd2b": {
+      "title": "Resend"
+    },
+    "dc1825e": {
+      "title": "Playwright"
+    },
+    "18d006d": {
+      "title": "What I built"
+    },
+    "81037a0": {
+      "title": "One template, every page from data"
+    },
+    "fb1b0ca": {
+      "editor": "<p>A few small Node scripts and one Astro template. The scripts pull everything out of WordPress and turn it into data. The template, GenPage, turns that data back into pages. Adding a page means adding a data file, not writing a new layout.</p>"
+    },
+    "7de1da6": {
+      "editor": "<ul><li><strong>Export.</strong> Pages, Yoast SEO data and all 64 images come out of the WordPress REST API. LiteSpeed Cache bundles the CSS, so the script asks for each page before optimization to get the original stylesheets.</li><li><strong>Convert.</strong> Each Elementor page becomes a tree of containers and widgets that keeps Elementor’s class names, so the original styles still apply without loading Elementor.</li><li><strong>Build.</strong> Astro renders all 20 pages and turns the images into optimized WebP files. PurgeCSS then keeps only the CSS each page uses.</li><li><strong>Forms.</strong> The Contact Form 7 forms now post to a small Vercel Function that emails me through Resend, with hidden spam traps instead of a CAPTCHA.</li></ul>"
+    },
+    "646845a": {
+      "editor": "<p class=\"hjm-shot-cap\" style=\"margin:0;font:400 13px/1.5 'Geist Mono',ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)\">Measured on Dec 17, 2026. Scores from PageSpeed Insights, weight and requests from Chrome on a phone-sized screen.</p>"
+    },
+    "bae4663": {
+      "title": "How it works"
+    },
+    "69d6fe0": {
+      "title": "Export once, then WordPress steps aside"
+    },
+    "acd8c75": {
+      "editor": "<p>The whole migration runs as one command: export from WordPress, convert the pages to data, write the redirects, build the site and check it. Vercel then serves plain HTML from its edge network, and a full build takes under 30 seconds.</p>"
+    },
+    "4047c33": {
+      "editor": "<ul><li><strong>Scripts replaced with CSS.</strong> The full-screen mobile menu used to be built by a script on click. Now it’s built ahead of time and opens with a hidden checkbox.</li><li><strong>Redirects for everything WordPress made.</strong> Old ?page_id links, feeds, category pages, Yoast sitemaps and resized image URLs all point to the right place.</li><li><strong>Checked before it ships.</strong> A checker opens every page, follows every link and image, and flags anything that still points at WordPress.</li></ul>"
+    },
+    "ab87e5a": {
+      "title": "What went wrong, and how I fixed it"
+    },
+    "8891974": {
+      "title_text": "The real CSS was hidden",
+      "description_text": "LiteSpeed Cache serves one bundled stylesheet per page. Asking for each page with ?LSCWP_CTRL=before_optm returned the original files, so I could copy them one by one."
+    },
+    "e60397d": {
+      "title_text": "Two sections only existed in JavaScript",
+      "description_text": "The FAQ and the About story were printed after the footer, then moved into place by a script. The build now puts them where they belong, with no script."
+    },
+    "e70f7aa": {
+      "title_text": "The CSS trimmer kept almost everything",
+      "description_text": "Pages still carried 428 KB of CSS after trimming, because the trimmer was reading the CSS itself as page content. Leaving it out of the scan brought it down to 111 KB."
+    },
+    "3cd92de": {
+      "title_text": "The font went missing on simple pages",
+      "description_text": "Pages that only used Geist in inline styles lost the font rules during trimming. I caught it on the thank-you page and now keep every font rule."
+    },
+    "3325699": {
+      "title": "What I learned"
+    },
+    "efb23dd": {
+      "title": "The design was the easy part"
+    },
+    "cc9a305": {
+      "editor": "<p>Keeping Elementor’s class names meant the design came across almost untouched. The real work was everything WordPress did quietly: the cache, scripts that move sections around, forms and old URLs. Comparing screenshots of both versions page by page, on desktop and mobile, is what caught those.</p>"
+    },
+    "078b281": {
+      "editor": "<p>Move the AI tools on this site (the audit, project planner and post generator) from WordPress to Vercel Functions, so the Astro version runs without WordPress at all. <a href=\"https://hjmiranda-astro.vercel.app/\" target=\"_blank\" rel=\"noopener\">Browse the Astro version</a>.</p>"
+    },
+    "8903776": {
+      "title": "Moving a site off WordPress?"
+    },
+    "14652a2": {
+      "editor": "Tell me about the site, or about a role you’re hiring for. I reply within one business day."
+    },
+    "e7641a2": {
+      "text": "See the Astro version",
+      "link": {
+        "url": "https://hjmiranda-astro.vercel.app/",
+        "is_external": "on",
+        "nofollow": "",
+        "custom_attributes": ""
+      }
+    }
   },
   "images": {
-    "1666f32": { "file": "astro-migration-hero.webp", "alt": "My portfolio's home page on WordPress and on the static Astro build, side by side. They look the same." },
-    "2ab10a1": { "file": "astro-migration-psi.webp", "alt": "Table comparing WordPress and Astro on mobile for the home page and a case study: PageSpeed score, LCP, layout shift, page weight, requests and JavaScript files." }
+    "1666f32": {
+      "file": "astro-migration-hero.webp",
+      "alt": "My portfolio's home page on WordPress and on the static Astro build, side by side. They look the same."
+    },
+    "2ab10a1": {
+      "file": "astro-migration-psi.webp",
+      "alt": "Table comparing WordPress and Astro on mobile for the home page and a case study: PageSpeed score, LCP, layout shift, page weight, requests and JavaScript files."
+    }
   },
-  "arch": "<div class=\"hjm-arch\" role=\"img\" aria-label=\"Diagram: a Node script exports WordPress pages, SEO data, images and CSS; a converter turns each page into data; Astro builds every page through one template and PurgeCSS trims the CSS; a checker tests every URL before Vercel deploys.\">\n<div class=\"col\"><div class=\"n\"><b>Export</b><span>Node script reads the WordPress REST API: pages, Yoast SEO, images and the original CSS</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n is-main\"><b>Convert</b><span>Each Elementor page becomes data: a tree of containers and widgets</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n\"><b>Build</b><span>Astro renders every page through one template, GenPage</span></div><div class=\"n\"><b>Trim</b><span>PurgeCSS keeps only the CSS each page uses</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n\"><b>Check and ship</b><span>Every old URL, link and image tested, then Vercel deploys</span></div></div>\n</div>\n<p class=\"hjm-arch-cap\">Run once per site. After that, WordPress isn’t needed to build or serve the pages.</p>\n"
+  "arch": "<div class=\"hjm-arch\" role=\"img\" aria-label=\"Diagram: a Node script exports WordPress pages, SEO data, images and CSS; a converter turns each page into data; Astro builds every page through one template and PurgeCSS trims the CSS; a checker tests every URL before Vercel deploys.\">\n<div class=\"col\"><div class=\"n\"><b>Export</b><span>Node script reads the WordPress REST API: pages, Yoast SEO, images and the original CSS</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n is-main\"><b>Convert</b><span>Each Elementor page becomes data: a tree of containers and widgets</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n\"><b>Build</b><span>Astro renders every page through one template, GenPage</span></div><div class=\"n\"><b>Trim</b><span>PurgeCSS keeps only the CSS each page uses</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n\"><b>Check and ship</b><span>Every old URL, link and image tested, then Vercel deploys</span></div></div>\n</div>\n<p class=\"hjm-arch-cap\">Run once per site. After that, WordPress isn’t needed to build or serve the pages.</p>\n",
+  "code": "src/pages/[...slug].astro getStaticPaths snippet (replaces the Agency OS code block after the diagram styles)"
 }
