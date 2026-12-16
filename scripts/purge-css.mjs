@@ -35,7 +35,7 @@ for await (const file of htmlFiles(DIST)) {
     // Class names used only in scripts (e.g. "is-open" added on click) are found
     // automatically, because the inline <script>s are part of the HTML we scan.
     safelist: { standard: [/^is-/, /^has-/] },
-    fontFace: true,
+    fontFace: false, // keep @font-face: pages also use fonts in inline style="" attributes, which PurgeCSS does not read
     keyframes: true,
     variables: false
   });
