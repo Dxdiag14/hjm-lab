@@ -1,0 +1,938 @@
+{
+ "id": 2702,
+ "path": "/work/plugin-refactor-case-study/",
+ "title": "Plugin Refactor Case Study",
+ "modified": "2026-11-19T15:35:00",
+ "seo": {
+  "title": "Case Study: Refactoring Code Snippets Into a WordPress Plugin | HJ Miranda",
+  "description": "How I made my WordPress portfolio safe to update: stable Elementor classes, a one-minute automated Site check and 23 snippets moved into one plugin with no features lost.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Study: Refactoring Code Snippets Into a WordPress Plugin | HJ Miranda",
+  "ogDescription": "How I made my WordPress portfolio safe to update: stable Elementor classes, a one-minute automated Site check and 23 snippets moved into one plugin with no features lost.",
+  "ogImage": "wp:2026/11/hjm-site-plugin-cover-1.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/plugin-refactor-case-study/",
+     "url": "{SITE}/work/plugin-refactor-case-study/",
+     "name": "Case Study: Refactoring Code Snippets Into a WordPress Plugin | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/plugin-refactor-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/plugin-refactor-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+     "datePublished": "2026-11-17T10:49:53+00:00",
+     "dateModified": "2026-11-19T15:35:00+00:00",
+     "description": "How I made my WordPress portfolio safe to update: stable Elementor classes, a one-minute automated Site check and 23 snippets moved into one plugin with no features lost.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/plugin-refactor-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/plugin-refactor-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/plugin-refactor-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "Plugin refactor case study cover: the hjm-site plugin file tree beside a Site check card with 38 of 38 checks passed"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/plugin-refactor-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Plugin Refactor Case Study"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2702 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2702",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2702.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2702 elementor-bc-flex-widget",
+  "elementorId": "2702",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "13ac938",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "2f6208a",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d5a3847",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1ec2b32",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · Refactoring · WordPress"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "910222e",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Making my portfolio safe to update: from 23 snippets to one plugin"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "b93b554",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>My portfolio’s custom features (the menu, dark mode, homepage sections and four AI and SEO tools) ran as 23 separate Code Snippets. Many of them found their section by Elementor’s generated IDs, so one Elementor update could quietly break the homepage. I moved them into one versioned plugin, made them independent of Elementor’s markup and built a Site check that tells me in about a minute if anything broke.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "c017f40",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "e57740d",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "282a71a",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Architecture, development, QA"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "d3c0968",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Nov 2026 · 1 day"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "d0c6b4d",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · PHP · Elementor · Code Snippets"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "573691d",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Result",
+       "desc": "Same site, safer to update"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "bb78e7c",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "49d7431",
+     "img": {
+      "src": "wp:2026/11/hjm-site-plugin-cover-1.webp",
+      "alt": "Plugin refactor case study cover: the hjm-site plugin file tree beside a Site check card with 38 of 38 checks passed",
+      "width": 1600,
+      "height": 1000,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "3444095",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "7b62fd2",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "95a6682",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "90b45f9",
+         "titleTag": "div",
+         "title": "51",
+         "desc": "Elements given stable classes"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "04e5b63",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "across the site’s layouts"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "a40077b",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "ca09c74",
+         "titleTag": "div",
+         "title": "23",
+         "desc": "Snippets moved to modules"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "bced985",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "in one plugin, with no visible changes"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "4a6e25c",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "c8c6890",
+         "titleTag": "div",
+         "title": "73",
+         "desc": "Automated checks"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1d01b4e",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "35 server checks and 38 live checks"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "d501d48",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "68c5bc7",
+         "titleTag": "div",
+         "title": "~1 min",
+         "desc": "To check the site"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "d2d4942",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "after any update"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "a6ff3f5",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "2a344a2",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "Features lost"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "31accc8",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "all 23 features still working"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "cf1368e",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "543a2fe",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d34e3df",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The problem"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4f2557e",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "A site held together by snippets"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "7a750b2",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Code Snippets is a great way to ship small features fast, and it got me a long way. But after a month of building, the site depended on 23 of them, with no version history and no tests. The risks were easy to name:</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "1879881",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Fragile selectors.</strong> Snippets looked for sections like <code>.elementor-element-b805cad</code>. If Elementor changes its markup, they silently find nothing.</li><li><strong>No safety net.</strong> After an update, the only way to know if something broke was to click through every page.</li><li><strong>Secrets in the database.</strong> Two snippets held API keys next to editable code.</li><li><strong>No history.</strong> Every change was a live edit with no way to see what changed or roll it back.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "b3df55c",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "f3d31f4",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "PHP"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "5fb3b3c",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "WordPress plugins"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "08f2a16",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Elementor"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "d4550ae",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Refactoring"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "af5a94c",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "QA automation"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "492078b",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Code Snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3cb50d0",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Git"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "97ef52c",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Security"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "d4156b3",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "9be7934",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "6a3ec21",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — What I built"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "692a8e7",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Four layers of safety"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0341390",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Each step makes the next update less risky, and none of them changes how the site looks.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "58f96fa",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>1. Stable classes.</strong> Every element a feature depends on now carries my own class, like <code>hjm-sec-work</code> or <code>hjm-e-b805cad</code>, saved in the Elementor layout. Selectors accept either the old Elementor class or the new one, so they keep working if Elementor changes its markup.</li><li><strong>2. Site check.</strong> A page under Tools runs 35 server checks (pages load, sections exist, settings are present) and 38 live checks, which load each page in a hidden frame and confirm the sections that JavaScript builds. It also records the plugin versions that last passed.</li><li><strong>3. One plugin.</strong> The snippets became modules in a single <code>hjm-site</code> plugin with a README, ready for Git.</li><li><strong>Bonus: a portfolio report.</strong> Once everything lived in one plugin, adding features got easy. The first new module puts a report on my WordPress dashboard and emails it every Monday: visitors and U.S. visitors from Google Analytics (via Site Kit), where they came from, top pages, new project briefs, and how often each free tool was used, counted on the server so the numbers are exact.</li><li><strong>Bonus: editable content with ACF.</strong> Testimonials, FAQs, the tool cards and the homepage About teaser used to be hard-coded HTML. They are now content types with ACF fields defined in the plugin’s code, so they’re version-controlled, editable in wp-admin, and the FAQ schema updates itself. The front end reads plain post meta, so it keeps working even if ACF is switched off.</li><li><strong>Bonus: a simpler FAQ.</strong> The FAQ accordion made the page jump when answers opened and closed. Instead of patching it with more JavaScript, I removed it: every question and answer is now visible, with no animation, no scripts and no layout shift. It also matches the FAQ schema one to one, since everything Google reads is on screen.</li><li><strong>Bonus: a glass sticky header.</strong> The header used to turn flat white on scroll. It is now frosted glass with a soft gradient (blur plus saturation), with a matching dark-mode version and a solid fallback for browsers without backdrop-filter. It is an override in the plugin, not an edit to the theme file, so a theme update cannot undo it.</li><li><strong>4. Secrets out of code.</strong> API keys move to <code>wp-config.php</code>, so the code can be shared publicly.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "0b6df2e",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "c16e030",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "415a697",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "fe52bcd",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Switching over a live site safely"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0a498f7",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Moving code that’s already running is the risky part, because a plugin and a snippet that define the same function will crash the site. So I built the plugin with a safety switch.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "7b71474",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Skip if the snippet is still on.</strong> The plugin’s loader checks Code Snippets first and skips any module whose old snippet is active, so a feature can never run twice.</li><li><strong>Small first, then the rest.</strong> I switched one small module first, confirmed it worked, then the rest, saving the two with API keys for last.</li><li><strong>Instant rollback.</strong> Turning an old snippet back on hands that feature back to it on the next page load. The snippets are kept and labelled “In plugin”.</li><li><strong>Generated from the source.</strong> The modules were written straight from the live snippet code on the server, so nothing was retyped or changed by hand.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "b20b2f1",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "5930b24",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// A module never runs while its old snippet is still active</span>\n<span class=\"k\">function</span> hjm_site_load_modules() {\n  $active = hjm_site_active_snippets();\n  <span class=\"k\">foreach</span> ( hjm_site_modules() <span class=\"k\">as</span> $m ) {\n    <span class=\"k\">if</span> ( in_array( $m[1], $active, <span class=\"k\">true</span> ) ) <span class=\"k\">continue</span>;\n    <span class=\"k\">include</span> HJM_SITE_DIR . <span class=\"s\">'modules/'</span> . $m[0];\n  }\n}</code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "38bf4b9",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "09487bb",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "What went wrong, and how I fixed it"
+      },
+      {
+       "t": "box",
+       "id": "01f90e7",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "16106da",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "51bc3f2",
+           "titleTag": "h3",
+           "title": "Revisions changed live pages",
+           "desc": "My first script added classes to every saved layout, including old revisions. WordPress quietly applies meta changes on a revision to its parent page, so seven pages briefly showed an older version."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "2b85474",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "5d28aec",
+           "titleTag": "h3",
+           "title": "Backup first saved it",
+           "desc": "The script stored each live page’s layout before touching it. I found the cause, restored all seven pages from those backups, and re-applied the classes to live pages only."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "432dc3b",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "4f3a167",
+           "titleTag": "h3",
+           "title": "Cached pages hide inline styles",
+           "desc": "Two server checks failed because LiteSpeed merges inline styles for visitors. I pointed them at markers that survive caching instead of turning the checks off."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "d2ee1ea",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "41c9914",
+           "titleTag": "h3",
+           "title": "Keys can’t go to GitHub",
+           "desc": "The plugin generator refuses to write any code that contains an API key, so the two snippets with keys stay put until the keys live in wp-config.php."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "9e7751b",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "7b25b46",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "088ee54",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — What I learned"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "59cc2f1",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Make it easy to know when it breaks"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "f8090b4",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The most useful part isn’t the plugin, it’s the Site check. Updates stop being scary when you can prove in a minute that everything still works. The revision mistake was also a good reminder: test a bulk change on one page first, and always save a copy you can restore.</p>"
+      },
+      {
+       "t": "box",
+       "id": "f016a26",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "2d352a9",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I’d do next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "6b46f8c",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Move the inline CSS and JavaScript into cached asset files, deploy the plugin from GitHub with Hostinger’s Git deployment, and run the Site check automatically after each update.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "f68e217",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "2c112c0",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f1d3376",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "c144599",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "9c11308",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "cb7a050",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "b6d115b",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "d709b7a",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

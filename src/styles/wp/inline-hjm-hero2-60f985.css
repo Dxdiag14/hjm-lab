@@ -1,0 +1,76 @@
+
+/* ---- photo overlays (desktop only, photo column is hidden on tablet/mobile) ---- */
+.hjm-ph-psi,.hjm-ph-clock{position:absolute;z-index:3;font-family:"Geist",system-ui,sans-serif;color:var(--hjm-ink,#0B0B0C);
+  background:color-mix(in srgb,var(--hjm-white,#fff) 78%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);
+  border:1px solid color-mix(in srgb,var(--hjm-white,#fff) 60%,transparent);box-shadow:0 10px 30px -12px rgba(11,11,12,.25);
+  opacity:0;transform:translateY(8px);transition:opacity .6s .2s,transform .7s .2s cubic-bezier(.16,1,.3,1)}
+.hjm-portrait.hjm-has-chips .hjm-ph-psi,.hjm-portrait.hjm-has-chips .hjm-ph-clock{opacity:1;transform:none}
+.hjm-ph-psi{top:16px;right:16px;display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 8px;border-radius:999px;
+  font:400 12px/1 "Geist Mono",ui-monospace,monospace;text-decoration:none!important;color:var(--hjm-ink,#0B0B0C)!important}
+.hjm-ph-psi svg{width:22px;height:22px;transform:rotate(-90deg)}
+.hjm-ph-psi .ring-bg{stroke:color-mix(in srgb,#12B76A 20%,transparent)}
+.hjm-ph-psi .ring{stroke:#12B76A;stroke-linecap:round;transition:stroke-dashoffset 1.2s cubic-bezier(.16,1,.3,1)}
+.hjm-ph-psi b{font-weight:600}
+.hjm-ph-psi:hover{background:var(--hjm-white,#fff)}
+.hjm-ph-clock{left:16px;right:16px;bottom:16px;border-radius:18px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}
+.hjm-ph-clock .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--hjm-ink,#0B0B0C);color:#fff;font-size:18px;grid-row:span 2}
+.hjm-ph-clock .tm{font-weight:600;font-size:22px;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
+.hjm-ph-clock .tm small{font:400 12px/1 "Geist Mono",ui-monospace,monospace;color:var(--hjm-muted,#6E6E76);letter-spacing:0;margin-left:8px}
+.hjm-ph-clock .st{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--hjm-graphite,#4B4B52);margin-top:3px}
+.hjm-ph-clock .st i{width:7px;height:7px;border-radius:50%;background:#12B76A;box-shadow:0 0 0 0 rgba(18,183,106,.5);animation:hjmPulse3 2s infinite}
+@keyframes hjmPulse3{70%{box-shadow:0 0 0 7px rgba(18,183,106,0)}100%{box-shadow:0 0 0 0 rgba(18,183,106,0)}}
+html[data-theme="dark"] .hjm-ph-psi,html[data-theme="dark"] .hjm-ph-clock{background:color-mix(in srgb,#141416 72%,transparent);border-color:rgba(255,255,255,.08);color:#F4F4F2}
+html[data-theme="dark"] .hjm-ph-psi{color:#F4F4F2!important}
+html[data-theme="dark"] .hjm-ph-clock .ic{background:#F4F4F2;color:#0B0B0C}
+@media (min-width:1025px){
+  body.hjm-hero2 .hjm-meta .hjm-psi,body.hjm-hero2 .hjm-meta .hjm-x-time{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){.hjm-ph-clock .st i{animation:none}}
+
+/* ---- stats strip: three static numbers in one card ---- */
+:is(.elementor-element-eb1a623,.hjm-e-eb1a623).hjm-stats{border:1px solid var(--hjm-line,#ECECEA)!important;border-radius:12px;background:var(--hjm-surface,#FAFAF9);
+  padding:0!important;gap:0!important;overflow:hidden;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.hjm-stats > .elementor-widget{padding:28px 28px 30px;position:relative}
+.hjm-stats > .elementor-widget + .elementor-widget{border-left:1px solid var(--hjm-line,#ECECEA)}
+.hjm-stats .elementor-image-box-title{font-size:clamp(30px,3vw,44px)!important;letter-spacing:-.03em;line-height:1.05!important;font-variant-numeric:tabular-nums;margin-bottom:10px!important}
+.hjm-stats .elementor-image-box-title .u{color:var(--hjm-muted,#6E6E76);font-weight:500}
+.hjm-stats .elementor-image-box-title .ar{color:var(--hjm-cobalt,#2952E3)}
+.hjm-stats .elementor-image-box-description{margin:0!important}
+.hjm-stats .elementor-image-box-description br{display:none}
+@media (max-width:767px){
+  :is(.elementor-element-eb1a623,.hjm-e-eb1a623).hjm-stats{grid-template-columns:1fr!important}
+  .hjm-stats > .elementor-widget{padding:20px 18px 22px}
+  .hjm-stats > .elementor-widget + .elementor-widget{border-left:0;border-top:1px solid var(--hjm-line,#ECECEA)}
+}
+
+/* ---- Manila time line as a simple card on tablet/mobile (no flag emoji) ---- */
+@media (max-width:1024px){
+  .hjm-meta .hjm-x-time{display:inline-block!important;padding:8px 14px;border:1px solid var(--hjm-line,#ECECEA);border-radius:12px;background:var(--hjm-white,#fff);max-width:100%;margin:0!important}
+  .hjm-meta .hjm-x-time > span:first-child{display:none!important}
+  .hjm-meta .hjm-x-time > span:last-child{font:400 12px/1.45 "Geist Mono",ui-monospace,monospace!important;color:var(--hjm-graphite,#4B4B52)}
+  .hjm-meta .hjm-x-time b{color:var(--hjm-ink,#0B0B0C);font-weight:600}
+}
+/* ---- AI fit button: secondary action card (icon, two-line label, arrow) ---- */
+button.hjm-ai-link.hjm-ai2{all:unset;box-sizing:border-box;cursor:pointer;display:inline-grid;grid-template-columns:40px minmax(0,1fr) 32px;align-items:center;gap:14px;
+  margin-top:28px;padding:12px;max-width:460px;width:100%;border-radius:12px;border:1px solid var(--hjm-line-strong,#D6D6D3)!important;background:var(--hjm-surface,#FAFAF9)!important;
+  transition:border-color .2s,background-color .2s}
+/* .hjm-ai-link (module 14) sets border:0 and background:none with !important, so these need !important too */
+button.hjm-ai-link.hjm-ai2:hover,button.hjm-ai-link.hjm-ai2:focus-visible{border-color:var(--hjm-ink,#0B0B0C)!important;background:var(--hjm-white,#fff)!important;color:inherit!important}
+button.hjm-ai-link.hjm-ai2:active{background:var(--hjm-surface,#FAFAF9)!important}
+button.hjm-ai-link.hjm-ai2:focus-visible{outline:2px solid var(--hjm-cobalt,#2952E3);outline-offset:3px}
+.hjm-ai2 .ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--hjm-cobalt,#2952E3) 10%,transparent);color:var(--hjm-cobalt,#2952E3)}
+.hjm-ai2 .ic svg{width:20px;height:20px}
+.hjm-ai2 .tx{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hjm-ai2 .tx b{font:600 15.5px/1.25 "Geist",system-ui,sans-serif;color:var(--hjm-ink,#0B0B0C)}
+.hjm-ai2 .tx small{font:400 12px/1.35 "Geist Mono",ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)}
+.hjm-ai2 .ar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--hjm-ink,#0B0B0C);color:var(--hjm-white,#fff);font-size:15px;transition:transform .2s,background-color .2s}
+.hjm-ai2:hover .ar,.hjm-ai2:focus-visible .ar{transform:translateX(3px);background:var(--hjm-cobalt,#2952E3)}
+html[data-theme="dark"] button.hjm-ai-link.hjm-ai2{background:#141416!important;border-color:rgba(255,255,255,.16)!important}
+html[data-theme="dark"] button.hjm-ai-link.hjm-ai2:hover{border-color:rgba(255,255,255,.5)!important}
+html[data-theme="dark"] .hjm-ai2 .tx b{color:#F4F4F2}
+html[data-theme="dark"] .hjm-ai2 .tx small{color:rgba(244,244,242,.6)}
+html[data-theme="dark"] .hjm-ai2 .ic{background:rgba(143,166,255,.14);color:#8FA6FF}
+html[data-theme="dark"] .hjm-ai2 .ar{background:#F4F4F2;color:#0B0B0C}
+@media (prefers-reduced-motion:reduce){.hjm-ai2 .ar{transition:none}}
+@media (max-width:767px){button.hjm-ai-link.hjm-ai2{margin-top:22px;max-width:none}
+  :is(.elementor-element-0d88ab9,.hjm-e-0d88ab9) .elementor-heading-title br{display:none}}

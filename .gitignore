@@ -3,3 +3,7 @@ dist/
 .astro/
 .env
 .DS_Store
+
+# Raw WordPress export (re-create with npm run wp:export)
+wordpress-export/
+.vercel

@@ -1,0 +1,149 @@
+{
+ "id": 2741,
+ "path": "/services/",
+ "title": "Services & Pricing",
+ "modified": "2026-11-24T12:25:39",
+ "seo": {
+  "title": "Services & Pricing - HJ Miranda",
+  "description": "Services &amp; pricing Fast, findable websites for local businesses. Clear packages and fixed prices. I build and fix WordPress sites for clinics, med spas and local businesses, then keep them fast, secure and visible on Google every month. Get a free website audit → Plan your project 4+ yearsbuilding WordPress sites for U.S. agencies 6s [&hellip;]",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Services & Pricing - HJ Miranda",
+  "ogDescription": "Services &amp; pricing Fast, findable websites for local businesses. Clear packages and fixed prices. I build and fix WordPress sites for clinics, med spas and local businesses, then keep them fast, secure and visible on Google every month. Get a free website audit → Plan your project 4+ yearsbuilding WordPress sites for U.S. agencies 6s [&hellip;]",
+  "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/services/",
+     "url": "{SITE}/services/",
+     "name": "Services & Pricing - HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "datePublished": "2026-11-24T12:25:39+00:00",
+     "breadcrumb": {
+      "@id": "{SITE}/services/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/services/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/services/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Services &#038; Pricing"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template page-template-elementor_header_footer page page-id-2741 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "_wp-includes_css_dist_block-library_style.min.css",
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "html",
+ "html": "<style>\n.site-main.hjm-main:has(.hjm-svc){max-width:none;width:100%;padding:0}\n.hjm-svc{--ink:#0b0b0c;--txt:#4b4b52;--muted:#6b6b73;--blue:#2952e3;--card:#fafaf9;--line:#ececea;--btn2:#f4f4f2;--btn2line:#d6d6d3;font-family:Geist,sans-serif;color:var(--txt);font-size:18px;line-height:1.6}\n.hjm-svc *{box-sizing:border-box}\n.hjm-svc .wrap{max-width:1024px;margin:0 auto;padding:0 24px}\n.hjm-svc section{padding:72px 0}\n.hjm-svc>section:first-child{padding-top:calc(var(--hjm-hd-h,88px) + clamp(40px,6vw,80px))}\n.hjm-svc section.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.hjm-svc .eyebrow{font-family:\"Geist Mono\",monospace;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);margin:0 0 14px}\n.hjm-svc h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.035em;font-weight:600;color:var(--ink);margin:0 0 20px}\n.hjm-svc h2{font-size:clamp(26px,3.4vw,34px);line-height:1.12;letter-spacing:-.03em;font-weight:600;color:var(--ink);margin:0 0 12px}\n.hjm-svc h3{font-size:21px;line-height:1.25;letter-spacing:-.02em;font-weight:600;color:var(--ink);margin:0}\n.hjm-svc p{margin:0 0 16px}\n.hjm-svc .lead{font-size:20px;max-width:680px}\n.hjm-svc .sub{max-width:640px;color:var(--muted);margin-bottom:36px}\n.hjm-svc .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}\n.hjm-svc .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:14px 24px;font-size:16px;font-weight:500;text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:opacity .15s}\n.hjm-svc .btn:hover{opacity:.85;color:#fff}\n.hjm-svc .btn.alt{background:var(--btn2);border-color:var(--btn2line);color:var(--ink)}\n.hjm-svc .btn.alt:hover{color:var(--ink)}\n.hjm-svc .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}\n.hjm-svc .proof div{border-top:1px solid var(--line);padding-top:14px;font-size:15px;color:var(--muted)}\n.hjm-svc .proof b{display:block;font-size:26px;letter-spacing:-.02em;color:var(--ink);font-weight:600;margin-bottom:2px}\n.hjm-svc .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}\n.hjm-svc .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}\n.hjm-svc .card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column}\n.hjm-svc section:not(.alt) .card{background:var(--card)}\n.hjm-svc .card.featured{border:2px solid var(--ink)}\n.hjm-svc .tag{align-self:flex-start;font-family:\"Geist Mono\",monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);background:#eef2fd;border-radius:999px;padding:4px 10px;margin-bottom:14px}\n.hjm-svc .price{margin:14px 0 4px;color:var(--ink);font-size:36px;font-weight:600;letter-spacing:-.03em;line-height:1}\n.hjm-svc .price small{font-size:16px;font-weight:500;color:var(--muted);letter-spacing:0}\n.hjm-svc .meta{font-size:14px;color:var(--muted);margin-bottom:18px}\n.hjm-svc ul{list-style:none;padding:0;margin:0 0 24px;font-size:16px;line-height:1.5}\n.hjm-svc li{padding-left:26px;position:relative;margin-bottom:10px}\n.hjm-svc li:before{content:\"\";position:absolute;left:2px;top:7px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}\n.hjm-svc .card .btn{margin-top:auto;justify-content:center}\n.hjm-svc .addons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}\n.hjm-svc .addons div{border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-size:16px;background:#fff}\n.hjm-svc .addons b{display:block;color:var(--ink);font-weight:600}\n.hjm-svc .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}\n.hjm-svc .steps div{counter-increment:s;font-size:16px}\n.hjm-svc .steps div:before{content:\"0\" counter(s);display:block;font-family:\"Geist Mono\",monospace;font-size:13px;color:var(--blue);margin-bottom:10px}\n.hjm-svc .steps b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}\n.hjm-svc .agency{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}\n.hjm-svc details{border-bottom:1px solid var(--line);padding:18px 0}\n.hjm-svc summary{cursor:pointer;color:var(--ink);font-weight:500;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}\n.hjm-svc summary::-webkit-details-marker{display:none}\n.hjm-svc summary:after{content:\"+\";color:var(--muted);font-weight:400}\n.hjm-svc details[open] summary:after{content:\"–\"}\n.hjm-svc details p{margin:12px 0 0;font-size:16px}\n.hjm-svc .final{text-align:center}\n.hjm-svc .final .btns{justify-content:center}\n.hjm-svc .note{font-size:14px;color:var(--muted);margin-top:20px}\n@media (max-width:900px){.hjm-svc .grid3,.hjm-svc .addons{grid-template-columns:1fr}.hjm-svc .steps{grid-template-columns:repeat(2,1fr)}.hjm-svc .agency{grid-template-columns:1fr;gap:24px}}\n@media (max-width:640px){.hjm-svc section{padding:56px 0}.hjm-svc .grid2,.hjm-svc .proof,.hjm-svc .steps{grid-template-columns:1fr}.hjm-svc .card{padding:24px}}\n</style>\n\n<div class=\"hjm-svc\">\n\n<section>\n  <div class=\"wrap\">\n    <p class=\"eyebrow\">Services &amp; pricing</p>\n    <h1>Fast, findable websites for local businesses.</h1>\n    <p class=\"lead\">Clear packages and fixed prices. I build and fix WordPress sites for clinics, med spas and local businesses, then keep them fast, secure and visible on Google every month.</p>\n    <div class=\"btns\">\n      <a class=\"btn\" href=\"/audit/\">Get a free website audit →</a>\n      <a class=\"btn alt\" href=\"/start-a-project/\">Plan your project</a>\n    </div>\n    <div class=\"proof\">\n      <div><b>4+ years</b>building WordPress sites for U.S. agencies</div>\n      <div><b>6s → 2.5s</b>load time on a WooCommerce store, +12% conversions</div>\n      <div><b>62 → 98</b>mobile PageSpeed score on this site</div>\n    </div>\n  </div>\n</section>\n\n<section class=\"alt\" id=\"projects\">\n  <div class=\"wrap\">\n    <p class=\"eyebrow\">01 — One-time projects</p>\n    <h2>Fix what you have, or start fresh</h2>\n    <p class=\"sub\">Every project starts with a free audit, so the price is based on your actual site, not a guess.</p>\n    <div class=\"grid2\">\n      <div class=\"card\">\n        <span class=\"tag\">Most clients start here</span>\n        <h3>Speed + SEO Fix</h3>\n        <div class=\"price\">$450 <small>one-time</small></div>\n        <div class=\"meta\">Usually 1–2 weeks</div>\n        <ul>\n          <li>Mobile speed tuning: images, caching, scripts</li>\n          <li>Technical SEO: titles, meta descriptions, headings</li>\n          <li>Schema markup so Google shows your business details</li>\n          <li>Google Analytics / Tag Manager check</li>\n          <li>Before-and-after PageSpeed report</li>\n        </ul>\n        <a class=\"btn\" href=\"/audit/\">Start with a free audit</a>\n      </div>\n      <div class=\"card\">\n        <span class=\"tag\">For outdated or broken sites</span>\n        <h3>Website Rebuild</h3>\n        <div class=\"price\">from $1,800</div>\n        <div class=\"meta\">Usually 3–4 weeks · up to 8 pages</div>\n        <ul>\n          <li>New WordPress site, designed mobile-first</li>\n          <li>Fast hosting setup, HTTPS and caching</li>\n          <li>On-page SEO and schema on every page</li>\n          <li>Online booking integration</li>\n          <li>30 days of fixes after launch</li>\n        </ul>\n        <a class=\"btn\" href=\"/start-a-project/\">Plan your rebuild</a>\n      </div>\n    </div>\n  </div>\n</section>\n\n<section id=\"care-plans\">\n  <div class=\"wrap\">\n    <p class=\"eyebrow\">02 — Monthly care plans</p>\n    <h2>Keep it fast, safe and found</h2>\n    <p class=\"sub\">Your site keeps working while you run your business. Cancel anytime; plans are billed monthly in advance.</p>\n    <div class=\"grid3\">\n      <div class=\"card\">\n        <h3>Basic</h3>\n        <div class=\"price\">$99 <small>/ month</small></div>\n        <div class=\"meta\">Peace of mind</div>\n        <ul>\n          <li>WordPress, theme and plugin updates</li>\n          <li>Daily backups</li>\n          <li>Uptime and security monitoring</li>\n          <li>Monthly website report</li>\n        </ul>\n        <a class=\"btn alt\" href=\"/start-a-project/\">Choose Basic</a>\n      </div>\n      <div class=\"card featured\">\n        <span class=\"tag\">Most popular</span>\n        <h3>Growth</h3>\n        <div class=\"price\">$249 <small>/ month</small></div>\n        <div class=\"meta\">Everything in Basic, plus</div>\n        <ul>\n          <li>Up to 4 hours of edits every month</li>\n          <li>Speed monitoring and fixes</li>\n          <li>Technical SEO fixes</li>\n          <li>4 Google Business Profile posts</li>\n        </ul>\n        <a class=\"btn\" href=\"/start-a-project/\">Choose Growth</a>\n      </div>\n      <div class=\"card\">\n        <h3>Pro</h3>\n        <div class=\"price\">$499 <small>/ month</small></div>\n        <div class=\"meta\">Everything in Growth, plus</div>\n        <ul>\n          <li>2 SEO blog posts every month</li>\n          <li>Review reply drafts</li>\n          <li>Search Console + Analytics report with next steps</li>\n        </ul>\n        <a class=\"btn alt\" href=\"/start-a-project/\">Choose Pro</a>\n      </div>\n    </div>\n    <div class=\"addons\">\n      <div><b>Extra page</b>$120 each</div>\n      <div><b>Landing page</b>$350</div>\n      <div><b>AI FAQ / booking chatbot</b>from $300</div>\n    </div>\n  </div>\n</section>\n\n<section class=\"alt\" id=\"process\">\n  <div class=\"wrap\">\n    <p class=\"eyebrow\">03 — How it works</p>\n    <h2>Simple from the first email</h2>\n    <p class=\"sub\">No long contracts and no jargon. You always know what’s being done and what it costs.</p>\n    <div class=\"steps\">\n      <div><b>Free audit</b>I check your site’s speed, SEO and mobile experience and send you the top 3 fixes.</div>\n      <div><b>Short call</b>15 minutes to understand your goals. Or skip the call and do it all by email.</div>\n      <div><b>Fixed proposal</b>One price, one timeline. 50% to start, 50% before launch.</div>\n      <div><b>Build + report</b>The work gets done and you get a before-and-after report.</div>\n    </div>\n  </div>\n</section>\n\n<section id=\"agencies\">\n  <div class=\"wrap agency\">\n    <div>\n      <p class=\"eyebrow\">04 — For agencies</p>\n      <h2>White-label WordPress development</h2>\n      <p>I’ve spent 4+ years as the developer behind U.S. agencies. I take your Figma files and briefs and deliver pixel-accurate Elementor builds, fixes and speed work under your brand. Your client never needs to know I exist.</p>\n      <div class=\"btns\"><a class=\"btn\" href=\"/start-a-project/\">Talk about white-label work</a><a class=\"btn alt\" href=\"/work/\">See my work</a></div>\n    </div>\n    <div class=\"card\">\n      <h3>Agency rate</h3>\n      <div class=\"price\">$20 <small>/ hour</small></div>\n      <div class=\"meta\">or fixed price per page</div>\n      <ul>\n        <li>Figma → WordPress / Elementor builds</li>\n        <li>Custom PHP, ACF, CPTs, REST APIs, WooCommerce</li>\n        <li>Speed, technical SEO and schema</li>\n        <li>Works your morning or evening, U.S. time</li>\n      </ul>\n    </div>\n  </div>\n</section>\n\n<section class=\"alt\" id=\"faq\">\n  <div class=\"wrap\">\n    <p class=\"eyebrow\">05 — Questions</p>\n    <h2>Before you ask</h2>\n    <details><summary>Can you guarantee first page on Google?</summary><p>No one honest can. What I guarantee is the technical side: a fast site, a clean SEO setup and schema, which is what Google needs to rank you. You’ll see the before-and-after numbers.</p></details>\n    <details><summary>How do payments work?</summary><p>Projects: 50% to start, 50% before launch. Care plans: billed monthly in advance, cancel anytime. I invoice through Wise or PayPal.</p></details>\n    <details><summary>Do you work with clinics and med spas?</summary><p>Yes, most of my agency work has been healthcare and med spa sites. I work on your website only and never handle patient information.</p></details>\n    <details><summary>I’m in the U.S. and you’re in Manila. How does that work?</summary><p>I overlap with your mornings and evenings for calls, and most updates happen by email or short video walkthroughs, so nothing waits on time zones.</p></details>\n    <details><summary>I already have a developer. Can you still help?</summary><p>Yes. The free audit is useful either way, and I can take on overflow or specific fixes without stepping on anyone’s toes.</p></details>\n  </div>\n</section>\n\n<section class=\"final\">\n  <div class=\"wrap\">\n    <h2>Not sure which one you need?</h2>\n    <p class=\"lead\" style=\"margin:0 auto\">Run the free audit. You’ll see what’s slowing your site down, and I’ll tell you honestly whether you need a fix, a rebuild, or nothing at all.</p>\n    <div class=\"btns\"><a class=\"btn\" href=\"/audit/\">Get a free website audit →</a><a class=\"btn alt\" href=\"/start-a-project/\">Plan your project</a></div>\n    <p class=\"note\">Prices in USD. Final price confirmed in a fixed proposal before any work starts.</p>\n  </div>\n</section>\n\n</div>\n\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Can you guarantee first page on Google?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No one honest can. What I guarantee is the technical side: a fast site, a clean SEO setup and schema, which is what Google needs to rank you.\"}},\n{\"@type\":\"Question\",\"name\":\"How do payments work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Projects: 50% to start, 50% before launch. Care plans: billed monthly in advance, cancel anytime. Invoices through Wise or PayPal.\"}},\n{\"@type\":\"Question\",\"name\":\"Do you work with clinics and med spas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, most of my agency work has been healthcare and med spa sites. I work on the website only and never handle patient information.\"}},\n{\"@type\":\"Question\",\"name\":\"I'm in the U.S. and you're in Manila. How does that work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"I overlap with U.S. mornings and evenings for calls, and most updates happen by email or short video walkthroughs.\"}},\n{\"@type\":\"Question\",\"name\":\"I already have a developer. Can you still help?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The free audit is useful either way, and I can take on overflow or specific fixes.\"}}\n]}\n</script>"
+}

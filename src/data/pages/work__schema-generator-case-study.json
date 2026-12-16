@@ -1,0 +1,938 @@
+{
+ "id": 2674,
+ "path": "/work/schema-generator-case-study/",
+ "title": "Schema Generator Case Study",
+ "modified": "2026-11-17T04:46:53",
+ "seo": {
+  "title": "Case Study: Local Business Schema Generator | HJ Miranda",
+  "description": "How I built a free in-browser tool that turns business details into Google-ready JSON-LD, with a live checklist of what Google requires and recommends.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Study: Local Business Schema Generator | HJ Miranda",
+  "ogDescription": "How I built a free in-browser tool that turns business details into Google-ready JSON-LD, with a live checklist of what Google requires and recommends.",
+  "ogImage": "wp:2026/11/schema-generator-case-study-cover.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/schema-generator-case-study/",
+     "url": "{SITE}/work/schema-generator-case-study/",
+     "name": "Case Study: Local Business Schema Generator | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/schema-generator-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/schema-generator-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+     "datePublished": "2026-11-17T04:45:54+00:00",
+     "dateModified": "2026-11-17T04:46:53+00:00",
+     "description": "How I built a free in-browser tool that turns business details into Google-ready JSON-LD, with a live checklist of what Google requires and recommends.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/schema-generator-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/schema-generator-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/schema-generator-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "Schema generator case study cover: a JSON-LD code card for a med spa beside a Google checklist with every item passed"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/schema-generator-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Schema Generator Case Study"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2674 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2674",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2674.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2674 elementor-bc-flex-widget",
+  "elementorId": "2674",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "5c4fa9f",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "dd92458",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "7f30d56",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "e1d1bd1",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · Local SEO · Free tool"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "a9c73fe",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Building a local business schema generator with a live Google checklist"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "58e85f0",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Schema markup tells Google exactly who a local business is: its name, address, phone, hours and profiles. Most small business sites don’t have it, or have it with mistakes. I built a free tool on my site that turns a simple form into ready-to-paste JSON-LD and checks it against what Google requires, so I could learn structured data by shipping it.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "bfa2008",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "e617e08",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "6675926",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Idea, UX, development"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "c59f9e7",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Nov 2026 · 1 day"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "b610076",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · Schema.org · Vanilla JS"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "2e49d0a",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Live tool",
+       "desc": "<a href=\"/schema-generator/\">Try the generator ↗</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "3dbc4d8",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "407b2fb",
+     "img": {
+      "src": "wp:2026/11/schema-generator-case-study-cover.webp",
+      "alt": "Schema generator case study cover: a JSON-LD code card for a med spa beside a Google checklist with every item passed",
+      "width": 1600,
+      "height": 1000,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "bdc7759",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "a159c22",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "13860cb",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "8157997",
+         "titleTag": "div",
+         "title": "11",
+         "desc": "Business types"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1693c50",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "med spa, dental, clinic and more"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "d07456a",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "381de4d",
+         "titleTag": "div",
+         "title": "9",
+         "desc": "Checklist items"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "24a82fb",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "required and recommended"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "77f2ede",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "382e1c9",
+         "titleTag": "div",
+         "title": "Live",
+         "desc": "Output"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "2dd9d57",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "updates on every keystroke"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "cd61f99",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "61c13ee",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "Data sent anywhere"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "010f6ca",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "it all runs in the browser"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "3122fbd",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "7597b4d",
+         "titleTag": "div",
+         "title": "1",
+         "desc": "Code Snippet"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "52a3416",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "form, output and styles"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "68d616d",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "4143bfb",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ebf6dc2",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The idea"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f6e4871",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Replacing a feature that said the same thing twice"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "f749095",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The “Try it live” strip on my homepage had a “Check my fit” card that opened the same AI assistant as the button in my hero, so visitors saw one feature twice. I swapped it for something new that fits the local SEO work I do for med spa and dental clients. A schema generator was the right size: useful on its own, and a good way to deepen what I know about structured data. I set a few rules first:</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "65cafeb",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Private by design.</strong> Business details never leave the browser. No server, no API, no saved data.</li><li><strong>Teach while it works.</strong> The checklist explains what Google requires and what only helps, so the tool shows why, not just what.</li><li><strong>Valid by default.</strong> Empty fields are left out, so the output never ships blank values.</li><li><strong>Built for my clients’ industries.</strong> Med spa, dental and clinic types come first, with the right Schema.org types behind each.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "d80da40",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c8185f6",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Schema.org"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3885809",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "JSON-LD"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3efe1e9",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Structured data"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3e2bc34",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Local SEO"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3556f36",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Vanilla JS"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "54e18f8",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Code Snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "b1aee77",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "WordPress"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1d03f7a",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Rich Results Test"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "a941316",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "c985b2d",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f1cbd64",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — How it works"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "df67360",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Form in, Google-ready code out"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0936102",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The tool is one page with two sides: a form on the left and the live result on the right.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "2c44e69",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>1. Pick a business type.</strong> Each option maps to the right Schema.org type. A med spa, for example, is marked up as both a MedicalBusiness and a HealthAndBeautyBusiness.</li><li><strong>2. Fill in the details.</strong> Name, website, phone, address, map coordinates, opening hours and social profiles.</li><li><strong>3. Watch the code build.</strong> The JSON-LD updates as you type, with color-coded syntax so it’s easy to read.</li><li><strong>4. Check it.</strong> A checklist marks each item as done, recommended or missing, with a score at the top.</li><li><strong>5. Copy and test.</strong> One click copies the code, and a second button opens Google’s Rich Results Test to confirm it.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "5520f22",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "3791025",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "e0e5ea2",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "788655f",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Small, fast and fully in the browser"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "31e0333",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The tool is one Code Snippet: a shortcode for the form and a little vanilla JavaScript, with the CSS loaded only on pages that use it. There’s no API call, so it costs nothing to run and can’t be abused like a public AI tool.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "bf305b6",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Hours grouped like Google expects.</strong> Days with the same opening and closing times are combined into one entry instead of seven.</li><li><strong>Only valid links.</strong> Profile links that don’t start with http are dropped instead of breaking the markup.</li><li><strong>Ready for a site with several schemas.</strong> Each business gets an @id based on its website, so other markup on the site can point to it.</li><li><strong>Looks like a code editor.</strong> A dark code card with syntax colors, a copy button and a direct link to Google’s test.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "ead37f2",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "6a8ad94",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// Group days that share the same hours into one entry</span>\n<span class=\"k\">var</span> groups = {};\nDAYS.forEach(<span class=\"k\">function</span>(d){\n  <span class=\"k\">if</span> (f.elements[<span class=\"s\">'d_'</span> + d[0]].checked) {\n    <span class=\"k\">var</span> k = v(<span class=\"s\">'o_'</span> + d[0]) + <span class=\"s\">'-'</span> + v(<span class=\"s\">'c_'</span> + d[0]);\n    (groups[k] = groups[k] || []).push(d[1]);\n  }\n});</code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "dc38b87",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f5d96cf",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Edge cases I designed for"
+      },
+      {
+       "t": "box",
+       "id": "e075253",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "7092b96",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "967255a",
+           "titleTag": "h3",
+           "title": "Blank fields make bad markup",
+           "desc": "Empty values can trigger warnings in Google’s tools. The generator only adds a property when it has a value, and only adds the address block once something is filled in."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "f869286",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "8aaec7f",
+           "titleTag": "h3",
+           "title": "Some businesses are two things",
+           "desc": "A med spa is both medical and beauty. Schema.org allows more than one type, so those options output both instead of forcing a single guess."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "447e15f",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "adadc61",
+           "titleTag": "h3",
+           "title": "Hours aren’t always Monday to Friday",
+           "desc": "Each day has its own switch and times. Closed days are dimmed and left out, and days with matching hours are grouped automatically."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "66e9e3b",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "8838091",
+           "titleTag": "h3",
+           "title": "Copy has to just work",
+           "desc": "The copy button grabs the exact script tag shown, ready to paste in the page head, and confirms with “Copied ✓”."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "f41f884",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d47d3bf",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "e9516dd",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — What I learned"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "09e4646",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Structured data is a translation layer"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "05922ca",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Building this made the difference between “required” and “recommended” concrete. Google needs only a name and an address to understand a local business, but hours, coordinates, photos and profiles are what help it match the site to the Business Profile and show richer results. It also reminded me that the best small tools do one job well and explain themselves.</p>"
+      },
+      {
+       "t": "box",
+       "id": "b38d576",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "41dd823",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I’d build next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "429d8d8",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Add FAQ and service schema, let users paste an existing site URL to pre-fill the form from its current markup, and offer a one-click WordPress export for the sites I maintain.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "d991f50",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d0724b2",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "6e51f2a",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "eb1797e",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0d69a4c",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "178b015",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "609f3bc",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "615b964",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

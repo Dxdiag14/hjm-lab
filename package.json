@@ -3,14 +3,25 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "HJ Miranda portfolio rebuilt as headless WordPress + Astro.",
+  "description": "hjmiranda.com migrated from WordPress to a fully static Astro site (Mavan pattern).",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/purge-css.mjs && node scripts/copy-originals.mjs",
     "preview": "astro preview",
-    "build:offline": "WP_OFFLINE=1 astro build"
+    "wp:export": "node scripts/export-wp.mjs",
+    "wp:data": "node scripts/wp-to-data.mjs",
+    "wp:redirects": "node scripts/redirects.mjs",
+    "check": "node scripts/check-build.mjs",
+    "migrate": "npm run wp:export && npm run wp:data && npm run wp:redirects && npm run build && npm run check"
   },
   "dependencies": {
     "astro": "^7.4.11"
+  },
+  "devDependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "cheerio": "^1.2.0",
+    "lightningcss": "^1.33.0",
+    "path-to-regexp": "^6.3.0",
+    "purgecss": "^9.1.0"
   }
 }

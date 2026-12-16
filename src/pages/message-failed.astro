@@ -1,0 +1,14 @@
+---
+/** Where /api/contact sends people if the email could not be sent. */
+import GenPage from "../components/GenPage.astro";
+import { simplePage } from "../lib/simple-page";
+
+const page = simplePage({
+  path: "/message-failed/",
+  title: "Message not sent",
+  eyebrow: "SOMETHING WENT WRONG",
+  heading: "Your message didn’t go through",
+  body: `<p>Sorry about that. Please check your email address and try again, or email me directly at <a href="mailto:hjmiranda02@gmail.com">hjmiranda02@gmail.com</a>.</p><p><a href="/#contact">Back to the contact form</a></p>`
+});
+---
+<GenPage page={page} />

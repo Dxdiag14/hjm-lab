@@ -1,16 +1,13 @@
 ---
-import Base from "../layouts/Base.astro";
+import GenPage from "../components/GenPage.astro";
+import { simplePage } from "../lib/simple-page";
+
+const page = simplePage({
+  path: "/404/",
+  title: "Page not found",
+  eyebrow: "404",
+  heading: "This page doesn’t exist",
+  body: `<p>It may have moved when the site was rebuilt. Try the <a href="/work/">work</a>, <a href="/tools/">tools</a> or <a href="/">home page</a>.</p>`
+});
 ---
-<Base title="Page not found | HJM Lab" description="This page doesn’t exist.">
-  <section class="hero">
-    <div class="wrap">
-      <span class="eyebrow">404</span>
-      <h1 class="display">This page doesn’t exist.</h1>
-      <p class="lead">It may have moved when the site was rebuilt.</p>
-      <div class="btns">
-        <a class="btn" href="/work/">See the work <span class="arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn--outline" href="/">Home</a>
-      </div>
-    </div>
-  </section>
-</Base>
+<GenPage page={page} />

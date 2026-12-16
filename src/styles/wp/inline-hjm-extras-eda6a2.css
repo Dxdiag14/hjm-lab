@@ -1,0 +1,66 @@
+
+/* ===== HJM Extras ===== */
+.hjm-x-toast{position:fixed;left:50%;bottom:28px;z-index:100000;transform:translate(-50%,16px);opacity:0;pointer-events:none;
+  background:var(--hjm-ink,#0B0B0C);color:var(--hjm-white,#fff);font:500 14px/1.2 "Geist",system-ui,sans-serif;padding:12px 18px;border-radius:999px;
+  box-shadow:0 10px 30px rgba(0,0,0,.18);transition:opacity .25s var(--hjm-ease-out,ease),transform .35s var(--hjm-ease-out,ease)}
+.hjm-x-toast.is-on{opacity:1;transform:translate(-50%,0)}
+/* copy email */
+.hjm-x-copy{display:inline-grid;place-items:center;width:32px;height:32px;margin-left:8px;vertical-align:middle;border-radius:999px;
+  border:1px solid var(--hjm-line-strong,#D6D6D3)!important;background:transparent!important;color:inherit!important;cursor:pointer;padding:0!important;
+  transition:border-color .2s,transform .2s}
+.hjm-x-copy:hover{border-color:currentColor!important;transform:translateY(-1px)}
+.hjm-x-copy:focus-visible{outline:2px solid var(--hjm-cobalt,#2952E3);outline-offset:2px}
+.hjm-x-copy svg{width:15px;height:15px}
+/* local time */
+.hjm-x-time{display:flex;align-items:center;gap:8px;margin-top:10px;font:400 13px/1.4 "Geist Mono",ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)}
+.hjm-x-time b{font-weight:500;color:var(--hjm-graphite,#4B4B52)}
+/* shortcut hint + modal */
+.hjm-x-hint{position:fixed;left:20px;bottom:72px;z-index:9990;font:400 12px/1 "Geist Mono",ui-monospace,monospace;color:var(--hjm-muted,#6E6E76);
+  background:var(--hjm-white,#fff);border:1px solid var(--hjm-line,#ECECEA);padding:9px 12px;border-radius:999px;opacity:0;transform:translateY(8px);
+  transition:opacity .4s,transform .4s;pointer-events:none}
+.hjm-x-hint.is-on{opacity:1;transform:none}
+kbd.hjm-x-k{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:6px;font:500 12px/1 "Geist Mono",ui-monospace,monospace;
+  color:var(--hjm-ink,#0B0B0C);background:var(--hjm-chip,#F4F4F2);border:1px solid var(--hjm-line-strong,#D6D6D3);border-bottom-width:2px}
+.hjm-x-modal{position:fixed;inset:0;z-index:100001;display:grid;place-items:center;padding:16px;background:rgba(11,11,12,.45);
+  opacity:0;pointer-events:none;transition:opacity .2s}
+.hjm-x-modal.is-on{opacity:1;pointer-events:auto}
+.hjm-x-panel{width:min(440px,100%);max-height:calc(100vh - 32px);overflow:auto;background:var(--hjm-white,#fff);color:var(--hjm-graphite,#4B4B52);
+  border:1px solid var(--hjm-line,#ECECEA);border-radius:var(--hjm-radius-lg,24px);padding:24px;box-shadow:0 30px 80px rgba(0,0,0,.25);
+  transform:translateY(10px) scale(.98);transition:transform .3s var(--hjm-ease-out,ease)}
+.hjm-x-modal.is-on .hjm-x-panel{transform:none}
+.hjm-x-panel h2{margin:0 0 4px;font:600 22px/1.2 "Geist",system-ui,sans-serif;letter-spacing:-.02em;color:var(--hjm-ink,#0B0B0C)}
+.hjm-x-panel p{margin:0 0 16px;font-size:14px;color:var(--hjm-muted,#6E6E76)}
+.hjm-x-list{list-style:none;margin:0;padding:0}
+.hjm-x-list li{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--hjm-line,#ECECEA);font-size:15px;color:var(--hjm-graphite,#4B4B52)}
+.hjm-x-list li:first-child{border-top:0}
+.hjm-x-close{position:absolute;opacity:0}
+/* game */
+.hjm-x-game{position:relative;width:100%;border-radius:var(--hjm-radius-lg,24px);overflow:hidden;background:var(--hjm-surface,#FAFAF9);
+  border:1px solid var(--hjm-line,#ECECEA);user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.hjm-x-game canvas{display:block;width:100%;height:100%;cursor:crosshair}
+.hjm-x-hud{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between;gap:12px;pointer-events:none;
+  font:500 13px/1 "Geist Mono",ui-monospace,monospace;color:var(--hjm-graphite,#4B4B52)}
+.hjm-x-hud span{background:var(--hjm-white,#fff);border:1px solid var(--hjm-line,#ECECEA);padding:8px 12px;border-radius:999px}
+.hjm-x-over{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:color-mix(in srgb,var(--hjm-surface,#FAFAF9) 82%,transparent);
+  backdrop-filter:blur(2px)}
+.hjm-x-over[hidden]{display:none}
+.hjm-x-over h3{margin:0 0 6px;font:600 clamp(22px,3vw,30px)/1.15 "Geist",system-ui,sans-serif;letter-spacing:-.02em;color:var(--hjm-ink,#0B0B0C)}
+.hjm-x-over p{margin:0 auto 18px;max-width:36ch;font-size:15px;color:var(--hjm-graphite,#4B4B52)}
+.hjm-x-btn{display:inline-flex;align-items:center;gap:8px;font:500 15px/1 "Geist",system-ui,sans-serif;padding:14px 22px;border-radius:999px;cursor:pointer;
+  background:var(--hjm-ink,#0B0B0C)!important;color:var(--hjm-white,#fff)!important;border:1px solid var(--hjm-ink,#0B0B0C)!important;text-decoration:none!important;transition:transform .2s}
+.hjm-x-btn:hover{transform:translateY(-1px)}
+.hjm-x-btn.is-ghost{background:transparent!important;color:var(--hjm-ink,#0B0B0C)!important;border-color:var(--hjm-line-strong,#D6D6D3)!important}
+.hjm-x-gamemodal .hjm-x-panel{width:min(760px,100%);padding:16px;position:relative}
+.hjm-x-gamemodal .hjm-x-game{height:min(62vh,460px)}
+.hjm-x-x{position:absolute;top:10px;right:10px;z-index:3;width:36px;height:36px;border-radius:999px;display:grid;place-items:center;cursor:pointer;
+  background:var(--hjm-white,#fff)!important;color:var(--hjm-ink,#0B0B0C)!important;border:1px solid var(--hjm-line-strong,#D6D6D3)!important;padding:0!important;font-size:18px;line-height:1}
+/* 404 */
+.hjm-404{max-width:1200px;margin:0 auto;padding:calc(var(--hjm-hd-h,84px) + clamp(40px,6vw,80px)) 24px clamp(64px,9vw,120px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hjm-404 .eyebrow{font:400 13px/1 "Geist Mono",ui-monospace,monospace;color:var(--hjm-cobalt,#2952E3);letter-spacing:.02em;margin:0 0 18px}
+.hjm-404 h1{margin:0 0 16px;font:600 clamp(2.5rem,4.44vw,4rem)/1.04 "Geist",system-ui,sans-serif;letter-spacing:-.035em;color:var(--hjm-ink,#0B0B0C)}
+.hjm-404 .lead{margin:0 0 28px;font-size:18px;line-height:1.6;color:var(--hjm-graphite,#4B4B52)}
+.hjm-404 .acts{display:flex;flex-wrap:wrap;gap:12px}
+.hjm-404 .hjm-x-game{height:clamp(320px,42vw,460px)}
+.hjm-404 .tip{margin-top:20px;font:400 13px/1.5 "Geist Mono",ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)}
+@media (max-width:860px){.hjm-404{grid-template-columns:1fr}}
+@media (hover:none){.hjm-x-hint,.hjm-x-kbdonly{display:none!important}}

@@ -1,0 +1,675 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/work/agency-os-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2798"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/agency-os-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2798"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/services/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2741"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/services/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2741"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/plugin-refactor-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2702"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/plugin-refactor-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2702"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/tools/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2696"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/tools/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2696"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/homepage-cleanup-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2694"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/homepage-cleanup-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2694"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/about/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2690"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/about/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2690"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/project-planner-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2686"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/project-planner-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2686"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/start-a-project/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2678"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/start-a-project/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2678"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/schema-generator-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2674"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/schema-generator-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2674"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/schema-generator/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2672"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/schema-generator/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2672"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/gbp-post-generator-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2666"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/gbp-post-generator-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2666"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/gbp-post-generator/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2665"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/gbp-post-generator/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2665"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/homepage-revamp-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2661"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/homepage-revamp-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2661"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/audit/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2660"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/audit/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2660"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/case-studies/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2644"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/case-studies/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2644"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/dads-life-lessons/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2612"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/dads-life-lessons/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2612"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/portfolio-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2390"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/portfolio-case-study/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2390"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2217"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/work/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2217"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1840"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1840"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/new-project/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1794"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/new-project/",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1794"
+        }
+      ]
+    },
+    {
+      "source": "/feed/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/comments/feed/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*/feed/",
+      "destination": "/:path*/",
+      "permanent": true
+    },
+    {
+      "source": "/category/uncategorized/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:slug/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
+    },
+    {
+      "source": "/wp-sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
+    },
+    {
+      "source": "/:type(page|post|category|post_tag|author)-sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/:path*/:name-:w(\\d+)x:h(\\d+).:ext(jpg|jpeg|png|gif|webp)",
+      "destination": "/wp-content/uploads/:path*/:name.:ext",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/:path*/:name-scaled.:ext(jpg|jpeg|png|webp)",
+      "destination": "/wp-content/uploads/:path*/:name.:ext",
+      "permanent": true
+    },
+    {
+      "source": "/how-its-built/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/building-agency-os-claude-agents-that-run-my-freelance-pipeline/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/cleaning-up-my-homepage-without-deleting-a-single-section/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/building-an-ai-project-planner-that-answers-clients-before-the-first-call/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/building-a-local-business-schema-generator-with-a-live-google-checklist/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/building-an-ai-google-business-profile-post-generator-with-guardrails/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/ai-seo-content-implementation/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/portfolio-62-to-98/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/headless-wordpress-astro/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/by-design-coaching/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/csell/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/dc-kettlebell-club/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/bordelons-plumbing/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/meetedgar/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/ibew-local-343/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/gregory-euclide/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/large-jewelry-store-speed-overhaul/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/storemapper/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/ronald-mcdonald-house-mn-wi/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/hiller-commercial-floors/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/healthcare-med-spa-sites/",
+      "destination": "/work/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/_astro/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/wp-content/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}

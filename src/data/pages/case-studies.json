@@ -1,0 +1,273 @@
+{
+ "id": 2644,
+ "path": "/case-studies/",
+ "title": "Case Studies",
+ "modified": "2026-11-13T09:11:55",
+ "seo": {
+  "title": "Case Studies – WordPress, Speed & Headless Builds | HJ Miranda",
+  "description": "Case studies by HJ Miranda: how I build, fix and speed up WordPress sites, from a 62 to 98 PageSpeed rebuild to a headless WordPress + Astro experiment.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Studies – WordPress, Speed & Headless Builds | HJ Miranda",
+  "ogDescription": "Case studies by HJ Miranda: how I build, fix and speed up WordPress sites, from a 62 to 98 PageSpeed rebuild to a headless WordPress + Astro experiment.",
+  "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/case-studies/",
+     "url": "{SITE}/case-studies/",
+     "name": "Case Studies – WordPress, Speed & Headless Builds | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "datePublished": "2026-11-13T09:11:08+00:00",
+     "dateModified": "2026-11-13T09:11:55+00:00",
+     "description": "Case studies by HJ Miranda: how I build, fix and speed up WordPress sites, from a 62 to 98 PageSpeed rebuild to a headless WordPress + Astro experiment.",
+     "breadcrumb": {
+      "@id": "{SITE}/case-studies/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/case-studies/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/case-studies/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Case Studies"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2644 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2644",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2644.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2644",
+  "elementorId": "2644",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "7ac5c22",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "172ed3a",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "b3a1d60",
+       "tag": "div",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "CASE STUDIES"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "35ec51e",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "How I build, fix and <span>speed up</span> sites"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "860f40c",
+       "cls": "elementor-widget__width-initial elementor-widget-laptop__width-inherit",
+       "html": "Longer write-ups of real projects: the problem, the decisions, the code, and results I measured. Newest first."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "63c6e8e",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "html",
+     "w": "shortcode",
+     "id": "b89196e",
+     "wrapCls": "elementor-shortcode",
+     "html": "<div class=\"hjm-cs-grid\"><article class=\"hjm-cs-card is-featured\"><a class=\"hjm-cs-media\" href=\"/work/agency-os-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img fetchpriority=\"high\" decoding=\"async\" width=\"800\" height=\"450\" src=\"wp:2026/12/agency-os-office-1.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Agency OS Office view with demo data: staff for each department work at their desks while their jobs run, with an office chat log beside the room\" loading=\"eager\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · AI agents</span><h3 class=\"hjm-cs-title\"><a href=\"/work/agency-os-case-study/\">Building Agency OS: Claude agents that run my freelance pipeline</a></h3><p class=\"hjm-cs-metric\">19 departments · 133 features live · 19,000+ lines</p><p class=\"hjm-cs-summary\">A Next.js, Supabase and Python platform where Claude agents find leads, check sites and draft outreach, all in one queue I approve.</p><ul class=\"hjm-cs-tags\"><li>Next.js</li><li>Claude API</li><li>Supabase</li><li>Python</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/plugin-refactor-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/hjm-site-plugin-cover-1.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Plugin refactor case study cover: the hjm-site plugin file tree beside a Site check card with 38 of 38 checks passed\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/plugin-refactor-case-study/\">Making my portfolio safe to update: from 23 snippets to one plugin</a></h3><p class=\"hjm-cs-metric\">51 stable classes · 73 automated checks · 0 features lost</p><p class=\"hjm-cs-summary\">Stable section classes, a one-minute Site check and a single versioned plugin, so Elementor updates can’t quietly break the site.</p><ul class=\"hjm-cs-tags\"><li>PHP</li><li>Refactoring</li><li>Elementor</li><li>QA automation</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/homepage-cleanup-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/homepage-cleanup-cover.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Homepage cleanup case study cover: the homepage section list before and after, with four sections moved to the About and audit pages\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/homepage-cleanup-case-study/\">Cleaning up my homepage without deleting a single section</a></h3><p class=\"hjm-cs-metric\">~47% shorter homepage · 4 sections moved · 0 deleted</p><p class=\"hjm-cs-summary\">Four sections moved to a new About page and the audit page, cutting the homepage almost in half with nothing deleted.</p><ul class=\"hjm-cs-tags\"><li>UX</li><li>Information architecture</li><li>Elementor</li><li>Code Snippets</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/project-planner-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/project-planner-case-study-cover.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Project planner case study cover: a generated project plan with a good-fit badge and a four-phase timeline, beside a note that the plan was emailed\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/project-planner-case-study/\">Building an AI project planner that answers clients before the first call</a></h3><p class=\"hjm-cs-metric\">~6s per plan · 0 prices shown · 2 places each brief lands</p><p class=\"hjm-cs-summary\">Visitors describe their project and get a tailored plan with phases, a timeline and a budget fit check, by email too, while the brief lands in my inbox.</p><ul class=\"hjm-cs-tags\"><li>Claude API</li><li>WP REST API</li><li>Turnstile</li><li>Lead intake</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/schema-generator-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/schema-generator-case-study-cover.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Schema generator case study cover: a JSON-LD code card for a med spa beside a Google checklist with every item passed\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/schema-generator-case-study/\">Building a local business schema generator with a live Google checklist</a></h3><p class=\"hjm-cs-metric\">11 business types · 9 checklist items · 0 data sent anywhere</p><p class=\"hjm-cs-summary\">A free in-browser tool that turns a business’s details into Google-ready JSON-LD, with a live checklist of what Google requires and recommends.</p><ul class=\"hjm-cs-tags\"><li>Schema.org</li><li>JSON-LD</li><li>Local SEO</li><li>Vanilla JS</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/gbp-post-generator-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/gbp-post-generator-case-study-cover.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"GBP post generator case study cover: a Google Business Profile post draft beside a guardrail checklist with every check passed and an Approved button\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/gbp-post-generator-case-study/\">Building an AI Google Business Profile post generator with guardrails</a></h3><p class=\"hjm-cs-metric\">3 drafts per brief · 6 guardrail checks · 0 auto-published posts</p><p class=\"hjm-cs-summary\">A live tool where AI drafts Google Business Profile posts, server-side guardrails flag risky wording, and a person reviews and approves before anything goes out.</p><ul class=\"hjm-cs-tags\"><li>Claude API</li><li>WP REST API</li><li>Guardrails</li><li>Local SEO</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/homepage-revamp-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/homepage-revamp-case-study-cover.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Homepage revamp case study cover: a sketch of the new hjmiranda.com homepage with a 97 PageSpeed ring, stats strip, code card, six cat avatars and a 62 to 98 before/after slider\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/homepage-revamp-case-study/\">How I rebuilt my homepage into an interactive portfolio in one day</a></h3><p class=\"hjm-cs-metric\">13 sections redesigned or new · 0 new plugins · 1 day</p><p class=\"hjm-cs-summary\">A full homepage revamp on Elementor Free: bento layouts, live PageSpeed and time-zone data, an AI fit checker, a before/after slider, an FAQ with schema and a mobile carousel, with no new plugins.</p><ul class=\"hjm-cs-tags\"><li>Elementor</li><li>Code Snippets</li><li>Vanilla JS</li><li>Claude API</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"https://lab.hjmiranda.com/how-its-built/\" target=\"_blank\" rel=\"noopener\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/11/hjm-lab-astro-case-study.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"Case study card: headless WordPress and Astro pipeline with a mobile PageSpeed score of 100\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"https://lab.hjmiranda.com/how-its-built/\" target=\"_blank\" rel=\"noopener\">Headless WordPress + Astro: same portfolio, two stacks</a></h3><p class=\"hjm-cs-metric\">100 mobile PageSpeed · 0.8 s LCP · 0 KB JavaScript</p><p class=\"hjm-cs-summary\">I rebuilt my portfolio as a static Astro site that reads its content from WordPress through the REST API, then compared both versions on speed, page weight and editing.</p><ul class=\"hjm-cs-tags\"><li>Astro</li><li>Headless WordPress</li><li>REST API</li><li>Cloudflare Pages</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study ↗</span></div></article><article class=\"hjm-cs-card\"><a class=\"hjm-cs-media\" href=\"/work/portfolio-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"500\" src=\"wp:2026/10/hjm-case-study-card.webp\" class=\"hjm-cs-img wp-post-image\" alt=\"\"></a><div class=\"hjm-cs-body\"><span class=\"hjm-cs-eyebrow\">Case study · WordPress</span><h3 class=\"hjm-cs-title\"><a href=\"/work/portfolio-case-study/\">How I built hjmiranda.com and took it from 62 to 98 on PageSpeed</a></h3><p class=\"hjm-cs-metric\">62 → 98 mobile PageSpeed · LCP 7.7 s → 2.1 s</p><p class=\"hjm-cs-summary\">A design system first, a clean Elementor build, custom CSS and JavaScript where the builder stops, real SEO and schema, and LiteSpeed tuning that took mobile PageSpeed from 62 to 98.</p><ul class=\"hjm-cs-tags\"><li>Elementor</li><li>Custom CSS &amp; JS</li><li>LiteSpeed Cache</li><li>Schema</li></ul><span class=\"hjm-cs-more\" aria-hidden=\"true\">Read the case study →</span></div></article></div>"
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "47ec2ac",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-47ec2ac",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "2b8080a",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4d43229",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "57d69b7",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "5ef8c2c",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "button",
+     "w": "button",
+     "id": "c97cf04",
+     "cls": "btn-primary btn-white",
+     "href": "/#contact",
+     "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+     "linkAttrs": {},
+     "text": "Let's talk"
+    }
+   ]
+  }
+ ]
+}

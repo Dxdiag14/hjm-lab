@@ -1,0 +1,166 @@
+---
+/**
+ * Renders one node of a page: a container (box) or a widget.
+ * Containers render their children with <Astro.self />, so one component draws
+ * the whole tree. The markup and class names match Elementor's, which is why
+ * the original Elementor CSS still applies without loading Elementor itself.
+ */
+import { optimize, resolveHtml } from "../lib/images";
+import site from "../data/site.json";
+
+interface Props {
+  node: any;
+  eager?: boolean; // first image on the page: load it right away (LCP)
+}
+
+const { node: n, eager = false } = Astro.props;
+const join = (...c: (string | false | undefined)[]) => c.filter(Boolean).join(" ");
+const html = async (s?: string) => resolveHtml(s);
+
+let img: Awaited<ReturnType<typeof optimize>> | null = null;
+if ((n.t === "image" || n.t === "imageBox") && n.img) img = await optimize(n.img.src, n.img.width);
+
+const widgetCls = n.t !== "box" && n.w
+  ? join("elementor-element", `elementor-element-${n.id}`, n.cls, "elementor-widget", `elementor-widget-${n.w}`)
+  : "";
+const attrs = n.attrs ?? {};
+if (attrs.style) attrs.style = await html(attrs.style);
+
+const imgTag = img && {
+  src: img.src, srcset: img.srcset, sizes: img.sizes, width: img.width, height: img.height,
+  alt: n.img.alt, class: n.img.cls,
+  loading: eager || n.img.loading === "eager" ? "eager" : "lazy",
+  fetchpriority: eager ? "high" : undefined,
+  decoding: "async"
+};
+---
+{n.t === "box" && (
+  <div
+    class={join("elementor-element", `elementor-element-${n.id}`, n.cls, `e-${n.layout}`, n.boxed ? "e-con-boxed" : "e-con-full", "e-con", `e-${n.level}`, n.level === "parent" && "e-lazyloaded")}
+    data-id={n.id}
+    data-element_type="container"
+    {...attrs}
+  >
+    {n.boxed
+      ? <div class="e-con-inner">{n.children.map((c: any, i: number) => <Astro.self node={c} eager={eager && i === 0} />)}</div>
+      : n.children.map((c: any, i: number) => <Astro.self node={c} eager={eager && i === 0} />)}
+  </div>
+)}
+
+{n.t === "heading" && (
+  <div class={widgetCls} data-id={n.id} {...attrs}>
+    <Fragment set:html={`<${n.tag} class="${n.titleCls}">${await html(n.html)}</${n.tag}>`} />
+  </div>
+)}
+
+{n.t === "text" && <div class={widgetCls} data-id={n.id} {...attrs} set:html={await html(n.html)} />}
+
+{n.t === "image" && (
+  <div class={widgetCls} data-id={n.id} {...attrs}>
+    {n.caption ? (
+      <figure class="wp-caption">
+        {n.link ? <a href={n.link}><img {...imgTag} /></a> : <img {...imgTag} />}
+        <figcaption class="widget-image-caption wp-caption-text" set:html={n.caption} />
+      </figure>
+    ) : n.link ? <a href={n.link}><img {...imgTag} /></a> : <img {...imgTag} />}
+  </div>
+)}
+
+{n.t === "imageBox" && (
+  <div class={widgetCls} data-id={n.id} {...attrs}>
+    <div class="elementor-image-box-wrapper">
+      {img && (
+        <figure class="elementor-image-box-img">
+          {n.link ? <a href={n.link} tabindex="-1"><img {...imgTag} /></a> : <img {...imgTag} />}
+        </figure>
+      )}
+      <div class="elementor-image-box-content">
+        {n.title && (
+          <Fragment set:html={`<${n.titleTag} class="elementor-image-box-title">${n.link ? `<a href="${n.link}">${n.title}</a>` : n.title}</${n.titleTag}>`} />
+        )}
+        {n.desc && <p class="elementor-image-box-description" set:html={await html(n.desc)} />}
+      </div>
+    </div>
+  </div>
+)}
+
+{n.t === "button" && (
+  <div class={widgetCls} data-id={n.id} {...attrs}>
+    <a class={n.linkCls} href={n.href} {...n.linkAttrs}>
+      <span class="elementor-button-content-wrapper">
+        {n.icon && <span class={join("elementor-button-icon", n.iconAlign && `elementor-align-icon-${n.iconAlign}`)} set:html={n.icon} />}
+        <span class="elementor-button-text" set:html={n.text} />
+      </span>
+    </a>
+  </div>
+)}
+
+{n.t === "list" && (
+  <div class={widgetCls} data-id={n.id} {...attrs}>
+    <ul class={n.ulCls}>
+      {n.items.map((it: any) => {
+        const inner = `${it.icon ? `<span class="elementor-icon-list-icon">${it.icon}</span>` : ""}<span class="elementor-icon-list-text">${it.html}</span>`;
+        return <li class={it.liCls}>{it.href ? <a href={it.href} set:html={inner} /> : <Fragment set:html={inner} />}</li>;
+      })}
+    </ul>
+  </div>
+)}
+
+{n.t === "nav" && (
+  /* Desktop: the ElementsKit menu, as on WordPress.
+     Mobile: hjmiranda.com shows a full-screen menu that a footer script builds
+     on click. Here it is built at build time and opened by a hidden checkbox:
+     the hamburger is a <label> for it, and no-js.css styles the open state. */
+  <div class={widgetCls} data-id={n.id} {...attrs}>
+    <div class="elementor-widget-container">
+      <nav {...n.navAttrs}>
+        <input type="checkbox" id={`nav-${n.id}`} class="hjm-nav-toggle" aria-label="Menu" />
+        <label for={`nav-${n.id}`} class="elementskit-menu-hamburger elementskit-menu-toggler hjm-burger" aria-hidden="true"></label>
+        <div class="hjm-nav" role="dialog" aria-label="Site menu">
+          <div class="hjm-nav-inner">
+            <nav aria-label="Main">
+              <ol class="hjm-nav-list">
+                {n.items.map((it: any, i: number) => {
+                  const current = Astro.url.pathname === it.href && it.href !== "/";
+                  return (
+                    <li>
+                      <a href={it.href} style={`--i:${i}`} class={current ? "is-current" : undefined} aria-current={current ? "page" : undefined}>
+                        <span class="n">{String(i + 1).padStart(2, "0")}</span><span class="t">{it.text}</span>
+                        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
+            <div class="hjm-nav-foot">
+              <div class="hjm-nav-status"><span class="dot" aria-hidden="true"></span><span>{site.menu.status}</span></div>
+              <div class="hjm-nav-mail"><a href={`mailto:${site.menu.email}`}>{site.menu.email}</a></div>
+              <div class="hjm-nav-row">
+                {site.menu.social.map(([label, href]) => <a href={href} target={href.startsWith("http") ? "_blank" : undefined} rel={href.startsWith("http") ? "noopener" : undefined}>{label}</a>)}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="ekit-megamenu-main-menu" class={n.containerCls}>
+          <ul class={n.ulCls}>
+            {n.items.map((it: any) => {
+              const current = Astro.url.pathname === it.href;
+              return (
+                <li class={join(it.liCls, current && "current-menu-item active")}>
+                  <a class={join(it.aCls, current && "active")} href={it.href} aria-current={current ? "page" : undefined}>{it.text}</a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+)}
+
+{(n.t === "html" || n.t === "raw") && (
+  n.w
+    ? <div class={widgetCls} data-id={n.id} {...attrs}>{n.wrapCls ? <div class={n.wrapCls} set:html={await html(n.html)} /> : <Fragment set:html={await html(n.html)} />}</div>
+    : <Fragment set:html={await html(n.html)} />
+)}

@@ -1,0 +1,1052 @@
+{
+ "id": 1840,
+ "path": "/",
+ "title": "Homepage",
+ "modified": "2026-12-13T12:25:05",
+ "seo": {
+  "title": "HJ Miranda – AI and Full-Stack Developer | WordPress & Claude",
+  "description": "AI and full-stack developer with 5 years shipping web software for U.S. agencies. WordPress and Elementor builds, custom code, and AI agents on the Claude API.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "HJ Miranda – AI and Full-Stack Developer | WordPress & Claude",
+  "ogDescription": "AI and full-stack developer with 5 years shipping web software for U.S. agencies. WordPress and Elementor builds, custom code, and AI agents on the Claude API.",
+  "ogImage": "wp:2026/12/og-image-ai-fullstack-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/",
+     "url": "{SITE}/",
+     "name": "HJ Miranda – AI and Full-Stack Developer | WordPress & Claude",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/10/Hiller-Commercial-Floors-1024x310.webp",
+     "datePublished": "2026-05-01T08:03:52+00:00",
+     "dateModified": "2026-12-13T12:25:05+00:00",
+     "description": "AI and full-stack developer with 5 years shipping web software for U.S. agencies. WordPress and Elementor builds, custom code, and AI agents on the Claude API.",
+     "breadcrumb": {
+      "@id": "{SITE}/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+     "width": 2552,
+     "height": 773,
+     "caption": "Hiller Commercial Floors website built with Elementor and WooCommerce"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Homepage"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "home wp-singular page-template page-template-elementor_header_footer page page-id-1840 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-1840",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-1840.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementor_assets_css_widget-divider.min.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-hjm-gbp-css-83bc8f.css",
+  "inline-hjm-tools-1c5a1c.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "inline-hjm-exp-d68ec2.css",
+  "inline-hjm-hero2-60f985.css",
+  "inline-hjm-tk-827f60.css",
+  "inline-hjm-svc-97fa02.css",
+  "inline-hjm-pc-5ee441.css",
+  "inline-hjm-x2-517c5b.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-1840",
+  "elementorId": "1840",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "e799f20",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-e799f20 hjm-sec-hero",
+   "children": [
+    {
+     "t": "box",
+     "id": "73b2b97",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "b954357",
+       "cls": "availability-badge",
+       "tag": "div",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Available for freelance projects"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "0d88ab9",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<span>AI and full-stack</span> <br> development, shipped fast <br> and reviewed by hand."
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "db0a616",
+       "cls": "elementor-widget__width-initial elementor-widget-laptop__width-inherit",
+       "html": "<p>I’m HJ, a Manila-based developer with 5 years of shipping production web software for U.S. agencies. I build fast, SEO-ready WordPress and Elementor sites, write custom code where builders stop, and build AI agents and tools on the Claude API that get reviewed by hand before they go live.</p>"
+      },
+      {
+       "t": "box",
+       "id": "83b743f",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "button",
+         "w": "button",
+         "id": "7ba7017",
+         "cls": "btn-primary",
+         "href": "#work",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {},
+         "text": "View my work"
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "6dfe762",
+         "cls": "btn-secondary hjm-e-6dfe762",
+         "href": "/wp-content/uploads/2026/12/HJ-Miranda-Resume.pdf",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {
+          "target": "_blank"
+         },
+         "text": "Download resume"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "4bdb95f",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "cls": "elementor-hidden-tablet elementor-hidden-mobile hjm-e-4bdb95f",
+     "attrs": {
+      "data-settings": "{\"background_background\":\"classic\"}"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "6bcba82",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-6bcba82 hjm-sec-intro",
+   "children": [
+    {
+     "t": "box",
+     "id": "eb1a623",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-eb1a623",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "ecbaaaa",
+       "titleTag": "div",
+       "title": "5 yrs",
+       "desc": "Shipping web software for U.S. agencies"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "db7d81b",
+       "titleTag": "div",
+       "title": "6s → 2.5s",
+       "desc": "WooCommerce load time, with 12% more conversions"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "60876d6",
+       "titleTag": "div",
+       "title": "30 min",
+       "desc": "Per page update with a Claude workflow I built, down from 2 to 3 hours"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "15b976e",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-15b976e hjm-sec-work",
+   "attrs": {
+    "id": "work",
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d89a20f",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "978c22f",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "f0cab83",
+         "tag": "h2",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Sites I've built and shipped"
+        }
+       ]
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "32ee509",
+       "cls": "elementor-widget__width-initial elementor-widget-tablet__width-inherit",
+       "html": "<p>Public projects for agencies and their clients. My newest healthcare and med spa work is under NDA, so I walk through it on a call instead.</p>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "ca8103a",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-ca8103a",
+     "children": [
+      {
+       "t": "box",
+       "id": "826b676",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-826b676",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "133806e",
+         "img": {
+          "src": "wp:2026/10/Hiller-Commercial-Floors.webp",
+          "alt": "Hiller Commercial Floors website built with Elementor and WooCommerce",
+          "width": 800,
+          "height": 242,
+          "cls": "attachment-large size-large",
+          "loading": "eager"
+         }
+        },
+        {
+         "t": "box",
+         "id": "d59ec47",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "3fea0d6",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "ad9d6c6",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WooCommerce"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "23f683a",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "d89c012",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Custom PHP"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "c644236",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Hiller Commercial Floors"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "5363354",
+           "html": "Elementor and WooCommerce build for a commercial flooring company. The product pages are almost all custom code, plus quote and estimate requests across the site."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "45c799a",
+           "cls": "text-link",
+           "href": "https://www.hillerfloors.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "5b04113",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-5b04113",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "58565d4",
+         "img": {
+          "src": "wp:2026/10/Ronald-McDonald-House-MN-WI.webp",
+          "alt": "Ronald McDonald House of Minnesota & Western Wisconsin website homepage",
+          "width": 800,
+          "height": 393,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "b7b78b4",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "2f6bf30",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "8153803",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "89c9a62",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "072b33e",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Nonprofit"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7280471",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Ronald McDonald House MN &amp; WI"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "13d6ba1",
+           "html": "Full Elementor build with mega menu, donation and volunteer flows, and accessible, descriptive image alt text throughout."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "a4a75c5",
+           "cls": "text-link",
+           "href": "https://www.ronaldmcdonaldhousemnwi.org/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "c28b1bb",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-c28b1bb",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "5cba79b",
+         "img": {
+          "src": "wp:2026/10/Storemapper.webp",
+          "alt": "Storemapper store locator website built in Webflow",
+          "width": 800,
+          "height": 276,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "b5a7ddd",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "42dff52",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "a95c924",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Webflow"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "19950ba",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "CMS"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "51b876e",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "SaaS"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "dda179c",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Storemapper"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "168429b",
+           "html": "Webflow marketing site for a store locator app. I built most of the pages and much of the site’s custom functionality."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "19fa09a",
+           "cls": "text-link",
+           "href": "https://www.storemapper.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "d8ff311",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-d8ff311",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "24a4ec2",
+         "img": {
+          "src": "wp:2026/10/IBEW-Local-343.webp",
+          "alt": "IBEW Local 343 union website homepage",
+          "width": 800,
+          "height": 251,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "cff745a",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "ba21bc7",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "c1e4fcf",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "4fbe733",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "0d7e5bb",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Union"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "606f6b2",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "IBEW Local 343"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "341c6cb",
+           "html": "Full build for a southern Minnesota electricians’ union, with events, a members-only login and member resources."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "5c3bfeb",
+           "cls": "text-link",
+           "href": "https://www.ibewlocal343.org/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "button",
+     "w": "button",
+     "id": "2c7dbc6",
+     "cls": "btn-secondary hjm-e-2c7dbc6 elementor-align-center",
+     "href": "/work/",
+     "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+     "linkAttrs": {},
+     "text": "View all projects",
+     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"M13 6l6 6-6 6\"></path></svg>"
+    },
+    {
+     "t": "box",
+     "id": "ab3e069",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "cls": "case-study-card",
+     "children": [
+      {
+       "t": "box",
+       "id": "cae4235",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-e-cae4235",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "9355695",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "0c1b291",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Case study"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "05108f3",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "How I took my own portfolio from 62 to 98 on PageSpeed"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "9f405cf",
+           "html": "<p>The design system, Elementor build, custom CSS and JavaScript, SEO and schema, documented step by step.</p>"
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "1a07fa8",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "25f8e14",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "imageBox",
+             "w": "image-box",
+             "id": "69f5ec1",
+             "titleTag": "h3",
+             "title": "62 → 98",
+             "desc": "Mobile PageSpeed"
+            },
+            {
+             "t": "imageBox",
+             "w": "image-box",
+             "id": "cc67770",
+             "titleTag": "h3",
+             "title": "2.1s",
+             "desc": "Largest Contentful Paint"
+            }
+           ]
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "5b21fb1",
+           "cls": "btn-primary btn-white",
+           "href": "/work/portfolio-case-study",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {},
+           "text": "Read the case study"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "351cdd2",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-sec-ai",
+   "attrs": {
+    "id": "ai-work",
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "7f2d049",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "b8981b3",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "7c71bfc",
+         "tag": "h2",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "AI tools I've built and shipped"
+        }
+       ]
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "2e5a472",
+       "cls": "elementor-widget__width-initial elementor-widget-tablet__width-inherit",
+       "html": "<p>Production AI, not demos. Agents and workflows on the Claude API, with a person approving anything that goes out.</p>"
+      }
+     ]
+    },
+    {
+     "t": "html",
+     "w": "html",
+     "id": "cf604a3",
+     "html": "<div class=\"hjm-aiw\">\n  <article class=\"c is-feature\">\n    <a class=\"media\" href=\"/work/agency-os-case-study/\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" src=\"wp:2026/12/agency-os-overview-1.webp\" width=\"1024\" height=\"640\" decoding=\"async\" alt=\"Agency OS Overview page with demo data: what needs attention, an outreach chart, hot leads and job matches\"></a>\n    <div class=\"body\">\n      <p class=\"k\">Personal project · in daily use</p>\n      <h3>Agency OS</h3>\n      <p>A 19,000-line Next.js and Python platform that runs my freelance pipeline. Claude agents find leads, score job posts and draft outreach, and nothing goes out without my approval.</p>\n      <p class=\"stk\">Next.js 15 · TypeScript · Supabase · Python · Claude API · MCP</p>\n      <a href=\"/work/agency-os-case-study/\">Read the case study →</a>\n      <p class=\"shot\">Screenshot uses demo data</p>\n    </div>\n  </article>\n  <article class=\"c\">\n    <p class=\"k\">Client work · under NDA</p>\n    <h3>Claude content workflow</h3>\n    <p>A workflow I built for a U.S. agency's WordPress sites. Page updates went from 2 to 3 hours to under 30 minutes.</p>\n    <p class=\"stk\">Claude · WordPress · Elementor</p>\n    <a href=\"#contact\">Ask how it works →</a>\n  </article>\n  <article class=\"c\">\n    <p class=\"k\">Free tools</p>\n    <h3>Try the tools on this site</h3>\n    <p>A project planner, a website audit, a local schema generator and more, all built and running on this site.</p>\n    <a href=\"/tools/\">Open the tools →</a>\n  </article>\n</div>"
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "dc855c1",
+   "layout": "flex",
+   "boxed": false,
+   "level": "parent",
+   "children": [
+    {
+     "t": "html",
+     "w": "shortcode",
+     "id": "02c916f",
+     "wrapCls": "elementor-shortcode",
+     "html": "<section class=\"hjm-tm\" aria-labelledby=\"hjm-tm-h\"><div class=\"hjm-tm-in\"><div class=\"tm-box\"><div class=\"tm-side\"><h2 id=\"hjm-tm-h\">What people say about working with me</h2><p class=\"sub\">Real messages from my manager and from client teams I’ve worked with. Names are left out because these were private conversations.</p><div class=\"tm-ctrl\"><button type=\"button\" class=\"tm-btn tm-prev\" aria-label=\"Previous testimonial\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 6l-6 6 6 6\"></path></svg></button><button type=\"button\" class=\"tm-btn tm-next\" aria-label=\"Next testimonial\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"></path></svg></button><span class=\"tm-count\"><b class=\"tm-cur\">01</b> / 04</span><button type=\"button\" class=\"tm-pause\" aria-label=\"Pause auto-play\"><svg class=\"i-pause\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14M16 5v14\"></path></svg><svg class=\"i-play\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 5l12 7-12 7z\"></path></svg></button></div><div class=\"tm-dots\" role=\"group\" aria-label=\"Choose a testimonial\"></div></div><div class=\"tm-stage\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Testimonials\" aria-live=\"off\"><div class=\"tm-s is-on\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 4\"><span class=\"q\" aria-hidden=\"true\">“</span><blockquote>Shout out to HJ for figuring out how to use Claude to help implement content on our WordPress sites. It’s reduced the time needed to implement content by 1/4!!!!</blockquote><div class=\"tm-who\"><span class=\"av\" aria-hidden=\"true\">M</span><span><b>Manager</b><small>U.S. web agency</small></span></div></div><div class=\"tm-s\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 4\" aria-hidden=\"true\"><span class=\"q\" aria-hidden=\"true\">“</span><blockquote>WOW! It worked!!!</blockquote><p class=\"ctx\">After I fixed the duplicate URLs and invalid structured data flagged by Semrush and Google’s Rich Results Test.</p><div class=\"tm-res\"><span class=\"n\">−21</span><span class=\"l\">site errors</span><span class=\"n\">83%</span><span class=\"l\">site health, up 6 points</span></div><div class=\"tm-who\"><span class=\"av\" aria-hidden=\"true\">S</span><span><b>Marketing lead</b><small>Store-locator SaaS · via Delesign</small></span></div></div><div class=\"tm-s\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"3 of 4\" aria-hidden=\"true\"><span class=\"q\" aria-hidden=\"true\">“</span><blockquote>You did great work and were super easy to work with.</blockquote><p class=\"ctx\">Website projects for a brand messaging and content consultancy.</p><div class=\"tm-who\"><span class=\"av\" aria-hidden=\"true\">B</span><span><b>Brand messaging &amp; content consultant</b><small>B2B, B2C and nonprofit clients · via Delesign</small></span></div></div><div class=\"tm-s\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"4 of 4\" aria-hidden=\"true\"><span class=\"q\" aria-hidden=\"true\">“</span><blockquote>These look great now! … You’re a rockstar!</blockquote><p class=\"ctx\">Blog layout and category browsing updates.</p><div class=\"tm-who\"><span class=\"av\" aria-hidden=\"true\">C</span><span><b>Content team</b><small>Social media scheduling SaaS · via Delesign</small></span></div></div><div class=\"tm-bar\" aria-hidden=\"true\"><i></i></div></div></div></div></section><style>\n.hjm-tm{padding:100px 40px;background:var(--hjm-white,#fff);border-top:1px solid var(--hjm-line,#ECECEA)}\n.hjm-tm-in{max-width:1440px;margin:0 auto}\n.hjm-tm .tm-box{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px 72px;padding:clamp(32px,5vw,64px);border-radius:12px;background:#0B0B0C;color:#F4F4F2;overflow:hidden;isolation:isolate}\nhtml[data-theme=\"dark\"] .hjm-tm .tm-box{border:1px solid rgba(255,255,255,.1)}\n.hjm-tm .tm-side{display:flex;flex-direction:column;gap:16px;min-width:0}\n.hjm-tm .eb{margin:0!important;font:400 13px/1.4 \"Geist Mono\",ui-monospace,monospace!important;letter-spacing:.04em;text-transform:uppercase;color:#8AA6FF!important}\n.hjm-tm h2{margin:0!important;font:600 clamp(2rem,3.05vw,2.75rem)/1.1 \"Geist\",system-ui,sans-serif!important;letter-spacing:-.03em;color:#F4F4F2!important}\n.hjm-tm .sub{margin:0!important;font-size:15.5px!important;line-height:1.6!important;color:rgba(244,244,242,.68)!important}\n.hjm-tm .tm-ctrl{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:20px}\n.hjm-tm .tm-btn,.hjm-tm .tm-pause{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.22);color:#F4F4F2;transition:background .2s,border-color .2s,transform .2s}\n.hjm-tm .tm-pause{width:36px;height:36px;margin-left:auto;border-color:rgba(255,255,255,.14)}\n.hjm-tm .tm-btn:hover,.hjm-tm .tm-btn:focus,.hjm-tm .tm-pause:hover,.hjm-tm .tm-pause:focus{background:#F4F4F2!important;border-color:#F4F4F2!important;color:#0B0B0C!important}\n.hjm-tm .tm-btn:focus-visible,.hjm-tm .tm-pause:focus-visible,.hjm-tm .tm-dot:focus-visible{outline:2px solid #8FA6FF;outline-offset:3px}\n.hjm-tm .tm-btn svg,.hjm-tm .tm-pause svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n.hjm-tm .tm-pause svg{width:15px;height:15px}\n.hjm-tm .tm-pause .i-play{display:none;fill:currentColor;stroke:none}\n.hjm-tm .tm-pause.paused .i-pause{display:none}.hjm-tm .tm-pause.paused .i-play{display:block}\n.hjm-tm .tm-count{margin-left:6px;font:400 14px/1 \"Geist Mono\",ui-monospace,monospace;color:rgba(244,244,242,.55)}\n.hjm-tm .tm-count b{font-weight:400;color:#F4F4F2}\n.hjm-tm .tm-dots{display:flex;gap:8px}\n.hjm-tm .tm-dot{all:unset;cursor:pointer;width:28px;height:4px;border-radius:4px;background:rgba(255,255,255,.2);transition:background .3s,width .3s}\n.hjm-tm .tm-dot[aria-current=\"true\"]{width:44px;background:#8FA6FF}\n.hjm-tm .tm-stage{position:relative;display:grid;min-width:0;touch-action:pan-y}\n.hjm-tm .tm-s{grid-area:1/1;display:flex;flex-direction:column;gap:22px;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .5s ease,transform .6s cubic-bezier(.16,1,.3,1),visibility 0s .5s}\n.hjm-tm .tm-s.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .5s ease .1s,transform .6s cubic-bezier(.16,1,.3,1) .1s,visibility 0s}\n.hjm-tm .q{display:block;height:44px;font:600 96px/1 \"Geist\",system-ui,sans-serif;color:#8FA6FF}\n.hjm-tm blockquote{margin:0!important;padding:0!important;border:0!important;background:none!important;font:500 clamp(1.5rem,2.35vw,2.15rem)/1.32 \"Geist\",system-ui,sans-serif!important;letter-spacing:-.02em;font-style:normal!important;color:#F4F4F2!important}\n.hjm-tm .ctx{margin:-6px 0 0!important;font:400 14px/1.6 \"Geist Mono\",ui-monospace,monospace!important;color:rgba(244,244,242,.55)!important;max-width:58ch}\n.hjm-tm .tm-res{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:16px 20px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);align-self:flex-start}\n.hjm-tm .tm-res .n{font:600 34px/1 \"Geist\",system-ui,sans-serif;letter-spacing:-.03em;color:#F4F4F2}\n.hjm-tm .tm-res .l{font:400 14px/1.3 \"Geist\",system-ui,sans-serif;color:rgba(244,244,242,.75);margin-right:10px}\n.hjm-tm .tm-who{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}\n.hjm-tm .av{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:600 17px/1 \"Geist\",system-ui,sans-serif;color:#fff;background:var(--hjm-cobalt,#2952E3)}\n.hjm-tm .tm-who b{display:block;font:600 16px/1.3 \"Geist\",system-ui,sans-serif;color:#F4F4F2}\n.hjm-tm .tm-who small{display:block;margin-top:3px;font:400 13.5px/1.35 \"Geist\",system-ui,sans-serif;color:rgba(244,244,242,.6)}\n.hjm-tm .tm-bar{position:absolute;left:0;right:0;bottom:-28px;height:2px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden}\n.hjm-tm .tm-bar i{display:block;height:100%;width:0;background:#8FA6FF}\n.hjm-tm .tm-box.playing .tm-bar i{animation:tmbar 8s linear forwards}\n@keyframes tmbar{to{width:100%}}\n@media (prefers-reduced-motion:reduce){.hjm-tm .tm-s,.hjm-tm .tm-s.is-on{transition:none;transform:none}}\n@media(max-width:1024px){.hjm-tm .tm-box{grid-template-columns:1fr;gap:14px}.hjm-tm .tm-stage{margin:18px 0 8px}.hjm-tm .tm-side{display:contents}.hjm-tm .eb,.hjm-tm h2,.hjm-tm .sub{order:0}.hjm-tm .tm-stage{order:1}.hjm-tm .tm-ctrl{order:2;margin-top:12px;padding-top:0}.hjm-tm .tm-dots{order:3}.hjm-tm .tm-bar{display:none}}\n@media(max-width:767px){.hjm-tm{padding:64px 20px}.hjm-tm .tm-box{border-radius:12px;padding:28px 22px}.hjm-tm .q{font-size:72px;height:32px}.hjm-tm .tm-res .n{font-size:28px}.hjm-tm .tm-btn{width:44px;height:44px}}\n</style><script>\n(function(){\n  var box=document.querySelector('.hjm-tm .tm-box');if(!box||box.dataset.ready)return;box.dataset.ready=1;\n  var slides=[].slice.call(box.querySelectorAll('.tm-s')),dotsW=box.querySelector('.tm-dots'),cur=box.querySelector('.tm-cur'),bar=box.querySelector('.tm-bar i'),pauseB=box.querySelector('.tm-pause'),stage=box.querySelector('.tm-stage');\n  var i=0,timer=null,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,hover=false,inView=false,DELAY=8000;\n  var dots=slides.map(function(s,n){var d=document.createElement('button');d.type='button';d.className='tm-dot';d.setAttribute('aria-label','Testimonial '+(n+1));d.addEventListener('click',function(){go(n,true)});dotsW.appendChild(d);return d});\n  function pad(n){return (n<10?'0':'')+n}\n  function restartBar(){box.classList.remove('playing');void bar.offsetWidth;if(!paused&&!hover&&inView)box.classList.add('playing')}\n  function go(n,user){i=(n+slides.length)%slides.length;slides.forEach(function(s,k){var on=k===i;s.classList.toggle('is-on',on);s.setAttribute('aria-hidden',on?'false':'true')});dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')});cur.textContent=pad(i+1);stage.setAttribute('aria-live',user?'polite':'off');schedule()}\n  function schedule(){clearTimeout(timer);restartBar();if(paused||hover||!inView)return;timer=setTimeout(function(){go(i+1,false)},DELAY)}\n  box.querySelector('.tm-prev').addEventListener('click',function(){go(i-1,true)});\n  box.querySelector('.tm-next').addEventListener('click',function(){go(i+1,true)});\n  pauseB.addEventListener('click',function(){paused=!paused;pauseB.classList.toggle('paused',paused);pauseB.setAttribute('aria-label',paused?'Play auto-play':'Pause auto-play');schedule()});\n  box.addEventListener('mouseenter',function(){hover=true;schedule()});box.addEventListener('mouseleave',function(){hover=false;schedule()});\n  box.addEventListener('focusin',function(){hover=true;schedule()});box.addEventListener('focusout',function(e){if(!box.contains(e.relatedTarget)){hover=false;schedule()}});\n  box.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(i+1,true);e.preventDefault()}else if(e.key==='ArrowLeft'){go(i-1,true);e.preventDefault()}});\n  var sx=null;stage.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});stage.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(i+(dx<0?1:-1),true);sx=null},{passive:true});\n  if('IntersectionObserver' in window){new IntersectionObserver(function(es){inView=es[0].isIntersecting;schedule()},{threshold:.35}).observe(box)}else{inView=true}\n  if(paused)pauseB.classList.add('paused');\n  go(0,false);\n})();\n</script>"
+    }
+   ]
+  },
+  {
+   "t": "html",
+   "html": "<section class=\"hjm-faq\" id=\"faq\" aria-labelledby=\"hjm-faq-h\">\n  <div class=\"hjm-faq-in\">\n    <div class=\"side\">\n      <h2 id=\"hjm-faq-h\">Questions agencies and hiring managers ask</h2>\n      <p>Straight answers about how I work, what I build with and what working across time zones looks like.</p>\n      <a href=\"#contact\">Let's talk <span aria-hidden=\"true\">→</span></a>\n    </div>\n    <div class=\"list\">\n            <div class=\"qa\">\n        <span class=\"n\" aria-hidden=\"true\">01</span>\n        <h3>Are you available for freelance projects?</h3>\n        <p>Yes. I take on freelance builds, fixes and ongoing support for agencies and businesses. Tell me about the project and I'll reply within one business day.</p>\n      </div>\n            <div class=\"qa\">\n        <span class=\"n\" aria-hidden=\"true\">02</span>\n        <h3>How do you work with U.S. teams from Manila?</h3>\n        <p>I've worked with U.S. agencies since 2022. Most of the work happens async on a staging site, with progress updates as I go, and I reply within one business day.</p>\n      </div>\n            <div class=\"qa\">\n        <span class=\"n\" aria-hidden=\"true\">03</span>\n        <h3>What platforms do you build on?</h3>\n        <p>WordPress and Elementor are my core, with WooCommerce for stores. I've also shipped on Shopify (Liquid), Webflow, HubSpot, Squarespace and GoHighLevel, and I write custom PHP, JavaScript and CSS where builders stop.</p>\n      </div>\n            <div class=\"qa\">\n        <span class=\"n\" aria-hidden=\"true\">04</span>\n        <h3>How do you use AI in your work?</h3>\n        <p>I use AI every day to research, debug, draft code and write first versions of content. Then I review, test and refine every output myself before it ships, so you get the speed without the risk.</p>\n      </div>\n            <div class=\"qa\">\n        <span class=\"n\" aria-hidden=\"true\">05</span>\n        <h3>Can I see your healthcare and med spa work?</h3>\n        <p>That work is under NDA, so it isn't linked here. I'm happy to walk you through it on a call.</p>\n      </div>\n          </div>\n  </div>\n</section>"
+  },
+  {
+   "t": "box",
+   "id": "d2f3ef3",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-d2f3ef3 hjm-sec-contact",
+   "attrs": {
+    "id": "contact",
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "1c7dc45",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-1c7dc45",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "949b6e3",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a project or a role to fill?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "e606d99",
+       "html": "<p>Tell me about the project, or the role you’re hiring for. I reply within one business day.</p>"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "90bb4ee",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"mailto:hjmiranda02@gmail.com\">hjmiranda02@gmail.com</a>"
+      },
+      {
+       "t": "raw",
+       "type": "divider",
+       "w": "divider",
+       "id": "29c5fc2",
+       "wtype": "divider.default",
+       "html": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+      },
+      {
+       "t": "box",
+       "id": "c75d290",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-e-c75d290",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "8a7b8ea",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "<a href=\"tel:+639310942271\">WhatsApp / Viber: +63 931 094 2271</a>"
+        },
+        {
+         "t": "list",
+         "w": "icon-list",
+         "id": "1247e7d",
+         "cls": "elementor-icon-list--layout-inline elementor-list-item-link-full_width",
+         "ulCls": "elementor-icon-list-items elementor-inline-items",
+         "items": [
+          {
+           "liCls": "elementor-icon-list-item elementor-inline-item",
+           "href": "https://www.linkedin.com/in/hj-miranda-b20039204/",
+           "html": "LinkedIn"
+          },
+          {
+           "liCls": "elementor-icon-list-item elementor-inline-item",
+           "href": "https://github.com/Dxdiag14",
+           "html": "GitHub"
+          },
+          {
+           "liCls": "elementor-icon-list-item elementor-inline-item",
+           "href": "/wp-content/uploads/2026/12/HJ-Miranda-Resume.pdf",
+           "html": "Resume (PDF)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "7f7d9da",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "shortcode",
+       "id": "1f22398",
+       "wrapCls": "elementor-shortcode",
+       "html": "<div class=\"wpcf7 no-js\" id=\"wpcf7-f1112-p1840-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"1112\">\n<div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div>\n<form action=\"/api/contact\" method=\"post\" class=\"wpcf7-form init hjm-cf7\"><input type=\"hidden\" name=\"_form\" value=\"wpcf7-f1112-p1840-o1\"><div class=\"hp-field\" aria-hidden=\"true\"><label>Leave this empty<input type=\"text\" name=\"_gotcha\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\n<fieldset class=\"hidden-fields-container\">\n</fieldset>\n<div class=\"wpcf7-turnstile cf-turnstile\" data-sitekey=\"0x4AAAAAAFmQmHexV-zc2oGG\" data-response-field-name=\"_wpcf7_turnstile_response\"></div>\n\n<div class=\"hjm-form\">\n<label class=\"hjm-field\">Name\n<span class=\"wpcf7-form-control-wrap\" data-name=\"your-name\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" autocomplete=\"name\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Your name\" value=\"\" type=\"text\" name=\"your-name\" required=\"\"></span></label>\n<label class=\"hjm-field\">Email\n<span class=\"wpcf7-form-control-wrap\" data-name=\"your-email\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" autocomplete=\"email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"you@company.com\" value=\"\" type=\"email\" name=\"your-email\" required=\"\"></span></label>\n<label class=\"hjm-field\">What do you need?\n<span class=\"wpcf7-form-control-wrap\" data-name=\"your-message\"><textarea cols=\"40\" rows=\"4\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"A new site, a redesign, speed or SEO fixes, or a role…\" name=\"your-message\" required=\"\"></textarea></span></label>\n<input class=\"wpcf7-form-control wpcf7-submit has-spinner hjm-submit\" type=\"submit\" value=\"Send message\">\n</div><p style=\"display: none !important;\" class=\"akismet-fields-container\" data-prefix=\"_wpcf7_ak_\"><label>Δ<textarea name=\"_wpcf7_ak_hp_textarea\" cols=\"45\" rows=\"8\" maxlength=\"100\"></textarea></label><script>\ndocument.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() );\n</script>\n</p>\n</form>\n</div>"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

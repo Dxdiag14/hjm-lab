@@ -1,0 +1,956 @@
+{
+ "id": 2798,
+ "path": "/work/agency-os-case-study/",
+ "title": "Agency OS Case Study",
+ "modified": "2026-12-13T12:23:32",
+ "seo": {
+  "title": "Case Study: Agency OS, an AI Platform Built With Next.js and Claude | HJ Miranda",
+  "description": "How I built Agency OS: a Next.js, Supabase and Python platform where Claude agents find leads, draft outreach and watch client sites, with my approval on every send.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Study: Agency OS, an AI Platform Built With Next.js and Claude | HJ Miranda",
+  "ogDescription": "How I built Agency OS: a Next.js, Supabase and Python platform where Claude agents find leads, draft outreach and watch client sites, with my approval on every send.",
+  "ogImage": "wp:2026/12/agency-os-office-1.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/agency-os-case-study/",
+     "url": "{SITE}/work/agency-os-case-study/",
+     "name": "Case Study: Agency OS, an AI Platform Built With Next.js and Claude | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/agency-os-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/agency-os-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/12/agency-os-office-1.webp",
+     "datePublished": "2026-12-13T12:22:25+00:00",
+     "dateModified": "2026-12-13T12:23:32+00:00",
+     "description": "How I built Agency OS: a Next.js, Supabase and Python platform where Claude agents find leads, draft outreach and watch client sites, with my approval on every send.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/agency-os-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/agency-os-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/agency-os-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/12/agency-os-office-1.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/12/agency-os-office-1.webp",
+     "width": 1600,
+     "height": 900,
+     "caption": "Agency OS Office view with demo data: staff for each department work at their desks while their jobs run, with an office chat log beside the room"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/agency-os-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Agency OS Case Study"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2798 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2798",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2798.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2798",
+  "elementorId": "2798",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "2f85b38",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "2d99168",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "be86ea3",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ce9dc2c",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · AI agents · Full-stack"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "72dfcab",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Agency OS: the AI platform that runs my freelance pipeline"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0b44c4e",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Freelancing meant a dozen tabs: lead lists, cold emails, job boards, client sites and monthly reports. I built Agency OS to do that legwork for me. Claude agents find and score leads, check websites, draft outreach and job applications, and watch client sites. Everything lands in one queue, and nothing goes out without my approval.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "33ba923",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "bc0af4c",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "633169c",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Product, design, full-stack development"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "6a3ba69",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "2026 · in daily use"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "29b2c65",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "Next.js · TypeScript · Supabase · Python · Claude"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "042236e",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Result",
+       "desc": "19 departments, one daily queue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "b151b58",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "1666f32",
+     "img": {
+      "src": "wp:2026/12/agency-os-office-1.webp",
+      "alt": "Agency OS Office view with demo data: staff for each department work at their desks while their jobs run, with an office chat log beside the room",
+      "width": 1600,
+      "height": 900,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "a9a820f",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "27d7082",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "f204b58",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "6fbff57",
+         "titleTag": "div",
+         "title": "19,000+",
+         "desc": "Lines of TypeScript and Python"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "bdb9a64",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "in one repo, checked on every push"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "11daf71",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "f70d10f",
+         "titleTag": "div",
+         "title": "19",
+         "desc": "Departments"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "476900f",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "from Lead Generation to Security and QA"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "cf2f84a",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "061cbef",
+         "titleTag": "div",
+         "title": "133",
+         "desc": "Features live"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "e3e12e3",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "with 30 more planned"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "5e0ae61",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "94fc7c4",
+         "titleTag": "div",
+         "title": "52 → 12",
+         "desc": "Database reads per page"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "241a3f3",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "at most, after a speed pass"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "f84e676",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "2756727",
+         "titleTag": "div",
+         "title": "4",
+         "desc": "Checks on every push"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "5c538c2",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "types, build, browser and engine tests"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "75f65bf",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "eed3554",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "7f8075e",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "The problem"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ebf728a",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Freelancing is ten jobs at once"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "5f0fafe",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Each part of running a one-person agency is small on its own: find a business with a slow site, check it, write a useful email, follow up, keep clients’ sites healthy, send a report, and keep applying for roles in between. Together they ate my evenings, and the work was spread across spreadsheets, Gmail and a dozen job boards.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "dc7e160",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Too much switching.</strong> Every task lived in a different tool, so nothing told me what actually needed me today.</li><li><strong>Writing at scale.</strong> Good outreach and application answers take time, and templates read like templates.</li><li><strong>Things slipped.</strong> A lead’s reply or a client site going down could sit unseen for a day.</li><li><strong>AI needs guardrails.</strong> I wanted Claude doing the drafting, not sending emails or applying for jobs on its own.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "75131d3",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "6f084aa",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Next.js"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "5a247c8",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "TypeScript"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "929184e",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "React"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "77ab0b5",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Supabase"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "70c9566",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Python"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "8c94f39",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Claude API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0fabd2b",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "MCP"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "dc1825e",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "GitHub Actions"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "ec687bb",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "1e75551",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "18d006d",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "What I built"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "81037a0",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "One queue, many agents"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "fb1b0ca",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>A Next.js dashboard, a Supabase database and a Python engine that runs in the cloud, so my PC can stay off. It’s split into 19 departments, each with its own agent, settings and manual.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "7de1da6",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Today.</strong> One queue of everything that needs me, most urgent first: lead replies, client sites down, security alerts, drafts waiting in Gmail and hot job matches, each with one-tap actions.</li><li><strong>Departments.</strong> Lead Generation, Website Auditor, Outreach, Job Hunter, SEO + AI Search, QA, Security, Marketing and more. QA tests up to 25 pages of a site in a real browser at phone, tablet and desktop size.</li><li><strong>Claude where it fits.</strong> A small, fast model for short writing and the strongest model only for big documents, picked per task from the dashboard. If a model isn’t on the plan, the job falls back instead of failing.</li><li><strong>Jarvis.</strong> A chat and voice assistant inside the app, plus an MCP connector, so I can ask Claude what needs me from my phone.</li><li><strong>Approvals.</strong> Outreach stays in Gmail Drafts unless I switch Send mode on myself. Big jobs and sending email need my tap, each approval works once, and Jarvis can never apply for a job.</li></ul>"
+      },
+      {
+       "t": "image",
+       "w": "image",
+       "id": "2ab10a1",
+       "img": {
+        "src": "wp:2026/12/agency-os-today-1.webp",
+        "alt": "Agency OS Today page with demo data: one queue of cards that need HJ, such as a lead reply, a security alert and a QA problem, each with one-tap actions",
+        "width": 1600,
+        "height": 1000,
+        "cls": "attachment-full size-full"
+       }
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "646845a",
+       "html": "<p class=\"hjm-shot-cap\" style=\"margin:0;font:400 13px/1.5 'Geist Mono',ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)\">The Today queue, shown with demo data. Real leads and clients stay private.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "673b907",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "dfea4f2",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bae4663",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "How it works"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "69d6fe0",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Slow work runs in the cloud, not on my PC"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "acd8c75",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The dashboard answers instantly from the database. Anything slow, like finding leads, checking sites or Claude writing a proposal, becomes a job. A GitHub Actions worker picks it up, streams its log back to the page and saves the result.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "4047c33",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>One job at a time.</strong> Jobs wait in line, a crashed run marks itself failed right away, and database calls retry when the network blips.</li><li><strong>Checked on every push.</strong> TypeScript, a production build, Playwright browser tests against a fake database at phone and desktop size, and the Python engine tests.</li><li><strong>Secure by default.</strong> Passkeys, or a password with two-factor codes. Every key lives in Vercel or GitHub secrets, never in the code.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "6741129",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "cc83eda",
+       "html": "<div class=\"hjm-arch\" role=\"img\" aria-label=\"Diagram: you use the dashboard on Vercel; it reads from the Supabase database and hands slow work to a Python worker on GitHub Actions, which calls Claude, Gmail drafts, Google APIs and site checks, then saves results back.\">\n<div class=\"col\"><div class=\"n\"><b>You</b><span>Browser, phone app, or Claude through the MCP connector</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n is-main\"><b>Dashboard</b><span>Next.js 15 on Vercel: pages, API, MCP server, Jarvis</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n\"><b>Database</b><span>Supabase (Postgres): leads, clients, jobs, files</span></div><div class=\"n\"><b>Worker</b><span>Python engine on GitHub Actions, one job at a time</span></div></div>\n<div class=\"ar\" aria-hidden=\"true\">→</div>\n<div class=\"col\"><div class=\"n\"><b>Out in the world</b><span>Claude, Gmail drafts, Search Console and GA4, site checks in a real browser</span></div></div>\n</div>\n<p class=\"hjm-arch-cap\">Slow work becomes a job. The worker runs it, streams the log back to the page and saves the result.</p>\n<style>\n.hjm-arch{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0 0 14px}\n.hjm-arch .col{display:flex;flex-direction:row;gap:10px}\n.hjm-arch .col > .n{flex:1 1 0}\n.hjm-arch .n{padding:16px 18px;border:1px solid var(--hjm-line,#ECECEA);border-radius:12px;background:var(--hjm-white,#fff);display:flex;flex-direction:column;gap:6px}\n.hjm-arch .n.is-main{border-color:var(--hjm-cobalt,#2952E3)}\n.hjm-arch b{font:600 16px/1.2 \"Geist\",system-ui,sans-serif;color:var(--hjm-ink,#0B0B0C)}\n.hjm-arch span{font:400 13.5px/1.5 \"Geist\",system-ui,sans-serif;color:var(--hjm-graphite,#4B4B52)}\n.hjm-arch .ar{text-align:center;color:var(--hjm-cobalt,#2952E3);font-size:18px;line-height:1;transform:rotate(90deg)}\n.hjm-arch-cap{margin:0 0 24px;font:400 13px/1.5 \"Geist Mono\",ui-monospace,monospace;color:var(--hjm-muted,#6E6E76)}\nhtml[data-theme=\"dark\"] .hjm-arch .n{background:#141416;border-color:rgba(255,255,255,.1)}\nhtml[data-theme=\"dark\"] .hjm-arch .n.is-main{border-color:#8FA6FF}\nhtml[data-theme=\"dark\"] .hjm-arch b{color:#F4F4F2}\nhtml[data-theme=\"dark\"] .hjm-arch span{color:rgba(244,244,242,.72)}\n@media (max-width:767px){.hjm-arch .col{flex-direction:column}}\n</style>\n<pre class=\"hjm-code\"><code><span class=\"c\"># engine/ai.py: one door to Claude for every department</span>\n<span class=\"k\">def</span> model_for(task):\n    s = settings()\n    tier = s[<span class=\"s\">\"tasks\"</span>].get(task, <span class=\"s\">\"standard\"</span>)\n    m = s[<span class=\"s\">\"tiers\"</span>].get(tier, <span class=\"s\">\"\"</span>)\n    <span class=\"k\">return</span> <span class=\"s\">\"\"</span> <span class=\"k\">if</span> m <span class=\"k\">in</span> (<span class=\"s\">\"\"</span>, <span class=\"s\">\"default\"</span>) <span class=\"k\">or</span> m <span class=\"k\">in</span> _unavailable <span class=\"k\">else</span> m\n\n<span class=\"c\"># a model that isn't on the plan falls back instead of failing the job</span>\n<span class=\"k\">if</span> r.returncode != 0 <span class=\"k\">and</span> model <span class=\"k\">and</span> NO_MODEL.search(msg):\n    _unavailable.add(model)\n    model = <span class=\"s\">\"\"</span>\n    <span class=\"k\">continue</span></code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "af2d6cd",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ab87e5a",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "What went wrong, and how I fixed it"
+      },
+      {
+       "t": "box",
+       "id": "6c325a5",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "a373fba",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "8891974",
+           "titleTag": "h3",
+           "title": "Every job signed me out",
+           "desc": "After each job, the worker cleaned up every database file outside its own folders, including signed-in devices, passkeys and phone alert sign-ups. It now only touches its own folders."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "10d8a42",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "e60397d",
+           "titleTag": "h3",
+           "title": "The server was across the ocean",
+           "desc": "The dashboard ran in the US while the database sat in Mumbai, so every read crossed the ocean. I moved the server next to the data and cut reads per page from up to 52 to at most 12."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "ea7b06f",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "e70f7aa",
+           "titleTag": "h3",
+           "title": "Job alerts scored too low",
+           "desc": "My LinkedIn, Indeed and JobStreet alerts were read, but only the title was kept, so they scored low and fell off the list. Each alert job now keeps its company, place and pay, and gets a boost because it's my own saved search."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "723c90e",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "3cd92de",
+           "titleTag": "h3",
+           "title": "jQuery looked like WordPress",
+           "desc": "The security check mistook jQuery's version number for WordPress's, so two leads showed WordPress 3.7.1. I fixed the check, and older leads were re-checked automatically."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "5770eb0",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "0b8eb37",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3325699",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "What I learned"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "efb23dd",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "AI does the legwork, I make the calls"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "cc9a305",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The biggest win wasn’t any single agent, it was the queue. When every department reports into one list with one-tap actions, my time goes to decisions instead of busywork. Keeping a person in the loop also made it safe to let Claude draft more: it writes, I read and send.</p>"
+      },
+      {
+       "t": "box",
+       "id": "35b96bd",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "4d4fb94",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I'd do next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "078b281",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Live web search and a “Hey Jarvis” wake word, and a public demo with sample data so people can click through it themselves.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "040e5a3",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "f176cd3",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "199aded",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "8903776",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Want something like this for your team?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "14652a2",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "3a6a2f6",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "18d98ee",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "e7641a2",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

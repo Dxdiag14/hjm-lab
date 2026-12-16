@@ -1,0 +1,876 @@
+/*
+Theme Name:  Hello Elementor Child
+Template:    hello-elementor
+Author:      HJ Miranda
+Author URI:  https://hjmiranda.com/
+Description: Child theme for hjmiranda.com (HJM design system).
+Version:     2.0.0
+*/
+
+/* =========================================================================
+   TABLE OF CONTENTS
+   -------------------------------------------------------------------------
+   01. Fonts (self-hosted Geist)
+   02. Design tokens (colors, radius, motion)
+   03. Global styling (Elementor resets, text, lists, inline code)
+   04. Buttons
+   05. Header (fixed header, scrolled state, menu active fix)
+   06. Components (badges, tags, chips, toolkit divider, case study card)
+   07. Contact (contact links, Contact Form 7)
+   08. Work page (filters, cards)
+   09. Case study (code blocks, figures, reading progress)
+   10. Animations (reveal, stagger, intro, count-up, hover)
+   11. Media queries (desktop, tablet, mobile, reduced motion)
+   ========================================================================= */
+
+
+/* =========================================================================
+   01. FONTS – Geist + Geist Mono (files in /fonts/)
+   ========================================================================= */
+@font-face{font-family:"Geist";src:url("/wp-content/themes/hello-elementor-child/fonts/Geist-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist";src:url("/wp-content/themes/hello-elementor-child/fonts/Geist-Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist";src:url("/wp-content/themes/hello-elementor-child/fonts/Geist-SemiBold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url("/wp-content/themes/hello-elementor-child/fonts/GeistMono-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+
+
+/* =========================================================================
+   02. DESIGN TOKENS – same names as the Elementor global colors
+   ========================================================================= */
+:root{
+  /* Colors */
+  --hjm-ink:#0B0B0C;            /* Headings, primary button, dark sections */
+  --hjm-graphite:#4B4B52;       /* Body text, nav links */
+  --hjm-muted:#6E6E76;          /* Dates, indexes, small labels */
+  --hjm-white:#FFFFFF;
+  --hjm-surface:#FAFAF9;        /* Alternate section background */
+  --hjm-chip:#F4F4F2;           /* Skill chips, secondary hover */
+  --hjm-line:#ECECEA;           /* Borders, dividers */
+  --hjm-line-strong:#D6D6D3;    /* Outline buttons, dashed tags */
+  --hjm-cobalt:#2952E3;         /* Accent, link hover */
+  --hjm-cobalt-dark:#8AA6FF;    /* Accent on Ink */
+  --hjm-available:#12B76A;      /* "Open to work" dot */
+  --hjm-dark-card:#17171A;      /* Form panel */
+  --hjm-dark-line:#2A2A2F;      /* Borders on Ink, primary hover */
+  --hjm-text-dark:#C9C9CF;      /* Body text on Ink */
+  --hjm-muted-dark:#A8A8B0;     /* Captions on Ink */
+  --hjm-error:#FF8A8A;          /* Form errors on Ink */
+
+  /* Radius */
+  --hjm-radius-sm:12px;
+  --hjm-radius-md:12px;   /* Dec 2026: one card radius (12px) + pills */
+  --hjm-radius-lg:12px;
+  --hjm-radius-pill:999px;
+
+  /* Motion */
+  --hjm-ease-out:cubic-bezier(.16,1,.3,1);
+  --hjm-ease:cubic-bezier(.4,0,.2,1);
+  --hjm-dur-fast:.2s;
+  --hjm-dur:.8s;
+  --hjm-shift:18px;             /* How far elements travel when revealed */
+}
+
+
+/* =========================================================================
+   03. GLOBAL STYLING
+   ========================================================================= */
+
+/* Anchor links: smooth scroll + space for the fixed header */
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:96px}
+
+/* Keyboard focus that matches the design */
+a:focus-visible,
+button:focus-visible,
+.elementor-button:focus-visible{outline:2px solid var(--hjm-cobalt);outline-offset:3px}
+
+/* Text selection */
+::selection{background:rgba(41,82,227,.16);color:var(--hjm-ink)}
+
+/* Remove extra margins Elementor adds to text and image boxes */
+.elementor-widget-text-editor p:last-child,
+.elementor-widget-theme-post-content p:last-child{margin-top:0!important;margin-bottom:0!important}
+.elementor-widget-image-box .elementor-image-box-content,
+.elementor-widget-image-box .elementor-image-box-title{margin-top:0!important}
+
+/* Lists in Text Editor widgets – small round bullets */
+.elementor-widget-text-editor ul,
+.elementor-widget-text-editor ol{padding-left:10px!important;margin-left:0!important;margin-bottom:20px!important;list-style:none!important}
+.elementor-widget-text-editor ul:last-child,
+.elementor-widget-text-editor ol:last-child{margin-bottom:0!important}
+.elementor-widget-text-editor li{position:relative!important;margin-bottom:10px!important;padding-left:16px!important}
+.elementor-widget-text-editor li:last-child{margin-bottom:0!important}
+.elementor-widget-text-editor li::before{
+  content:""!important;position:absolute!important;left:0!important;top:.8em!important;
+  width:4px!important;height:4px!important;border-radius:50%!important;
+  background:var(--hjm-cobalt)!important;transform:translateY(-50%)!important
+}
+.elementor-widget-text-editor strong,
+.elementor-widget-text-editor b{color:var(--hjm-ink)!important;font-weight:600!important}
+
+/* Utility: Cobalt highlight inside a heading (wrap the word in <span>)
+   Use: class "cobalt" on the Heading widget */
+.cobalt .elementor-heading-title span{color:var(--hjm-cobalt)!important}
+
+/* Inline code in text (Image Box, Text Editor, Heading)
+   Use: <code>initBackToTop()</code> – doesn't affect .hjm-code blocks */
+:not(pre) > code{
+  font-family:"Geist Mono",monospace;font-size:.86em;font-weight:400;
+  color:var(--hjm-ink);background:var(--hjm-chip);
+  border:1px solid var(--hjm-line);border-radius:6px;
+  padding:1px 6px;white-space:nowrap
+}
+
+/* Image Box used as a link card: link color follows the hover
+   Use: class "hover-link-box" on the Image Box widget */
+.hover-link-box .elementor-image-box-description a{color:inherit!important;transition:color var(--hjm-dur-fast) ease!important}
+.hover-link-box:hover .elementor-image-box-description a{color:var(--hjm-cobalt)!important}
+
+
+/* =========================================================================
+   04. BUTTONS
+   Classes (Advanced › CSS Classes on the Button widget):
+   btn-primary · btn-primary btn-white · btn-secondary · btn-on-dark · text-link
+   ========================================================================= */
+
+/* --- Shared base --- */
+.btn-primary .elementor-button,
+.btn-secondary .elementor-button,
+.btn-on-dark .elementor-button{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:48px!important;padding:14px 24px!important;
+  border-radius:var(--hjm-radius-pill)!important;box-shadow:none!important;text-decoration:none!important;
+  transition:background-color .2s ease,border-color .2s ease,color .2s ease,opacity .2s ease,transform .15s ease!important
+}
+/* Press feedback */
+.btn-primary .elementor-button:active,
+.btn-secondary .elementor-button:active,
+.btn-on-dark .elementor-button:active{transform:scale(.98)!important}
+
+/* --- Primary · Ink fill, white text, arrow --- */
+.btn-primary .elementor-button{
+  background:var(--hjm-ink)!important;border:1px solid var(--hjm-ink)!important;color:var(--hjm-white)!important
+}
+.btn-primary .elementor-button-content-wrapper{
+  display:flex!important;align-items:center!important;justify-content:center!important;gap:12px!important
+}
+.btn-primary .elementor-button-content-wrapper::after{
+  content:"→"!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  flex:0 0 auto!important;color:currentColor!important;
+  font-size:18px!important;font-weight:400!important;line-height:1!important;
+  transition:transform .2s ease!important
+}
+.btn-primary .elementor-button:hover,
+.btn-primary .elementor-button:focus{
+  background:var(--hjm-dark-line)!important;border-color:var(--hjm-dark-line)!important;color:var(--hjm-white)!important
+}
+.btn-primary .elementor-button:hover .elementor-button-content-wrapper::after,
+.btn-primary .elementor-button:focus .elementor-button-content-wrapper::after{transform:translateX(3px)!important}
+.btn-primary .elementor-button:active{background:#000!important;border-color:#000!important;color:var(--hjm-white)!important}
+
+/* --- Primary White · white fill with arrow (use: btn-primary btn-white) --- */
+.btn-primary.btn-white .elementor-button{
+  background:var(--hjm-white)!important;border:1px solid var(--hjm-line-strong)!important;color:var(--hjm-ink)!important
+}
+.btn-primary.btn-white .elementor-button:hover,
+.btn-primary.btn-white .elementor-button:focus{
+  background:var(--hjm-chip)!important;border-color:var(--hjm-ink)!important;color:var(--hjm-ink)!important
+}
+.btn-primary.btn-white .elementor-button:active{
+  background:var(--hjm-line)!important;border-color:var(--hjm-ink)!important;color:var(--hjm-ink)!important
+}
+
+/* --- Secondary · outline --- */
+.btn-secondary .elementor-button{
+  background:var(--hjm-white)!important;border:1px solid var(--hjm-line-strong)!important;color:var(--hjm-ink)!important
+}
+.btn-secondary .elementor-button:hover,
+.btn-secondary .elementor-button:focus{
+  background:var(--hjm-chip)!important;border-color:var(--hjm-ink)!important;color:var(--hjm-ink)!important
+}
+.btn-secondary .elementor-button:active{
+  background:var(--hjm-line)!important;border-color:var(--hjm-ink)!important;color:var(--hjm-ink)!important
+}
+
+/* --- On dark · white fill on Ink sections --- */
+.btn-on-dark .elementor-button{
+  background:var(--hjm-white)!important;border:1px solid var(--hjm-white)!important;color:var(--hjm-ink)!important
+}
+.btn-on-dark .elementor-button:hover,
+.btn-on-dark .elementor-button:focus{
+  background:var(--hjm-line)!important;border-color:var(--hjm-line)!important;color:var(--hjm-ink)!important
+}
+.btn-on-dark .elementor-button:active{
+  background:var(--hjm-text-dark)!important;border-color:var(--hjm-text-dark)!important;color:var(--hjm-ink)!important
+}
+
+/* --- Disabled states --- */
+.btn-primary .elementor-button[aria-disabled="true"],
+.btn-primary .elementor-button.is-disabled{
+  background:var(--hjm-line)!important;border-color:var(--hjm-line)!important;color:var(--hjm-muted)!important;pointer-events:none!important
+}
+.btn-secondary .elementor-button[aria-disabled="true"],
+.btn-secondary .elementor-button.is-disabled{
+  background:var(--hjm-white)!important;border-color:var(--hjm-line)!important;color:var(--hjm-muted)!important;pointer-events:none!important
+}
+.btn-on-dark .elementor-button[aria-disabled="true"],
+.btn-on-dark .elementor-button.is-disabled{
+  background:var(--hjm-dark-line)!important;border-color:var(--hjm-dark-line)!important;color:var(--hjm-muted-dark)!important;pointer-events:none!important
+}
+
+/* --- Text link · "Visit site ↗" with an animated underline --- */
+.text-link .elementor-button{
+  position:relative!important;
+  display:inline-flex!important;align-items:center!important;justify-content:flex-start!important;
+  width:auto!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  color:var(--hjm-ink)!important;text-decoration:none!important;transition:color .2s ease!important
+}
+.text-link .elementor-button-content-wrapper{display:flex!important;align-items:center!important;gap:6px!important}
+.text-link .elementor-button-content-wrapper::after{
+  content:"↗"!important;display:inline-block!important;flex:0 0 auto!important;
+  font-size:.9em!important;line-height:1!important;transition:transform .2s ease!important
+}
+.text-link .elementor-button-text{
+  background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;
+  transition:background-size .3s var(--hjm-ease-out)
+}
+.text-link .elementor-button:hover .elementor-button-text,
+.text-link .elementor-button:focus-visible .elementor-button-text{background-size:100% 1px}
+.text-link .elementor-button:hover,
+.text-link .elementor-button:focus,
+.text-link .elementor-button:active{
+  background:transparent!important;border:0!important;box-shadow:none!important;color:var(--hjm-cobalt)!important
+}
+.text-link .elementor-button:hover .elementor-button-content-wrapper::after,
+.text-link .elementor-button:focus .elementor-button-content-wrapper::after{transform:translate(2px,-2px)!important}
+.text-link .elementor-button:active .elementor-button-content-wrapper::after{transform:translate(1px,-1px)!important}
+
+/* Uploaded button icons nudge on hover */
+.elementor-button .elementor-button-icon{transition:transform .2s ease}
+.elementor-button:hover .elementor-button-icon{transform:translateX(3px)}
+.text-link .elementor-button:hover .elementor-button-icon{transform:translate(2px,-2px)}
+
+
+/* =========================================================================
+   05. HEADER – class "main-hd" on the header container,
+       "main-menu" on the ElementsKit menu widget
+   (Desktop and mobile menu layouts are in 11. Media queries)
+   ========================================================================= */
+
+/* Fixed header, transparent at the top */
+.main-hd{
+  position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;
+  z-index:9999!important;background:transparent!important;box-shadow:none!important;
+  transition:background-color .35s ease,box-shadow .35s ease,border-color .35s ease!important;
+  will-change:background-color,box-shadow!important
+}
+/* Logged in: sit below the WordPress admin bar */
+.admin-bar .main-hd{top:32px!important}
+
+/* Scrolled state (class added by main.js) */
+.main-hd.is-header-scrolled{
+  background:rgba(255,255,255,.96)!important;
+  box-shadow:0 6px 24px rgba(0,0,0,.06)!important;
+  border-bottom:1px solid var(--hjm-line)!important;
+  -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important
+}
+
+/* Section links (/#services etc.) – no "active" color on the homepage */
+.main-menu .current-menu-item > a[href*="#"],
+.main-menu .current-menu-ancestor > a[href*="#"],
+.main-menu .current_page_item > a[href*="#"],
+.elementskit-navbar-nav .current-menu-item > a[href*="#"],
+.elementskit-navbar-nav .current_page_item > a[href*="#"]{color:var(--hjm-graphite)!important}
+.main-menu .current-menu-item > a[href*="#"]:hover,
+.elementskit-navbar-nav .current-menu-item > a[href*="#"]:hover{color:var(--hjm-cobalt)!important}
+
+
+/* =========================================================================
+   06. COMPONENTS
+   ========================================================================= */
+
+/* --- "Open to work" badge with a pulsing green dot (class: availability-badge) --- */
+.availability-badge{width:fit-content!important;max-width:100%!important}
+.availability-badge .elementor-heading-title{
+  display:inline-flex!important;align-items:center!important;width:auto!important;margin:0!important;
+  padding:7px 14px!important;background:var(--hjm-white)!important;border:1px solid var(--hjm-line)!important;
+  border-radius:var(--hjm-radius-pill)!important;box-shadow:none!important;line-height:1.2!important;white-space:nowrap!important
+}
+.availability-badge .elementor-heading-title::before{
+  content:""!important;display:block!important;flex:0 0 auto!important;
+  width:8px!important;height:8px!important;margin-right:8px!important;
+  background:var(--hjm-available)!important;border-radius:50%!important;
+}
+
+/* --- Project card tags · outline (class: tag-badge) --- */
+.tag-badge{width:fit-content!important;max-width:100%!important}
+.tag-badge .elementor-heading-title{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:auto!important;margin:0!important;padding:6px 12px!important;
+  background:var(--hjm-white)!important;border:1px solid var(--hjm-line)!important;border-radius:var(--hjm-radius-pill)!important;
+  box-shadow:none!important;line-height:1.2!important;white-space:nowrap!important
+}
+
+/* --- Skill chips · filled (class: skill-tag) --- */
+.skill-tag{width:fit-content!important;max-width:100%!important}
+.skill-tag .elementor-heading-title{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:auto!important;margin:0!important;padding:8px 14px!important;
+  background:var(--hjm-chip)!important;border:0!important;border-radius:var(--hjm-radius-pill)!important;
+  box-shadow:none!important;line-height:1.2!important;white-space:nowrap!important
+}
+
+/* --- "Learning now" tags · dashed (class: tool-tag) --- */
+.tool-tag{width:fit-content!important;max-width:100%!important}
+.tool-tag .elementor-heading-title{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:auto!important;margin:0!important;padding:8px 14px!important;
+  background:var(--hjm-white)!important;border:1px dashed var(--hjm-line-strong)!important;border-radius:var(--hjm-radius-pill)!important;
+  box-shadow:none!important;line-height:1.2!important;white-space:nowrap!important
+}
+
+/* --- Two-column card with a divider between columns (class: toolkit) --- */
+.toolkit{position:relative!important}
+.toolkit::before{
+  content:""!important;position:absolute!important;top:36px!important;left:50%!important;
+  width:1px!important;height:calc(100% - 72px)!important;background:var(--hjm-line)!important;
+  transform:translateX(-50%)!important;pointer-events:none!important;z-index:1!important
+}
+
+/* --- Featured case study card (class: case-study-card) --- */
+.case-study-card{border-radius:12px!important;overflow:hidden!important}
+.case-study-card img{transition:transform .6s var(--hjm-ease-out)}
+.case-study-card:hover img{transform:scale(1.02)}
+
+
+/* =========================================================================
+   07. CONTACT
+   ========================================================================= */
+
+/* --- Secondary contact lines (classes: hjm-contact-meta, hjm-contact-links) --- */
+.hjm-contact-meta,
+.hjm-contact-meta p{margin:0;font-size:.9375rem;line-height:1.6;font-weight:400;color:var(--hjm-text-dark)}
+.hjm-contact-meta a,
+.hjm-contact-links a{
+  color:var(--hjm-text-dark);font-weight:400;text-decoration:underline;
+  text-decoration-color:var(--hjm-graphite);text-underline-offset:4px;transition:color .2s
+}
+.hjm-contact-meta a:hover,
+.hjm-contact-links a:hover{color:var(--hjm-cobalt-dark);text-decoration-color:var(--hjm-cobalt-dark)}
+
+/* --- Contact Form 7 · the whole form is the dark panel
+       Shortcode needs: html_class="hjm-cf7" --- */
+.wpcf7 form.hjm-cf7{
+  display:flex;flex-direction:column;gap:16px;
+  background:var(--hjm-dark-card);border:1px solid var(--hjm-dark-line);border-radius:var(--hjm-radius-lg);
+  padding:32px;box-sizing:border-box
+}
+.wpcf7 form.hjm-cf7 .hjm-form{display:contents}
+.wpcf7 form.hjm-cf7 > fieldset.hidden-fields-container{display:none}
+
+/* Order inside the panel: fields → Turnstile → button → message */
+.wpcf7 form.hjm-cf7 .hjm-field{order:1}
+.wpcf7 form.hjm-cf7 .wpcf7-turnstile,
+.wpcf7 form.hjm-cf7 .cf-turnstile{order:2;margin:0;min-height:65px}
+.wpcf7 form.hjm-cf7 .hjm-submit,
+.wpcf7 form.hjm-cf7 .wpcf7-spinner{order:3}
+.wpcf7 form.hjm-cf7 .wpcf7-response-output{order:4}
+
+/* Labels · Caption · Text on Dark */
+.hjm-field{
+  display:flex;flex-direction:column;gap:8px;
+  font-size:.875rem;line-height:1.5;color:var(--hjm-text-dark)
+}
+
+/* Inputs · Body · White on Ink
+   (selectors are specific enough to beat Elementor's Site Settings form styles) */
+.wpcf7 form.hjm-cf7 input.wpcf7-form-control:not([type="submit"]),
+.wpcf7 form.hjm-cf7 textarea.wpcf7-form-control{
+  width:100%;box-sizing:border-box;min-height:48px;
+  font:inherit;font-size:1.0625rem;line-height:1.6;color:var(--hjm-white);
+  background:var(--hjm-ink);border:1px solid var(--hjm-dark-line);border-radius:var(--hjm-radius-sm);
+  padding:12px 14px;box-shadow:none;transition:border-color .2s,box-shadow .2s
+}
+.wpcf7 form.hjm-cf7 textarea.wpcf7-form-control{resize:vertical;min-height:132px}
+.hjm-cf7 ::placeholder{color:var(--hjm-muted-dark);opacity:1}
+.wpcf7 form.hjm-cf7 input.wpcf7-form-control:not([type="submit"]):focus,
+.wpcf7 form.hjm-cf7 textarea.wpcf7-form-control:focus{
+  outline:none;border-color:var(--hjm-cobalt-dark);box-shadow:0 0 0 3px rgba(138,166,255,.25)
+}
+
+/* Submit · Ink on White · hover Line (beats Elementor's button styles) */
+.wpcf7 form.hjm-cf7 input.hjm-submit,
+.wpcf7 form.hjm-cf7 input[type="submit"]{
+  width:100%;min-height:48px;margin:0;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:500;line-height:1;
+  color:var(--hjm-ink);background:var(--hjm-white);border:0;border-radius:var(--hjm-radius-pill)!important;
+  padding:14px 24px;box-shadow:none;transition:background-color .2s,transform .15s
+}
+.wpcf7 form.hjm-cf7 input.hjm-submit:hover,
+.wpcf7 form.hjm-cf7 input.hjm-submit:focus{background:var(--hjm-line);color:var(--hjm-ink)}
+.wpcf7 form.hjm-cf7 input.hjm-submit:active{transform:scale(.98)}
+.wpcf7 form.hjm-cf7 input.hjm-submit:focus-visible{outline:2px solid var(--hjm-cobalt-dark);outline-offset:3px}
+
+/* Spinner: takes no space unless the form is sending */
+.wpcf7 form .wpcf7-spinner{display:none}
+.wpcf7 form.submitting .wpcf7-spinner{display:block;margin:0 auto}
+
+/* Errors */
+.wpcf7 form.hjm-cf7 .wpcf7-form-control.wpcf7-not-valid{border-color:var(--hjm-error)}
+.hjm-cf7 .wpcf7-not-valid-tip{color:var(--hjm-error);font-size:.875rem;margin-top:6px}
+
+/* Response message (inside the panel, under the button) */
+.wpcf7 form.hjm-cf7 .wpcf7-response-output{
+  margin:0;padding:12px 16px;border-radius:var(--hjm-radius-sm);
+  font-size:.875rem;line-height:1.5;color:var(--hjm-text-dark);border:1px solid var(--hjm-dark-line)
+}
+.wpcf7 form.hjm-cf7.init .wpcf7-response-output{display:none}
+.wpcf7 form.sent .wpcf7-response-output{border-color:var(--hjm-available);color:var(--hjm-white)}
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.unaccepted .wpcf7-response-output,
+.wpcf7 form.failed .wpcf7-response-output,
+.wpcf7 form.spam .wpcf7-response-output{border-color:var(--hjm-error)}
+
+
+/* =========================================================================
+   08. WORK PAGE
+   Filter buttons: hjm-filter filter-{key} (first: is-active)
+   Cards:          hjm-card cat-{key}
+   (Counts and hiding are handled by main.js)
+   ========================================================================= */
+.hjm-filter .elementor-button{
+  display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;
+  font-family:inherit;font-size:.9375rem;font-weight:500;line-height:1;
+  color:var(--hjm-ink);background:var(--hjm-white);border:1px solid var(--hjm-line-strong);
+  border-radius:var(--hjm-radius-pill);padding:11px 18px;
+  transition:background-color .2s,border-color .2s,color .2s
+}
+.hjm-filter .elementor-button:hover{background:var(--hjm-chip);border-color:var(--hjm-ink);color:var(--hjm-ink)}
+.hjm-filter.is-active .elementor-button{background:var(--hjm-ink);border-color:var(--hjm-ink);color:var(--hjm-white)}
+.hjm-filter .elementor-button:focus-visible{outline:2px solid var(--hjm-cobalt);outline-offset:3px}
+
+/* Project count · Tag · Muted (Muted on Dark when active) */
+.hjm-filter-count{
+  margin-left:6px;font-family:"Geist Mono",monospace;font-size:.75rem;font-weight:400;
+  color:var(--hjm-muted);transition:color .2s
+}
+.hjm-filter.is-active .hjm-filter-count{color:var(--hjm-muted-dark)}
+
+/* Cards lift slightly on hover */
+.hjm-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease,opacity .35s ease}
+.hjm-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 32px rgba(11,11,12,.08);
+  border-color:var(--hjm-line-strong)
+}
+/* Screenshot zooms a little inside the card */
+.hjm-card .elementor-widget-image{overflow:hidden}
+.hjm-card .elementor-widget-image img{transition:transform .5s ease}
+.hjm-card:hover .elementor-widget-image img{transform:scale(1.03)}
+
+/* Filter change: cards fade back in (class added by main.js) */
+.hjm-card.is-filtered-in{animation:hjm-fade-up .45s var(--hjm-ease-out) both}
+
+
+/* =========================================================================
+   09. CASE STUDY
+   ========================================================================= */
+
+/* --- Code blocks
+   Use an HTML widget (not Text Editor) with:
+   <pre class="hjm-code"><code> … </code></pre>
+   Color spans: <span class="c">comment</span> · <span class="s">"string"</span> --- */
+.hjm-code{
+  margin:0;padding:20px 22px;box-sizing:border-box;max-width:100%;
+  background:var(--hjm-dark-card);border:1px solid var(--hjm-dark-line);border-radius:var(--hjm-radius-md);
+  overflow-x:auto;-webkit-overflow-scrolling:touch
+}
+.hjm-code code{
+  display:block;margin:0;padding:0;background:none;border:0;
+  font-family:"Geist Mono",monospace;font-size:.8125rem;line-height:1.7;
+  color:var(--hjm-text-dark);white-space:pre;tab-size:2
+}
+.hjm-code .c{color:var(--hjm-muted)}          /* comments */
+.hjm-code .s{color:var(--hjm-cobalt-dark)}    /* strings */
+
+/* --- Image captions (class: hjm-caption on a Text Editor or Heading set to <p>) --- */
+.hjm-caption,
+.hjm-caption .elementor-heading-title,
+.hjm-caption p{font-size:.875rem!important;line-height:1.5!important;font-weight:400!important;color:var(--hjm-muted)!important;letter-spacing:0!important}
+
+/* --- Case study cards ([hjm_case_studies] shortcode on the Case Studies page)
+       The first card is featured: full width, image beside the text --- */
+.hjm-cs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.hjm-cs-card{
+  position:relative;display:flex;flex-direction:column;min-width:0;
+  background:var(--hjm-white);border:1px solid var(--hjm-line);border-radius:12px;overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease
+}
+.hjm-cs-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(11,11,12,.08);border-color:var(--hjm-line-strong)}
+.hjm-cs-card.is-featured{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.hjm-cs-media{display:block;aspect-ratio:16/10;background:var(--hjm-chip);border-bottom:1px solid var(--hjm-line);overflow:hidden}
+.hjm-cs-card.is-featured .hjm-cs-media{flex:0 0 55%;aspect-ratio:auto;min-height:340px;border-bottom:0;border-right:1px solid var(--hjm-line)}
+.hjm-cs-img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s ease}
+.hjm-cs-card:hover .hjm-cs-img{transform:scale(1.03)}
+.hjm-cs-body{display:flex;flex-direction:column;gap:12px;padding:28px;flex:1;min-width:0}
+.hjm-cs-card.is-featured .hjm-cs-body{justify-content:center;padding:40px}
+/* A card left alone on the last row also spans the full width */
+.hjm-cs-card:not(.is-featured):nth-child(even):last-child{grid-column:1/-1;flex-direction:row-reverse;align-items:stretch}
+.hjm-cs-card:not(.is-featured):nth-child(even):last-child .hjm-cs-media{flex:0 0 45%;aspect-ratio:auto;min-height:300px;border-bottom:0;border-left:1px solid var(--hjm-line)}
+.hjm-cs-card:not(.is-featured):nth-child(even):last-child .hjm-cs-body{justify-content:center;padding:40px}
+.hjm-cs-eyebrow{font-family:"Geist Mono",monospace;font-size:.8125rem;line-height:1.4;letter-spacing:.04em;text-transform:uppercase;color:var(--hjm-cobalt)}
+.hjm-cs-title{margin:0!important;font-size:clamp(1.25rem,1.53vw,1.375rem)!important;line-height:1.3!important;letter-spacing:-.02em!important;font-weight:600!important;color:var(--hjm-ink)!important}
+.hjm-cs-card.is-featured .hjm-cs-title{font-size:clamp(1.75rem,2.22vw,2rem)!important;line-height:1.15!important;letter-spacing:-.03em!important}
+.hjm-cs-title a{color:inherit!important;text-decoration:none!important}
+.hjm-cs-title a::after{content:"";position:absolute;inset:0;z-index:1}
+.hjm-cs-title a:focus-visible{outline:none}
+.hjm-cs-card:has(.hjm-cs-title a:focus-visible){outline:2px solid var(--hjm-cobalt);outline-offset:3px}
+.hjm-cs-metric{margin:0;font-size:1.125rem;line-height:1.3;font-weight:600;color:var(--hjm-cobalt)}
+.hjm-cs-summary{margin:0;font-size:1rem;line-height:1.6;color:var(--hjm-graphite)}
+.hjm-cs-tags{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0;padding:0;list-style:none}
+.hjm-cs-tags li{
+  margin:0;padding:6px 12px;border:1px solid var(--hjm-line);border-radius:999px;
+  font-family:"Geist Mono",monospace;font-size:.75rem;line-height:1.2;color:var(--hjm-graphite)
+}
+.hjm-cs-tags li::before{content:none!important}
+.hjm-cs-more{margin-top:auto;padding-top:8px;font-size:.9375rem;font-weight:500;color:var(--hjm-ink);transition:color .2s}
+.hjm-cs-card:hover .hjm-cs-more{color:var(--hjm-cobalt)}
+.hjm-cs-empty{color:var(--hjm-muted)}
+@media (max-width:1024px){
+  .hjm-cs-card.is-featured{flex-direction:column}
+  .hjm-cs-card.is-featured .hjm-cs-media{flex:none;aspect-ratio:16/10;min-height:0;border-right:0;border-bottom:1px solid var(--hjm-line)}
+  .hjm-cs-card.is-featured .hjm-cs-body{padding:28px}
+  .hjm-cs-card:not(.is-featured):nth-child(even):last-child{flex-direction:column}
+  .hjm-cs-card:not(.is-featured):nth-child(even):last-child .hjm-cs-media{flex:none;aspect-ratio:16/10;min-height:0;border-left:0;border-bottom:1px solid var(--hjm-line)}
+  .hjm-cs-card:not(.is-featured):nth-child(even):last-child .hjm-cs-body{padding:28px}
+}
+@media (max-width:767px){
+  .hjm-cs-grid{grid-template-columns:1fr}
+  .hjm-cs-body,.hjm-cs-card.is-featured .hjm-cs-body{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .hjm-cs-card,.hjm-cs-img{transition:none}
+  .hjm-cs-card:hover,.hjm-cs-card:hover .hjm-cs-img{transform:none}
+}
+
+/* --- Reading progress bar (added by main.js when the page has a "reading-progress" element) --- */
+.hjm-progress{
+  position:fixed;top:0;left:0;right:0;height:3px;z-index:10000;pointer-events:none;
+  background:var(--hjm-cobalt);transform-origin:0 50%;transform:scaleX(0)
+}
+.admin-bar .hjm-progress{top:32px}
+
+
+/* =========================================================================
+   10. ANIMATIONS
+   -------------------------------------------------------------------------
+   Automatic (main.js, no classes needed):
+   · Headings, images and buttons fade up as they scroll into view
+   · Items in the same row/grid come in one after another (stagger)
+   · Above-the-fold content rises in on page load (transform only,
+     so LCP and PageSpeed aren't affected)
+   · Big stat numbers (e.g. "98", "4+ yrs", "−30%") count up once
+
+   Optional classes (Advanced › CSS Classes):
+   · reveal-on-scroll       add the fade-up to any widget or container
+   · reveal-left / reveal-right / reveal-scale   other directions
+   · count-up               force a count-up on a Heading widget
+   · no-reveal / no-count   turn an animation off for that element
+   · reading-progress       show a progress bar at the top of the page
+   ========================================================================= */
+
+/* Scroll reveal – classes added by main.js */
+.reveal{opacity:0;transform:translate3d(0,var(--hjm-shift),0)}
+img.reveal{transform:translate3d(0,20px,0) scale(.98)}
+.reveal.reveal-left,
+.reveal-left .reveal{transform:translate3d(calc(var(--hjm-shift) * -1.5),0,0)}
+.reveal.reveal-right,
+.reveal-right .reveal{transform:translate3d(calc(var(--hjm-shift) * 1.5),0,0)}
+.reveal.reveal-scale,
+.reveal-scale .reveal{transform:scale(.96)}
+.reveal.is-revealed{
+  opacity:1;transform:none;
+  transition:opacity var(--hjm-dur) var(--hjm-ease-out),transform var(--hjm-dur) var(--hjm-ease-out);
+  transition-delay:var(--hjm-delay,0s)
+}
+
+/* Page-load intro for above-the-fold content (transform only) */
+.hjm-intro{animation:hjm-rise .9s var(--hjm-ease-out) both;animation-delay:var(--hjm-delay,0s)}
+
+/* Count-up numbers keep their width while counting */
+.is-counting{font-variant-numeric:tabular-nums}
+
+/* Keyframes */
+@keyframes hjm-rise{from{transform:translate3d(0,14px,0)}to{transform:none}}
+@keyframes hjm-fade-up{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:none}}
+@keyframes hjm-pulse{
+  0%{box-shadow:0 0 0 0 rgba(18,183,106,.45)}
+  70%{box-shadow:0 0 0 8px rgba(18,183,106,0)}
+  100%{box-shadow:0 0 0 0 rgba(18,183,106,0)}
+}
+
+
+/* =========================================================================
+   11. MEDIA QUERIES
+   -------------------------------------------------------------------------
+   Desktop  : min-width 1025px  (full menu)
+   Tablet   : max-width 1024px  (hamburger + off-canvas menu)
+   Mobile   : max-width 767px
+   Reduced motion
+   ========================================================================= */
+
+/* ---------------------------------------------------------------
+   DESKTOP (1025px and up) – ElementsKit menu in one row
+   --------------------------------------------------------------- */
+@media (min-width:1025px){
+
+  /* Menu wrapper reset */
+  .main-menu,
+  .main-menu > .elementor-widget-container,
+  .main-menu .ekit-wid-con,
+  .main-menu .elementskit-menu-container,
+  .main-menu .elementskit-navbar-nav-default{
+    width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;
+    margin:0!important;padding:0!important
+  }
+  .main-menu,
+  .main-menu > .elementor-widget-container,
+  .main-menu .ekit-wid-con{display:flex!important;align-items:center!important}
+  .main-menu{align-self:center!important}
+  .main-menu .elementskit-menu-container{
+    position:relative!important;display:flex!important;align-items:center!important;inset:auto!important;
+    overflow:visible!important;background:transparent!important;box-shadow:none!important;
+    transform:none!important;opacity:1!important;visibility:visible!important
+  }
+
+  /* Menu list */
+  .main-menu .elementskit-navbar-nav{
+    display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;
+    width:auto!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;
+    gap:30px!important;background:transparent!important
+  }
+
+  /* Menu items */
+  .main-menu .elementskit-navbar-nav > li,
+  .main-menu .elementskit-navbar-nav > li.nav-item{
+    display:flex!important;align-items:center!important;width:auto!important;height:auto!important;
+    min-height:0!important;margin:0!important;padding:0!important
+  }
+
+  /* Menu links (with an underline that grows on hover) */
+  .main-menu .elementskit-navbar-nav > li > a,
+  .main-menu .elementskit-navbar-nav > li > a.ekit-menu-nav-link{
+    position:relative!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;
+    margin:0!important;padding:0!important;background:transparent!important;border:0!important;
+    border-radius:0!important;box-shadow:none!important;line-height:1!important
+  }
+  .main-menu .elementskit-navbar-nav > li:not(:last-child) > a::after{
+    content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:currentColor;
+    transform:scaleX(0);transform-origin:left;transition:transform .3s var(--hjm-ease-out)
+  }
+  .main-menu .elementskit-navbar-nav > li:not(:last-child) > a:hover::after{transform:scaleX(1)}
+
+  /* Last item = "Let's talk" pill */
+  .main-menu .elementskit-navbar-nav > li:last-child > a.ekit-menu-nav-link{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    width:auto!important;height:44px!important;min-width:0!important;min-height:0!important;
+    margin:0!important;padding:0 20px!important;
+    background:var(--hjm-white)!important;border:1px solid var(--hjm-line-strong)!important;border-radius:var(--hjm-radius-pill)!important;
+    color:var(--hjm-ink)!important;box-shadow:none!important;line-height:1!important;white-space:nowrap!important;
+    transition:background-color .2s ease,border-color .2s ease!important
+  }
+  .main-menu .elementskit-navbar-nav > li:last-child > a.ekit-menu-nav-link:hover,
+  .main-menu .elementskit-navbar-nav > li:last-child > a.ekit-menu-nav-link:focus{
+    background:var(--hjm-chip)!important;border-color:var(--hjm-ink)!important;color:var(--hjm-ink)!important
+  }
+  .main-menu .elementskit-navbar-nav > li:last-child > a.ekit-menu-nav-link:active{
+    background:var(--hjm-line)!important;border-color:var(--hjm-ink)!important;color:var(--hjm-ink)!important
+  }
+}
+
+/* ---------------------------------------------------------------
+   TABLET & BELOW (1024px and down) – hamburger + off-canvas menu
+   --------------------------------------------------------------- */
+@media (max-width:1024px){
+
+  /* Widget reset */
+  .main-menu,
+  .main-menu > .elementor-widget-container,
+  .main-menu .ekit-wid-con{width:auto!important;max-width:none!important;margin:0!important;padding:0!important}
+
+  /* Hamburger button (round, Ink) */
+  .main-menu .elementskit-menu-hamburger{
+    position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;
+    width:46px!important;height:46px!important;min-width:46px!important;margin:0!important;padding:0!important;
+    background:var(--hjm-ink)!important;border:0!important;border-radius:50%!important;box-shadow:none!important;
+    cursor:pointer!important;z-index:10001!important;transition:background-color .25s ease!important
+  }
+  .main-menu .elementskit-menu-hamburger:hover{background:var(--hjm-dark-line)!important}
+  .main-menu .elementskit-menu-hamburger .elementskit-menu-hamburger-icon{display:none!important}
+  .main-menu .elementskit-menu-hamburger::before,
+  .main-menu .elementskit-menu-hamburger::after{
+    content:""!important;position:absolute!important;left:50%!important;width:18px!important;height:2px!important;
+    background:var(--hjm-white)!important;border-radius:999px!important;transform:translateX(-50%)!important
+  }
+  .main-menu .elementskit-menu-hamburger::before{top:17px!important}
+  .main-menu .elementskit-menu-hamburger::after{bottom:17px!important}
+
+  /* Hide hamburger while the menu is open */
+  .main-menu:has(.elementskit-menu-container.active) .elementskit-menu-hamburger,
+  .main-menu.is-menu-open .elementskit-menu-hamburger{
+    display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important
+  }
+
+  /* Overlay */
+  .main-menu .elementskit-menu-overlay{
+    position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;
+    margin:0!important;padding:0!important;background:rgba(11,11,12,0)!important;
+    opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+    -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+    transition:opacity .3s ease,visibility .3s ease,background-color .3s ease!important;z-index:9998!important
+  }
+  .main-menu .elementskit-menu-overlay.active,
+  .main-menu.is-menu-open .elementskit-menu-overlay{
+    background:rgba(11,11,12,.55)!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;
+    -webkit-backdrop-filter:blur(2px)!important;backdrop-filter:blur(2px)!important
+  }
+
+  /* Off-canvas panel (slides in from the right) */
+  .main-menu .elementskit-menu-container{
+    position:fixed!important;top:0!important;right:0!important;bottom:0!important;left:auto!important;
+    width:min(88vw,380px)!important;max-width:380px!important;height:100vh!important;height:100dvh!important;min-height:100vh!important;
+    margin:0!important;padding:96px 32px 40px!important;background:var(--hjm-white)!important;
+    border:0!important;border-radius:0!important;box-shadow:-20px 0 50px rgba(0,0,0,.12)!important;
+    overflow-y:auto!important;overflow-x:hidden!important;
+    transform:translateX(100%)!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+    transition:transform .4s cubic-bezier(.4,0,.2,1),opacity .25s ease,visibility .4s ease!important;z-index:9999!important
+  }
+  .main-menu .elementskit-menu-container.active,
+  .main-menu.is-menu-open .elementskit-menu-container{
+    transform:translateX(0)!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important
+  }
+
+  /* Menu list (stacked) */
+  .main-menu .elementskit-navbar-nav{
+    display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;
+    width:100%!important;height:auto!important;margin:0!important;padding:0!important;gap:0!important;
+    background:transparent!important;border:0!important;box-shadow:none!important
+  }
+  .main-menu .elementskit-navbar-nav > li,
+  .main-menu .elementskit-navbar-nav > li.nav-item{
+    display:block!important;width:100%!important;height:auto!important;min-height:0!important;
+    margin:0!important;padding:0!important;background:transparent!important;border:0!important
+  }
+  .main-menu .elementskit-navbar-nav > li > a,
+  .main-menu .elementskit-navbar-nav > li > a.ekit-menu-nav-link{
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;
+    width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:14px 0!important;
+    background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+    text-decoration:none!important;transition:color .2s ease,opacity .2s ease!important
+  }
+  .main-menu .elementskit-navbar-nav > li > a:hover,
+  .main-menu .elementskit-navbar-nav > li > a.ekit-menu-nav-link:hover{background:transparent!important}
+
+  /* Menu links slide in one after another when the panel opens */
+  .main-menu.is-menu-open .elementskit-navbar-nav > li{animation:hjm-fade-up .5s var(--hjm-ease-out) both}
+  .main-menu.is-menu-open .elementskit-navbar-nav > li:nth-child(2){animation-delay:.05s}
+  .main-menu.is-menu-open .elementskit-navbar-nav > li:nth-child(3){animation-delay:.1s}
+  .main-menu.is-menu-open .elementskit-navbar-nav > li:nth-child(4){animation-delay:.15s}
+  .main-menu.is-menu-open .elementskit-navbar-nav > li:nth-child(5){animation-delay:.2s}
+  .main-menu.is-menu-open .elementskit-navbar-nav > li:nth-child(n+6){animation-delay:.25s}
+
+  /* Close button (round, Ink, custom X) */
+  .main-menu .elementskit-nav-identity-panel{
+    position:absolute!important;top:24px!important;right:24px!important;width:46px!important;height:46px!important;
+    margin:0!important;padding:0!important;z-index:10!important
+  }
+  .main-menu .elementskit-menu-close{
+    position:relative!important;display:none!important;align-items:center!important;justify-content:center!important;
+    width:46px!important;height:46px!important;min-width:46px!important;margin:0!important;padding:0!important;
+    background:var(--hjm-ink)!important;border:0!important;border-radius:50%!important;box-shadow:none!important;
+    color:transparent!important;font-size:0!important;line-height:0!important;cursor:pointer!important;
+    overflow:hidden!important;transition:background-color .25s ease!important
+  }
+  .main-menu .elementskit-menu-container.active .elementskit-menu-close,
+  .main-menu.is-menu-open .elementskit-menu-close{display:flex!important}
+  .main-menu .elementskit-menu-close:hover{background:var(--hjm-dark-line)!important}
+  .main-menu .elementskit-menu-close svg,
+  .main-menu .elementskit-menu-close i,
+  .main-menu .elementskit-menu-close .elementskit-menu-hamburger-icon{display:none!important}
+  .main-menu .elementskit-menu-close::before,
+  .main-menu .elementskit-menu-close::after{
+    content:""!important;display:block!important;position:absolute!important;top:50%!important;left:50%!important;
+    width:18px!important;height:2px!important;background:var(--hjm-white)!important;border-radius:999px!important;
+    transform-origin:center!important
+  }
+  .main-menu .elementskit-menu-close::before{transform:translate(-50%,-50%) rotate(45deg)!important}
+  .main-menu .elementskit-menu-close::after{transform:translate(-50%,-50%) rotate(-45deg)!important}
+
+  /* Stop the page scrolling behind the open menu */
+  body.ekit-mobile-menu-open{overflow:hidden!important}
+}
+
+/* ---------------------------------------------------------------
+   ADMIN BAR ON SMALL SCREENS (46px tall below 783px)
+   --------------------------------------------------------------- */
+@media (max-width:782px){
+  .admin-bar .main-hd,
+  .admin-bar .hjm-progress{top:46px!important}
+}
+/* Below 600px the admin bar scrolls away with the page */
+@media (max-width:600px){
+  .admin-bar .main-hd,
+  .admin-bar .hjm-progress{top:0!important}
+}
+
+/* ---------------------------------------------------------------
+   MOBILE (767px and down)
+   --------------------------------------------------------------- */
+@media (max-width:767px){
+
+  /* Anchor offset for the smaller header */
+  [id]{scroll-margin-top:80px}
+
+  /* Toolkit card: divider turns horizontal when the columns stack */
+  .toolkit::before{
+    top:50%!important;left:24px!important;width:calc(100% - 48px)!important;height:1px!important;
+    transform:translateY(-50%)!important
+  }
+
+  /* Contact form panel: less padding */
+  .wpcf7 form.hjm-cf7{padding:24px}
+
+  /* Code blocks: smaller text, scroll sideways */
+  .hjm-code{padding:16px 18px}
+  .hjm-code code{font-size:.75rem}
+
+  /* Bigger tap targets (at least 44px tall) */
+  .text-link .elementor-button{min-height:44px!important}
+  .hjm-contact-links a,
+  .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item > a{
+    display:inline-flex;align-items:center;min-height:44px
+  }
+}
+
+/* ---------------------------------------------------------------
+   REDUCED MOTION – no reveals, intros, counters or hover movement
+   --------------------------------------------------------------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal,
+  img.reveal,
+  .hjm-intro,
+  .hjm-card.is-filtered-in,
+  .main-menu.is-menu-open .elementskit-navbar-nav > li{opacity:1!important;transform:none!important;animation:none!important}
+  .availability-badge .elementor-heading-title::before{animation:none!important}
+  .hjm-card,
+  .hjm-card .elementor-widget-image img,
+  .case-study-card img,
+  .elementor-button .elementor-button-icon{transition:none}
+  .hjm-card:hover,
+  .hjm-card:hover .elementor-widget-image img,
+  .case-study-card:hover img{transform:none}
+  .hjm-progress{display:none}
+}

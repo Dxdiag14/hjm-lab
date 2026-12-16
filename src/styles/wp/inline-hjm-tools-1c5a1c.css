@@ -1,0 +1,7 @@
+
+.hjm-pl-note{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin:0 0 18px;padding:14px 18px;border-radius:12px;border:1px solid var(--hjm-line,#ECECEA);font:400 14px/1.5 "Geist",system-ui,sans-serif;color:var(--hjm-graphite,#4B4B52);text-decoration:none!important;transition:border-color .2s}
+.hjm-pl-note b{font-weight:600;color:var(--hjm-cobalt,#2952E3);white-space:nowrap}
+.hjm-pl-note:hover,.hjm-pl-note:focus-visible{border-color:var(--hjm-ink,#0B0B0C)}
+#contact .hjm-pl-note{color:rgba(244,244,242,.75)!important;border-color:rgba(255,255,255,.14);background:transparent!important}
+#contact .hjm-pl-note b{color:#F4F4F2}
+#contact .hjm-pl-note:hover,#contact .hjm-pl-note:focus-visible{border-color:rgba(255,255,255,.45)}

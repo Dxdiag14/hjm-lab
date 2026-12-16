@@ -1,0 +1,151 @@
+{
+ "id": 2696,
+ "path": "/tools/",
+ "title": "Tools",
+ "modified": "2026-11-18T17:11:36",
+ "seo": {
+  "title": "Free SEO & Website Tools: Audit, Schema, GBP Posts | HJ Miranda",
+  "description": "Free tools by HJ Miranda: a website audit, a local business schema generator, an AI Google Business Profile post generator and an AI project planner. No sign-up.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Free SEO & Website Tools: Audit, Schema, GBP Posts | HJ Miranda",
+  "ogDescription": "Free tools by HJ Miranda: a website audit, a local business schema generator, an AI Google Business Profile post generator and an AI project planner. No sign-up.",
+  "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/tools/",
+     "url": "{SITE}/tools/",
+     "name": "Free SEO & Website Tools: Audit, Schema, GBP Posts | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "datePublished": "2026-11-17T09:59:03+00:00",
+     "dateModified": "2026-11-18T17:11:36+00:00",
+     "description": "Free tools by HJ Miranda: a website audit, a local business schema generator, an AI Google Business Profile post generator and an AI project planner. No sign-up.",
+     "breadcrumb": {
+      "@id": "{SITE}/tools/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/tools/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/tools/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Tools"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template page-template-elementor_header_footer page page-id-2696 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "_wp-includes_css_dist_block-library_style.min.css",
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "html",
+ "html": "<section class=\"hjm-tools-pg\" style=\"max-width:1200px;margin:0 auto;padding:calc(var(--hjm-hd-h,88px) + clamp(40px,6vw,80px)) 24px clamp(64px,8vw,120px)\">\n<p class=\"eb\">FREE TOOLS · NO SIGN-UP</p>\n<h1>Tools I built with WordPress and AI</h1>\n<p class=\"lead\">Small, working tools that show how I build: useful on their own, fast, and careful with your data. Try any of them, then read how each one was made.</p>\n<div class=\"tl-g\"><div class=\"tl-c\" style=\"--c:#2952E3;--g:linear-gradient(135deg,#2952E3,#7A5AF8)\"><span class=\"tag\">AI · 2 min</span><span class=\"ic\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M8 2h8v4H8z\"></path><path d=\"M6 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1\"></path><path d=\"M8 12h8M8 16h5\"></path></svg></span><h2>Project planner</h2><p>Describe your project and get phases, a realistic timeline and a budget fit check, emailed to you.</p><div class=\"acts\"><a class=\"go\" href=\"/start-a-project/\">Open the tool <span aria-hidden=\"true\">→</span></a><a class=\"cs\" href=\"/work/project-planner-case-study/\">How I built it</a></div></div><div class=\"tl-c\" style=\"--c:#12B76A;--g:linear-gradient(135deg,#12B76A,#0E7A49)\"><span class=\"tag\">30 sec</span><span class=\"ic\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 14l4-4\"></path><path d=\"M3.3 19a10 10 0 1 1 17.4 0\"></path></svg></span><h2>Free website audit</h2><p>SEO basics, social preview, structured data and a live Google PageSpeed score for any site.</p><div class=\"acts\"><a class=\"go\" href=\"/audit/\">Open the tool <span aria-hidden=\"true\">→</span></a></div></div><div class=\"tl-c\" style=\"--c:#7A5AF8;--g:linear-gradient(135deg,#7A5AF8,#2952E3)\"><span class=\"tag\">Local SEO</span><span class=\"ic\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1\"></path><path d=\"M16 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1\"></path></svg></span><h2>Local schema generator</h2><p>Turn a business’s name, address, hours and profiles into Google-ready JSON-LD, with a live checklist.</p><div class=\"acts\"><a class=\"go\" href=\"/schema-generator/\">Open the tool <span aria-hidden=\"true\">→</span></a><a class=\"cs\" href=\"/work/schema-generator-case-study/\">How I built it</a></div></div><div class=\"tl-c\" style=\"--c:#1A73E8;--g:linear-gradient(135deg,#1A73E8,#12B76A)\"><span class=\"tag\">AI</span><span class=\"ic\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h2>GBP post generator</h2><p>AI drafts Google Business Profile posts within guardrails, and a person approves before anything goes live.</p><div class=\"acts\"><a class=\"go\" href=\"/gbp-post-generator/\">Open the tool <span aria-hidden=\"true\">→</span></a><a class=\"cs\" href=\"/work/gbp-post-generator-case-study/\">How I built it</a></div></div></div><style>\n.hjm-tools-pg .tl-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}\n.hjm-tools-pg .tl-c{position:relative;display:flex;flex-direction:column;gap:12px;padding:28px;border-radius:24px;border:1px solid var(--hjm-line,#ECECEA);background:var(--hjm-surface,#FAFAF9);overflow:hidden;isolation:isolate;transition:transform .35s cubic-bezier(.16,1,.3,1),border-color .25s,box-shadow .35s}\n.hjm-tools-pg .tl-c::before{content:\"\";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(360px 160px at 0% 0%,color-mix(in srgb,var(--c) 14%,transparent),transparent 70%);transition:opacity .35s}\n.hjm-tools-pg .tl-c:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 45%,var(--hjm-line,#ECECEA));box-shadow:0 18px 36px -22px color-mix(in srgb,var(--c) 70%,transparent)}\n.hjm-tools-pg .tl-c:hover::before{opacity:1}\n.hjm-tools-pg .ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;color:#fff;background:var(--g)}\n.hjm-tools-pg .ic svg{width:24px;height:24px}\n.hjm-tools-pg .tag{position:absolute;top:22px;right:22px;font:400 10.5px/1 \"Geist Mono\",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:999px;color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent)}\n.hjm-tools-pg .tl-c h2{margin:8px 0 0!important;font:600 24px/1.2 \"Geist\",system-ui,sans-serif!important;letter-spacing:-.02em;color:var(--hjm-ink,#0B0B0C)!important}\n.hjm-tools-pg .tl-c p{margin:0!important;flex:1;font-size:15.5px!important;line-height:1.6!important;color:var(--hjm-graphite,#4B4B52)!important}\n.hjm-tools-pg .acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:8px}\n.hjm-tools-pg .go{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;background:var(--hjm-ink,#0B0B0C);color:var(--hjm-white,#fff)!important;font:500 15px/1 \"Geist\",system-ui,sans-serif;text-decoration:none!important;transition:transform .2s}\n.hjm-tools-pg .go:hover,.hjm-tools-pg .go:focus{transform:translateX(2px);background:var(--hjm-ink,#0B0B0C)!important;color:var(--hjm-white,#fff)!important}\n.hjm-tools-pg .cs{font:500 14.5px/1 \"Geist\",system-ui,sans-serif;color:var(--hjm-graphite,#4B4B52)!important;text-decoration:underline!important;text-underline-offset:3px}\n.hjm-tools-pg .cs:hover{color:var(--hjm-cobalt,#2952E3)!important}\n@media(max-width:767px){.hjm-tools-pg .tl-g{grid-template-columns:1fr}.hjm-tools-pg .tl-c{padding:22px}}\n</style>\n</section>\n<style>\n.hjm-tools-pg .eb{margin:0 0 18px!important;font:400 13px/1 \"Geist Mono\",ui-monospace,monospace!important;color:var(--hjm-cobalt,#2952E3)!important}\n.hjm-tools-pg h1{margin:0 0 16px!important;max-width:18ch;font:600 clamp(2.5rem,4.44vw,4rem)/1.04 \"Geist\",system-ui,sans-serif!important;letter-spacing:-.035em;color:var(--hjm-ink,#0B0B0C)!important}\n.hjm-tools-pg .lead{margin:0 0 48px!important;max-width:62ch;font-size:18px!important;line-height:1.6!important;color:var(--hjm-graphite,#4B4B52)!important}\n</style>"
+}

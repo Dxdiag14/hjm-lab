@@ -1,0 +1,181 @@
+{
+ "name": "HJ Miranda",
+ "tagline": "AI and Full-Stack Developer",
+ "menu": {
+  "status": "Available for freelance projects",
+  "email": "hjmiranda02@gmail.com",
+  "social": [
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/in/hj-miranda-b20039204/"
+   ],
+   [
+    "GitHub",
+    "https://github.com/Dxdiag14"
+   ],
+   [
+    "Résumé (PDF)",
+    "/wp-content/uploads/2026/12/HJ-Miranda-Resume.pdf"
+   ]
+  ]
+ },
+ "header": {
+  "cls": "ekit-template-content-markup ekit-template-content-header ekit-template-content-theme-support",
+  "root": {
+   "cls": "elementor elementor-1980",
+   "elementorId": "1980",
+   "elementorType": "wp-post"
+  },
+  "nodes": [
+   {
+    "t": "box",
+    "id": "6b27e70",
+    "layout": "flex",
+    "boxed": true,
+    "level": "parent",
+    "cls": "main-hd",
+    "children": [
+     {
+      "t": "image",
+      "w": "image",
+      "id": "ed661ec",
+      "img": {
+       "src": "wp:2025/08/hj-logo.svg",
+       "alt": "HJ Miranda – home",
+       "width": 140,
+       "height": 36,
+       "cls": "attachment-full size-full"
+      },
+      "link": "/"
+     },
+     {
+      "t": "nav",
+      "w": "ekit-nav-menu",
+      "id": "5c5e772",
+      "cls": "main-menu hjm-e-5c5e772",
+      "navAttrs": {
+       "class": "ekit-wid-con ekit_menu_responsive_tablet",
+       "aria-label": "Main menu"
+      },
+      "containerCls": "elementskit-menu-container elementskit-menu-offcanvas-elements elementskit-navbar-nav-default ekit-nav-menu-one-page-no ekit-nav-dropdown-hover",
+      "ulCls": "elementskit-navbar-nav elementskit-menu-po-left submenu-click-on-icon",
+      "label": "Main menu",
+      "items": [
+       {
+        "text": "Work",
+        "href": "/work/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2260 nav-item elementskit-mobile-builder-content",
+        "aCls": "ekit-menu-nav-link"
+       },
+       {
+        "text": "Services",
+        "href": "/services/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2746 nav-item elementskit-mobile-builder-content",
+        "aCls": "ekit-menu-nav-link"
+       },
+       {
+        "text": "Case studies",
+        "href": "/case-studies/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2651 nav-item elementskit-mobile-builder-content",
+        "aCls": "ekit-menu-nav-link"
+       },
+       {
+        "text": "Tools",
+        "href": "/tools/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1230 nav-item elementskit-mobile-builder-content",
+        "aCls": "ekit-menu-nav-link"
+       },
+       {
+        "text": "About",
+        "href": "/about/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-229 nav-item elementskit-mobile-builder-content",
+        "aCls": "ekit-menu-nav-link"
+       },
+       {
+        "text": "Let’s talk",
+        "href": "/start-a-project/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-230 nav-item elementskit-mobile-builder-content",
+        "aCls": "ekit-menu-nav-link"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "footer": {
+  "cls": "ekit-template-content-markup ekit-template-content-footer ekit-template-content-theme-support",
+  "root": {
+   "cls": "elementor elementor-2158",
+   "elementorId": "2158",
+   "elementorType": "wp-post"
+  },
+  "nodes": [
+   {
+    "t": "box",
+    "id": "3e114bd",
+    "layout": "flex",
+    "boxed": true,
+    "level": "parent",
+    "cls": "hjm-e-3e114bd",
+    "attrs": {
+     "data-settings": "{\"background_background\":\"classic\"}"
+    },
+    "children": [
+     {
+      "t": "heading",
+      "w": "heading",
+      "id": "7dffd31",
+      "tag": "span",
+      "titleCls": "elementor-heading-title elementor-size-default",
+      "html": "© 2026 HJ Miranda · AI and Full-Stack Developer, Manila, Philippines"
+     },
+     {
+      "t": "list",
+      "w": "icon-list",
+      "id": "663a140",
+      "cls": "elementor-icon-list--layout-inline elementor-list-item-link-full_width",
+      "ulCls": "elementor-icon-list-items elementor-inline-items",
+      "items": [
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "/work/",
+        "html": "Work"
+       },
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "/tools/",
+        "html": "Tools"
+       },
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "/about/",
+        "html": "About"
+       },
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "/start-a-project/",
+        "html": "Start a project"
+       },
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "/wp-content/uploads/2026/12/HJ-Miranda-Resume.pdf",
+        "html": "Resume (PDF)"
+       },
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "https://www.linkedin.com/in/hj-miranda-b20039204/",
+        "html": "LinkedIn"
+       },
+       {
+        "liCls": "elementor-icon-list-item elementor-inline-item",
+        "href": "https://github.com/Dxdiag14",
+        "html": "GitHub"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1919 @@
+{
+ "id": 2217,
+ "path": "/work/",
+ "title": "Work",
+ "modified": "2026-12-13T12:25:58",
+ "seo": {
+  "title": "WordPress Developer Portfolio – Projects | HJ Miranda",
+  "description": "WordPress developer portfolio of HJ Miranda: Elementor, WooCommerce, Webflow and Squarespace builds for agencies, nonprofits, SaaS and local businesses.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "WordPress Developer Portfolio – Projects | HJ Miranda",
+  "ogDescription": "WordPress developer portfolio of HJ Miranda: Elementor, WooCommerce, Webflow and Squarespace builds for agencies, nonprofits, SaaS and local businesses.",
+  "ogImage": "wp:2026/10/Hiller-Commercial-Floors.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/",
+     "url": "{SITE}/work/",
+     "name": "WordPress Developer Portfolio – Projects | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/10/Hiller-Commercial-Floors-1024x310.webp",
+     "datePublished": "2026-10-26T11:57:14+00:00",
+     "dateModified": "2026-12-13T12:25:58+00:00",
+     "description": "WordPress developer portfolio of HJ Miranda: Elementor, WooCommerce, Webflow and Squarespace builds for agencies, nonprofits, SaaS and local businesses.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+     "width": 2552,
+     "height": 773,
+     "caption": "Hiller Commercial Floors website built with Elementor and WooCommerce"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2217 page-parent wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2217",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2217.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "inline-hjm-pc-5ee441.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2217",
+  "elementorId": "2217",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "76804cc",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "26ca84d",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1036a11",
+       "tag": "div",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "WORK · 16 PROJECTS"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "9ade36b",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Every site I've built and shipped"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "1d5f71d",
+       "cls": "elementor-widget__width-initial elementor-widget-laptop__width-inherit",
+       "html": "WordPress, WooCommerce, Webflow and Squarespace builds for U.S. agencies and their clients. My current healthcare work is under NDA, so it’s summarized here instead of linked."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "bde4b97",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "a20d8b9",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "70976a0",
+       "cls": "hjm-filter filter-all is-active",
+       "href": "#",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "All"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "10dc0fb",
+       "cls": "hjm-filter filter-wordpress",
+       "href": "#",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "WordPress"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "84a63a5",
+       "cls": "hjm-filter filter-woocommerce",
+       "href": "#",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "WooCommerce"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "7a41815",
+       "cls": "hjm-filter filter-webflow",
+       "href": "#",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Webflow"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "1bd6fe8",
+       "cls": "hjm-filter filter-squarespace",
+       "href": "#",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Squarespace"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "0124c97",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-0124c97",
+     "children": [
+      {
+       "t": "box",
+       "id": "5093d4b",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "59b19be",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "6cf64f2",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "CURRENT WORK · UNDER NDA"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "26669ff",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Healthcare &amp; med spa sites"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "325705a",
+           "html": "Elementor builds from Figma for U.S. medical spa, wellness and healthcare clients, with custom code, technical SEO, schema, speed and QA. Confidential, but I’m happy to walk you through them on a call."
+          },
+          {
+           "t": "box",
+           "id": "795c396",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "b2e2844",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "0073d44",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "2657c4a",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Schema"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "fbe0c79",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Core Web Vitals"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "f0eae70",
+         "cls": "btn-primary",
+         "href": "/#contact",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {},
+         "text": "Let's talk"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "5bef458",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "a279455",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7b71e37",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "CURRENT WORK · AUTOMATION"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "3776d13",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "AI-assisted SEO content implementation"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "9038bbf",
+           "html": "<p>A Claude workflow I built at my current agency that turns approved SEO content into ready-to-import Elementor templates. Page re-optimizations went from 2–3 hours to under 30 minutes each. Confidential client work, but I’m happy to walk you through the process on a call.</p>"
+          },
+          {
+           "t": "box",
+           "id": "99e919f",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "0a4113a",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Claude"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "6b32e9f",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "6919f51",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "SEO"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "f09ee6c",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Automation"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "f9eeb54",
+         "cls": "btn-primary",
+         "href": "/#contact",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {},
+         "text": "Let's talk"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "9162748",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress cat-woocommerce",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "a4d93dc",
+         "img": {
+          "src": "wp:2026/10/Hiller-Commercial-Floors.webp",
+          "alt": "Hiller Commercial Floors website built with Elementor and WooCommerce",
+          "width": 800,
+          "height": 242,
+          "cls": "attachment-large size-large",
+          "loading": "eager"
+         }
+        },
+        {
+         "t": "box",
+         "id": "d63dc72",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "13f16c2",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "d0e1ee4",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WooCommerce"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "d33650a",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "2058cc4",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Custom PHP"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f95585d",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Hiller Commercial Floors"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "c0bd3ed",
+           "html": "Elementor and WooCommerce build for a commercial flooring company. The product pages are almost all custom code, plus quote and estimate requests across the site."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "dd77cbf",
+           "cls": "text-link",
+           "href": "https://www.hillerfloors.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "37f6e5a",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "3ac5ef8",
+         "img": {
+          "src": "wp:2026/10/Ronald-McDonald-House-MN-WI.webp",
+          "alt": "Ronald McDonald House of Minnesota & Western Wisconsin website homepage",
+          "width": 800,
+          "height": 393,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "1428ae3",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "17f9625",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "fa35586",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "bd361dd",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "142ed30",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Nonprofit"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "41717eb",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Ronald McDonald House MN &amp; WI"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "a3902ce",
+           "html": "Full Elementor build with mega menu, donation and volunteer flows, and accessible, descriptive image alt text throughout."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "be7c6b8",
+           "cls": "text-link",
+           "href": "https://www.ronaldmcdonaldhousemnwi.org/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "a6a3226",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-webflow",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "24a7473",
+         "img": {
+          "src": "wp:2026/10/Storemapper.webp",
+          "alt": "Storemapper store locator website built in Webflow",
+          "width": 800,
+          "height": 276,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "4b8743f",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "01cfb56",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "ef8f633",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Webflow"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "996021d",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "CMS"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "fb40fcf",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "SaaS"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "73fa5e0",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Storemapper"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "f948a86",
+           "html": "Webflow marketing site for a store locator app. I built most of the pages and much of the site’s custom functionality."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "6c770f2",
+           "cls": "text-link",
+           "href": "https://www.storemapper.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "27dd701",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-woocommerce hjm-e-27dd701",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "8a561eb",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "5e62627",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "CASE STUDY · WOOCOMMERCE"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f7a59f0",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Large jewelry store speed overhaul"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "6f0f8ff",
+           "html": "Audited a slow WooCommerce store, removed heavy plugins, optimized images and scripts, and rebuilt key templates in PHP."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "f2a7d47",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "862406e",
+           "titleTag": "h3",
+           "title": "58%",
+           "desc": "faster (6s → 2.5s)"
+          },
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "59fe03d",
+           "titleTag": "h3",
+           "title": "+12%",
+           "desc": "conversions"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "423073a",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress cat-woocommerce",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "159c47e",
+         "img": {
+          "src": "wp:2026/10/Gregory-Euclide.webp",
+          "alt": "Gregory Euclide artist portfolio and print shop website",
+          "width": 800,
+          "height": 216,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "1fa018d",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "5441215",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "a006ba1",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "9dc8ac5",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "cb4de0b",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WooCommerce"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7b76f5c",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Gregory Euclide"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "5ec70cd",
+           "html": "Portfolio and print shop for a Minnesota artist: a works gallery sorted by medium and a WooCommerce store for prints."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "41490d7",
+           "cls": "text-link",
+           "href": "https://www.gregoryeuclide.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "f61263c",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "1296a4d",
+         "img": {
+          "src": "wp:2026/10/IBEW-Local-343.webp",
+          "alt": "IBEW Local 343 union website homepage",
+          "width": 800,
+          "height": 251,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "fa2260e",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "58b0cf1",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "d771edc",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "0ebbb16",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "33bed11",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Union"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "e85c442",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "IBEW Local 343"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "26f86ca",
+           "html": "Full build for a southern Minnesota electricians’ union, with events, a members-only login and member resources."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "3b61cf2",
+           "cls": "text-link",
+           "href": "https://www.ibewlocal343.org/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "627b4db",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-webflow",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "9511f3a",
+         "img": {
+          "src": "wp:2026/10/MeetEdgar.webp",
+          "alt": "MeetEdgar SaaS marketing website built in Webflow",
+          "width": 800,
+          "height": 364,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "95adace",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "5993e63",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "392aeec",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Webflow"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "38c7dc9",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "CMS"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "84c6831",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "SaaS"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "19881e9",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "MeetEdgar"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "00fe9e8",
+           "html": "Ongoing Webflow work for a SaaS marketing site: CMS collections, responsive page builds and on-page SEO."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "961aa75",
+           "cls": "text-link",
+           "href": "https://meetedgar.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "ce758ac",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-squarespace",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "6f2205a",
+         "img": {
+          "src": "wp:2026/10/Bordelons-Plumbing.webp",
+          "alt": "Bordelon's Plumbing website built in Squarespace",
+          "width": 800,
+          "height": 423,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "4254c87",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "7e608fe",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "09d0655",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Squarespace"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "9da9e64",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Custom CSS/JS"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "bff30b6",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Local business"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7c878f7",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Bordelon's Plumbing"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "05de666",
+           "html": "Full Squarespace build for a Rochester, MN plumber, with residential and commercial service pages and estimate requests."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "c445d3c",
+           "cls": "text-link",
+           "href": "https://www.bordelonsplumbing.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "159925a",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-wordpress",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "735eb47",
+         "img": {
+          "src": "wp:2026/10/DC-Kettlebell-Club.webp",
+          "alt": "DC Kettlebell Club landing page",
+          "width": 800,
+          "height": 420,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "c6dd218",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "9e35821",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "1a31ef7",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "8c06140",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "b460e7c",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Fitness"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "2ce7cf9",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "DC Kettlebell Club"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "4ca51c3",
+           "html": "Conversion-focused landing site built around one goal: booking a free consultation, with clear packages and member testimonials."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "d97ccce",
+           "cls": "text-link",
+           "href": "https://dckettlebellclub.com/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "1274ec1",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-webflow",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "5629704",
+         "img": {
+          "src": "wp:2026/10/Csell.webp",
+          "alt": "Csell Shopify app marketing website built in Webflow",
+          "width": 800,
+          "height": 248,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "4bc8996",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "576de74",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "c525ed5",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Webflow"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "5a2916c",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "SaaS"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "0b7f9b3",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Csell"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "e6d3db4",
+           "html": "Webflow work on a Shopify app’s marketing site: new pages, new features and new client entries."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "3ff7792",
+           "cls": "text-link",
+           "href": "https://www.csell.io/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "03b339e",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card cat-squarespace",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "c990b5e",
+         "img": {
+          "src": "wp:2026/10/By-Design-Coaching.webp",
+          "alt": "By Design Coaching website built in Squarespace",
+          "width": 800,
+          "height": 432,
+          "cls": "attachment-large size-large"
+         }
+        },
+        {
+         "t": "box",
+         "id": "c0fe19e",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "box",
+           "id": "ffc45fe",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "47095dc",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Squarespace"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "d574f47",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Custom CSS/JS"
+            }
+           ]
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "e948b25",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "By Design Coaching"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "de95263",
+           "html": "Squarespace site extended with custom CSS and scripts for section layouts the default templates couldn’t handle."
+          },
+          {
+           "t": "button",
+           "w": "button",
+           "id": "07b37bc",
+           "cls": "text-link",
+           "href": "https://www.bydesigncoaching.net/",
+           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+           "linkAttrs": {
+            "target": "_blank"
+           },
+           "text": "Visit site"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "1dec226",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "html": "<h2 data-interaction-id=\"975367d\" class=\"e-heading-base e-default-h2\">Personal projects</h2>"
+      },
+      {
+       "t": "html",
+       "html": "<p class=\"e-paragraph-base e-default-p\" data-interaction-id=\"f9aaba6\">Side builds outside client work, where I try out new stacks and ship tools I actually use.</p>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "7b67610",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "b73405d",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-card-personal",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "8a24f32",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "c1211b8",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "PERSONAL PROJECT · THIS SITE"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "9d65092",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "hjmiranda.com"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "14ab5c4",
+           "html": "<p>The site you are on. Built in Elementor, then taken from 62 to 98 on PageSpeed, and refactored from 23 loose code snippets into one maintainable plugin.</p>"
+          },
+          {
+           "t": "box",
+           "id": "2fa660e",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "32e08a1",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "WordPress"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "edf8817",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Elementor"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "c789ac9",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Custom plugin"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "915c0bb",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Core Web Vitals"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "353d3e6",
+         "cls": "btn-primary",
+         "href": "/case-studies/",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {},
+         "text": "Read the case study"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "fc3f0b9",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "359948e",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-card-personal",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "a8fb3eb",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "e9db2fb",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "PERSONAL PROJECT · HEADLESS"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "9cde150",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Headless WordPress + Astro"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "09c4e6f",
+           "html": "<p>The same portfolio rebuilt as a static Astro site that pulls its content from WordPress through the REST API. 100 PageSpeed, 0.8s LCP, 0 KB of JavaScript shipped.</p>"
+          },
+          {
+           "t": "box",
+           "id": "eb37e57",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "4c83854",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Astro"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "a17bf3b",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "REST API"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "f05aec1",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Cloudflare Pages"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "127e1ea",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "100 PageSpeed"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "2913268",
+         "cls": "btn-primary",
+         "href": "https://lab.hjmiranda.com/how-its-built/",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {
+          "target": "_blank"
+         },
+         "text": "Read the case study"
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "0b3990d",
+         "cls": "text-link",
+         "href": "https://github.com/Dxdiag14/hjm-lab",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {
+          "target": "_blank"
+         },
+         "text": "Code on GitHub"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "0402bc3",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "6770caf",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-card-personal",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "box",
+         "id": "9a40396",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "b3fccd7",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "PERSONAL PROJECT · AI SYSTEM"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "0089abe",
+           "tag": "h2",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Agency OS"
+          },
+          {
+           "t": "text",
+           "w": "text-editor",
+           "id": "8e162aa",
+           "html": "<p>A dashboard I built to run my own agency work: lead tracking, SEO projects, QA checks and job matching, with AI agents doing the first pass and me reviewing every output. Private app, walkthrough on a call.</p>"
+          },
+          {
+           "t": "box",
+           "id": "9455ab7",
+           "layout": "flex",
+           "boxed": false,
+           "level": "child",
+           "children": [
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "a0df9ef",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Next.js"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "4fc9fec",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Supabase DB"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "30efa79",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "Claude API"
+            },
+            {
+             "t": "heading",
+             "w": "heading",
+             "id": "811de33",
+             "cls": "tag-badge",
+             "tag": "span",
+             "titleCls": "elementor-heading-title elementor-size-default",
+             "html": "GitHub Actions"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "w": "button",
+         "id": "97a2140",
+         "cls": "btn-primary",
+         "href": "/work/agency-os-case-study/",
+         "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+         "linkAttrs": {},
+         "text": "Read the case study"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "63fd4f4",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-63fd4f4",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "bf20be0",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3634630",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "7e6e54d",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "c5a735b",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "button",
+     "w": "button",
+     "id": "939e609",
+     "cls": "btn-primary btn-white",
+     "href": "/#contact",
+     "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+     "linkAttrs": {},
+     "text": "Let's talk"
+    }
+   ]
+  }
+ ]
+}

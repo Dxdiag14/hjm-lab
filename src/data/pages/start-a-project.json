@@ -1,0 +1,152 @@
+{
+ "id": 2678,
+ "path": "/start-a-project/",
+ "title": "Start a Project",
+ "modified": "2026-11-17T05:00:15",
+ "seo": {
+  "title": "Start a Project: Get a Free Website Project Plan | HJ Miranda",
+  "description": "Describe your website project and get a tailored plan in 2 minutes: phases, a realistic timeline and a budget fit check, emailed to you. Free, no call needed.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Start a Project: Get a Free Website Project Plan | HJ Miranda",
+  "ogDescription": "Describe your website project and get a tailored plan in 2 minutes: phases, a realistic timeline and a budget fit check, emailed to you. Free, no call needed.",
+  "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/start-a-project/",
+     "url": "{SITE}/start-a-project/",
+     "name": "Start a Project: Get a Free Website Project Plan | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "datePublished": "2026-11-17T04:53:58+00:00",
+     "dateModified": "2026-11-17T05:00:15+00:00",
+     "description": "Describe your website project and get a tailored plan in 2 minutes: phases, a realistic timeline and a budget fit check, emailed to you. Free, no call needed.",
+     "breadcrumb": {
+      "@id": "{SITE}/start-a-project/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/start-a-project/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/start-a-project/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Start a Project"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template page-template-elementor_header_footer page page-id-2678 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "_wp-includes_css_dist_block-library_style.min.css",
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-hjm-pp-css-1a95e7.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "html",
+ "html": "<section class=\"hjm-audit-page\" style=\"max-width:1200px;margin:0 auto;padding:calc(var(--hjm-hd-h,88px) + clamp(40px,6vw,80px)) 24px clamp(64px,8vw,120px)\">\n<p style=\"margin:0 0 18px;font:400 13px/1 'Geist Mono',ui-monospace,monospace;color:var(--hjm-cobalt,#2952E3)\">START A PROJECT · 2 MINUTES</p>\n<h1 style=\"margin:0 0 16px;max-width:18ch;font:600 clamp(2.5rem,4.44vw,4rem)/1.04 'Geist',system-ui,sans-serif;letter-spacing:-.035em;color:var(--hjm-ink,#0B0B0C)\">Get your project plan before we even talk</h1>\n<p style=\"margin:0 0 40px;max-width:62ch;font-size:18px;line-height:1.6;color:var(--hjm-graphite,#4B4B52)\">Tell me what you’re building and roughly what you have to spend. You’ll get a tailored plan right away: the phases, a realistic timeline, what I’ll need from you and whether your budget fits. A copy goes to your inbox, and the brief comes straight to me.</p>\n<div class=\"hjm-pp\" id=\"planner\" data-ts=\"0x4AAAAAAFmQmHexV-zc2oGG\">\n  <form class=\"pp-form\" novalidate=\"\">\n    <div class=\"pp-step\"><span class=\"pp-n\">1</span><div><h3>What are we building?</h3>\n      <div class=\"pp-chips\" role=\"radiogroup\" aria-label=\"Project type\">\n        <label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"website\" checked=\"checked\"><span>New business website</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"redesign\"><span>Website redesign</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"landing\"><span>Landing page</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"store\"><span>Online store (WooCommerce)</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"headless\"><span>Headless / custom build</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"fix\"><span>Fix, speed or SEO work</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"maintenance\"><span>Ongoing care and updates</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"type\" value=\"unsure\"><span>Not sure yet</span></label>      </div>\n      <div class=\"pp-two\">\n        <label>Rough size<select name=\"pages\"><option value=\"1\">1 page</option><option value=\"5\" selected=\"selected\">2–5 pages</option><option value=\"15\">6–15 pages</option><option value=\"16\">16+ pages</option></select></label>\n        <label>When do you need it?<select name=\"time\"><option value=\"asap\">As soon as possible</option><option value=\"1m\" selected=\"selected\">Within a month</option><option value=\"2m\">In 1–2 months</option><option value=\"flex\">Flexible</option></select></label>\n      </div>\n      <p class=\"pp-lab\">Features you need <small>pick any</small></p>\n      <div class=\"pp-chips sm\"><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"booking\"><span>Online booking</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"forms\"><span>Forms and lead capture</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"blog\"><span>Blog</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"shop\"><span>Selling online</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"multi\"><span>More than one language</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"seo\"><span>SEO setup</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"copy\"><span>Help with copy</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"api\"><span>Integrations or API</span></label><label class=\"pp-chip\"><input type=\"checkbox\" name=\"feats\" value=\"ai\"><span>AI features</span></label></div>\n    </div></div>\n    <div class=\"pp-step\"><span class=\"pp-n\">2</span><div><h3>Tell me about it</h3>\n      <label>Project description<textarea name=\"about\" rows=\"5\" maxlength=\"1500\" placeholder=\"e.g. We’re a med spa in Austin. Our site is slow and hard to update. We want a fresh WordPress site with online booking, service pages and better local SEO.\"></textarea><small class=\"pp-cnt\">0 / 1500</small></label>\n      <p class=\"pp-lab\">Budget range <small>only used to check fit, never shared</small></p>\n      <div class=\"pp-chips sm\" role=\"radiogroup\" aria-label=\"Budget range\"><label class=\"pp-chip\"><input type=\"radio\" name=\"budget\" value=\"0\"><span>Under $500</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"budget\" value=\"1\"><span>$500 – $1,500</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"budget\" value=\"2\"><span>$1,500 – $3,000</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"budget\" value=\"3\"><span>$3,000 – $6,000</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"budget\" value=\"4\"><span>$6,000+</span></label><label class=\"pp-chip\"><input type=\"radio\" name=\"budget\" value=\"5\" checked=\"checked\"><span>Not sure yet</span></label></div>\n    </div></div>\n    <div class=\"pp-step\"><span class=\"pp-n\">3</span><div><h3>Where should I send the plan?</h3>\n      <div class=\"pp-two\"><label>Your name<input name=\"name\" autocomplete=\"name\" maxlength=\"80\"></label><label>Email<input name=\"email\" type=\"email\" autocomplete=\"email\"></label></div>\n      <div class=\"pp-two\"><label>Business <small>optional</small><input name=\"business\" autocomplete=\"organization\" maxlength=\"120\"></label><label>Current website <small>optional</small><input name=\"site\" type=\"url\" placeholder=\"https://\"></label></div>\n      <label class=\"pp-hp\" aria-hidden=\"true\">Leave empty<input name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\"></label>\n      <label class=\"pp-check\"><input type=\"checkbox\" name=\"copy\" checked=\"\"><span>Email me a copy of my plan</span></label>\n      <div class=\"pp-ts\"></div>\n      <button type=\"submit\" class=\"pp-go\">Get my project plan <span aria-hidden=\"true\">→</span></button>\n      <p class=\"pp-err\" role=\"alert\"></p>\n      <p class=\"pp-fine\">Your brief comes straight to me. I don’t share it or add you to any mailing list.</p>\n    </div></div>\n  </form>\n  <div class=\"pp-load\" hidden=\"\"><div class=\"pp-dots\"><i></i><i></i><i></i></div><p>Reading your brief…</p></div>\n  <div class=\"pp-out\" hidden=\"\" aria-live=\"polite\"></div>\n</div>\n<script id=\"hjm-pp-js\">\n(function(){\n  var root=document.getElementById('planner');if(!root||root.dataset.ready)return;root.dataset.ready=1;\n  var f=root.querySelector('form'),load=root.querySelector('.pp-load'),out=root.querySelector('.pp-out'),err=root.querySelector('.pp-err'),btn=root.querySelector('.pp-go'),ta=f.elements.about,cnt=root.querySelector('.pp-cnt');\n  var site=root.dataset.ts,tsId=null,tsTok='';\n  ta.addEventListener('input',function(){cnt.textContent=ta.value.length+' / 1500'});\n  function tsInit(){if(!site||tsId!==null||!window.turnstile)return;tsId=turnstile.render(root.querySelector('.pp-ts'),{sitekey:site,size:'flexible',callback:function(t){tsTok=t},'expired-callback':function(){tsTok=''}})}\n  if(site){window.hjmPpTs=tsInit;var s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=hjmPpTs';s.async=true;document.head.appendChild(s)}\n  function e(s){return String(s||'').replace(/[&<>\"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}\n  var msgs=['Reading your brief…','Checking scope and fit…','Planning the phases…','Writing your timeline…'];\n  f.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';\n    var d={name:f.elements.name.value.trim(),email:f.elements.email.value.trim(),business:f.elements.business.value,site:f.elements.site.value,type:(f.querySelector('[name=type]:checked')||{}).value,pages:f.elements.pages.value,time:f.elements.time.value,budget:(f.querySelector('[name=budget]:checked')||{value:5}).value,feats:[].map.call(f.querySelectorAll('[name=feats]:checked'),function(x){return x.value}),about:ta.value.trim(),copy:f.elements.copy.checked,website_url:f.elements.website_url.value,ts:tsTok};\n    if(d.about.length<30){err.textContent='Tell me a little more about the project (a sentence or two).';ta.focus();return}\n    if(!d.name||!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(d.email)){err.textContent='Please add your name and a valid email.';(d.name?f.elements.email:f.elements.name).focus();return}\n    if(site&&!tsTok){err.textContent='Please complete the quick “I’m human” check.';return}\n    btn.disabled=true;f.hidden=true;load.hidden=false;var i=0,lp=load.querySelector('p'),iv=setInterval(function(){i=(i+1)%msgs.length;lp.textContent=msgs[i]},2600);\n    load.scrollIntoView({block:'center'});\n    fetch('/wp-json/hjm/v1/plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.message||'Something went wrong.');return j})})\n    .then(function(j){clearInterval(iv);load.hidden=true;render(j)})\n    .catch(function(x){clearInterval(iv);load.hidden=true;f.hidden=false;btn.disabled=false;err.textContent=x.message;if(window.turnstile&&tsId!==null){turnstile.reset(tsId);tsTok=''}err.scrollIntoView({block:'center'})});\n  });\n  function render(j){var p=j.plan;\n    out.innerHTML='<div class=\"pp-head\"><p class=\"pp-ref\">PROJECT PLAN · '+e(j.ref)+'</p><h3>Here’s how I’d approach it, '+e((j.name.replace(/^(dr|mr|mrs|ms|miss|prof)\\.?\\s+/i,'').split(' ')[0])||j.name)+'</h3><p>'+e(p.summary)+'</p></div>'+\n      '<div class=\"pp-fit '+e(j.fit.k)+'\"><b>'+e(j.fit.label)+'</b><span>'+e(j.fit.note)+'</span></div>'+\n      '<div class=\"pp-tl\"><div class=\"pp-tl-h\"><span>Timeline</span><b>'+e(p.total)+'</b></div><ol>'+p.phases.map(function(x,i){return '<li style=\"--i:'+i+'\"><span class=\"w\">'+e(x.weeks)+'</span><b>'+e(x.name)+'</b><p>'+e(x.what)+'</p></li>'}).join('')+'</ol></div>'+\n      '<div class=\"pp-cols\">'+(p.need.length?'<div><h4>What I’ll need from you</h4><ul>'+p.need.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul></div>':'')+(p.questions.length?'<div><h4>What I’ll ask on our call</h4><ul>'+p.questions.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul></div>':'')+'</div>'+\n      '<div class=\"pp-next\"><p>'+e(p.next)+'</p><p class=\"pp-sent\">'+(j.emailed?'✓ A copy is on its way to your inbox. ':'')+'Your brief is already in my inbox.</p>'+\n      '<div class=\"pp-acts\"><a class=\"pp-go\" href=\"mailto:hjmiranda02@gmail.com?subject='+encodeURIComponent('Project brief '+j.ref)+'\">Email me now <span aria-hidden=\"true\">→</span></a><button type=\"button\" class=\"pp-again\">Start another plan</button></div>'+\n      '<p class=\"pp-fine\">This plan is an estimate written with AI help from your brief. I’ll confirm the details with you personally.</p></div>';\n    out.hidden=false;out.scrollIntoView({block:'start'});\n    out.querySelector('.pp-again').addEventListener('click',function(){out.hidden=true;f.hidden=false;btn.disabled=false;if(window.turnstile&&tsId!==null){turnstile.reset(tsId);tsTok=''}root.scrollIntoView({block:'start'})});\n  }\n})();\n</script>\n\t\n<p style=\"margin:40px 0 0;font-size:15px;color:var(--hjm-graphite,#4B4B52)\">Curious how this works? <a href=\"/work/project-planner-case-study/\" style=\"color:var(--hjm-cobalt,#2952E3)\">Read the case study →</a></p>\n</section>"
+}

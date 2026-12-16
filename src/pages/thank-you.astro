@@ -1,0 +1,14 @@
+---
+/** Where /api/contact sends people after a form is submitted. */
+import GenPage from "../components/GenPage.astro";
+import { simplePage } from "../lib/simple-page";
+
+const page = simplePage({
+  path: "/thank-you/",
+  title: "Message sent",
+  eyebrow: "THANK YOU",
+  heading: "Got it. I’ll reply within one business day.",
+  body: `<p>Your message is in my inbox. If it’s urgent, email me at <a href="mailto:hjmiranda02@gmail.com">hjmiranda02@gmail.com</a>.</p><p><a href="/">Back to the home page</a></p>`
+});
+---
+<GenPage page={page} />

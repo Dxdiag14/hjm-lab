@@ -1,55 +1,87 @@
-# HJM Lab — headless WordPress + Astro
+# hjmiranda.com on Astro (WordPress migration practice)
 
-My portfolio ([hjmiranda.com](https://hjmiranda.com)) rebuilt as a static Astro site. WordPress is still the CMS; Astro reads the content through the REST API at build time and outputs plain HTML. No JavaScript is sent to the browser (the Work page filters are CSS-only).
+My WordPress + Elementor portfolio moved to a fully static Astro site, using the same pattern Mavan uses for client sites:
 
-Live: **https://lab.hjmiranda.com**
+- Fully static Astro on Vercel. WordPress is not used at build time or runtime.
+- WordPress content and images exported into the repo. Images are served from `/_astro/` as optimized WebP.
+- One shared page template (`GenPage.astro`) builds every page from data.
+- Almost no JavaScript. Google Tag Manager is supported.
 
-## How it works
+## How the migration works
 
-1. **WordPress** – a `Projects` post type (`hjm_project`) with a `Platforms` taxonomy and fields for live URL, tags and kind (`public`, `nda`, `case-study`). Added with a Code Snippet (see `wordpress/headless-snippet.php`).
-2. **REST API** – `https://hjmiranda.com/wp-json/wp/v2/projects` returns each project with a ready-made `hjm_image` and `hjm_platforms`.
-3. **Astro** – `src/lib/wp.ts` fetches everything once; `src/pages/work/[slug].astro` builds a page per project.
-4. **Cloudflare Pages** – hosts the static files. A deploy hook (saved in WordPress › Settings › General) rebuilds the site whenever a project or post is published, updated or deleted.
+```
+WordPress ──(1) export──> src/content/wp, src/assets/wp, wordpress-export/
+          ──(2) convert─> src/data/pages/*.json, src/styles/wp/*.css
+          ──(3) build───> dist/  (Astro + GenPage, then CSS purge)
+          ──(4) check───> every old URL, link and image verified
+```
+
+| Step | Command | What it does |
+|---|---|---|
+| 1. Export | `npm run wp:export` | Reads the REST API, saves every page with its Yoast SEO data, downloads all images at full size, saves each page as WordPress made it (`?LSCWP_CTRL=before_optm` skips LiteSpeed) and its original stylesheets. Read-only on WordPress. |
+| 2. Convert | `npm run wp:data` | Turns each page into data: a tree of Elementor containers and widgets, or one HTML block for hand-coded pages. Links become relative, images become `wp:` references, Contact Form 7 forms post to `/api/contact`. |
+| 3. Redirects | `npm run wp:redirects` | Writes `vercel.json` with 301s for old WordPress URLs. |
+| 4. Build | `npm run build` | Astro builds every page through GenPage. `purge-css.mjs` keeps only the CSS each page uses (about 590 KB down to 110 KB). `copy-originals.mjs` puts original images back at their old paths. |
+| 5. Check | `npm run check` | Every old URL loads or redirects, every link and image resolves, nothing loads from WordPress, JS per page. |
+
+`npm run migrate` runs all five.
 
 ## Project structure
 
 ```
+api/contact.js                 Vercel Function: form -> email (Resend) -> /thank-you/
+scripts/
+  export-wp.mjs                1. WordPress -> repo
+  wp-to-data.mjs               2. export -> page data
+  redirects.mjs                3. vercel.json
+  purge-css.mjs                4. unused CSS out, per page
+  copy-originals.mjs           4. old image URLs keep working
+  check-build.mjs              5. checks
 src/
-  lib/wp.ts                  WordPress data layer (one fetch, typed)
-  data/projects.sample.json  Offline copy of the API response
-  data/results.json          WordPress vs Astro numbers (fill in after launch)
-  layouts/Base.astro         <head>, header, CTA, footer
-  components/ProjectCard.astro
-  pages/index.astro          Home
-  pages/work/index.astro     All projects + CSS-only filters
-  pages/work/[slug].astro    One page per project
-  pages/how-its-built.astro  Pipeline, code, results table, trade-offs
-  styles/global.css          Same design system as hjmiranda.com
-public/fonts/                Geist + Geist Mono (subset WOFF2)
+  pages/[...slug].astro        One route for all pages (reads src/data/pages)
+  components/GenPage.astro     The shared page template
+  components/Node.astro        Draws one container or widget, recursively
+  layouts/WpLayout.astro       <head>, SEO tags, CSS, GTM, header, footer
+  lib/images.ts                wp: references -> optimized /_astro/ images
+  data/pages/*.json            One file per page
+  data/site.json               Header, footer, menu
+  styles/wp/                   Original WordPress CSS (purged per page at build)
+  styles/no-js.css             CSS that replaces WordPress's JavaScript
+  assets/wp/                   Original images from the Media Library
+  content/wp/                  Raw REST API export
 ```
 
-## Commands
+## Why it looks the same
 
-| Command | What it does |
+The page data keeps Elementor's class names, and `Node.astro` draws the same markup Elementor does with less nesting. The original Elementor, theme and custom CSS still applies, without loading Elementor. PurgeCSS then strips every rule a page doesn't use.
+
+## What replaced WordPress JavaScript
+
+| On WordPress | Here |
 |---|---|
-| `npm install` | Install Astro |
-| `npm run dev` | Local dev server at http://localhost:4321 |
-| `npm run build` | Build from the live WordPress API into `dist/` |
-| `npm run build:offline` | Build from `src/data/projects.sample.json` (no WordPress needed) |
-| `npm run preview` | Preview the built site |
+| ElementsKit + custom full-screen mobile menu (JS) | Built at build time, opened by a hidden checkbox (`no-js.css`) |
+| Footer scripts that move the About and FAQ sections into place | Placed at build time (`PLACE` in `wp-to-data.mjs`) |
+| Contact Form 7 + Turnstile | Plain HTML form -> `api/contact.js` + honeypot fields |
+| Scroll reveals | Content shown straight away |
+| Dark mode toggle, cursor effects, hero dot grid, AI chat widget, Tidio | Not ported |
 
-Environment variables (optional): `WP_API` (defaults to `https://hjmiranda.com/wp-json/wp/v2`), `WP_OFFLINE=1`.
+Kept as they were: the scripts inside page content (testimonial slider, schema generator, audit, GBP generator, project planner). The audit, GBP generator and project planner call `hjmiranda.com/wp-json/hjm/v1/`, so they need WordPress running as an API.
 
-## Deploy (Cloudflare Pages)
+## Deploy on Vercel
 
-1. Push this folder to a GitHub repo (e.g. `Dxdiag14/hjm-lab`).
-2. Cloudflare dashboard › **Workers & Pages › Create › Pages › Connect to Git** › pick the repo.
-3. Framework preset **Astro** · Build command `npm run build` · Output directory `dist` · Environment variable `NODE_VERSION` = `22`.
-4. **Custom domains › Set up a custom domain** › `lab.hjmiranda.com`. If hjmiranda.com's DNS isn't on Cloudflare, add a CNAME record `lab` → `<project>.pages.dev` at your DNS provider.
-5. **Settings › Builds › Deploy hooks › Add** (branch `main`), copy the URL, and paste it into WordPress › **Settings › General › Astro deploy hook URL**.
+1. Vercel > **Add New > Project** > import this repo. `vercel.json` sets the build command and output.
+2. **Settings > Environment Variables**:
+   - `RESEND_API_KEY` (resend.com > API Keys)
+   - `CONTACT_TO` (optional, default hjmiranda02@gmail.com)
+   - `CONTACT_FROM` (optional. `onboarding@resend.dev` works for testing. Verify your domain in Resend for real use)
+   - `PUBLIC_GTM_ID` (optional, e.g. `GTM-XXXXXXX`)
+   - `SITE_URL` (optional, default `https://hjmiranda.com`)
+3. Deploy. Test the preview URL before moving any domain.
 
-Now publishing a project in WordPress rebuilds the site in about a minute.
+## Local
 
-## Adding a project
-
-WordPress › **Projects › Add New**: title, text, excerpt (used on cards), featured image (screenshot), **Platforms**, and under **Custom Fields**: `hjm_url`, `hjm_tags` (comma separated), `hjm_kind`. Set the order with **Page Attributes › Order**.
+```
+npm install
+npm run build
+npm run preview     # http://localhost:4321
+```

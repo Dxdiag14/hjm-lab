@@ -1,0 +1,19 @@
+---
+/**
+ * One route for every page. getStaticPaths reads src/data/pages/*.json and
+ * makes a static HTML file for each page's path, all through GenPage.
+ * Adding a page = adding a JSON file. No new .astro file needed.
+ */
+import GenPage from "../components/GenPage.astro";
+
+export async function getStaticPaths() {
+  const files = import.meta.glob<any>("../data/pages/*.json", { eager: true, import: "default" });
+  return Object.values(files).map((page) => ({
+    params: { slug: page.path.replace(/^\/|\/$/g, "") || undefined },
+    props: { page }
+  }));
+}
+
+const { page } = Astro.props;
+---
+<GenPage page={page} />

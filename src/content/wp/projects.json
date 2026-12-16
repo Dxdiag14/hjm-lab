@@ -1,0 +1,3832 @@
+[
+ {
+  "id": 2808,
+  "date": "2026-12-13T12:23:55",
+  "modified": "2026-12-13T12:23:55",
+  "slug": "building-agency-os-claude-agents-that-run-my-freelance-pipeline",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline",
+  "title": {
+   "rendered": "Building Agency OS: Claude agents that run my freelance pipeline"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>A Next.js, Supabase and Python platform where Claude agents find leads, check sites and draft outreach, all in one queue I approve.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2795,
+  "menu_order": -9,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "",
+   "hjm_tags": "Next.js, Claude API, Supabase, Python",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/agency-os-case-study/",
+   "hjm_metric": "19 departments · 133 features live · 19,000+ lines"
+  },
+  "yoast_head_json": {
+   "title": "Building Agency OS: Claude agents that run my freelance pipeline - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Building Agency OS: Claude agents that run my freelance pipeline - HJ Miranda",
+   "og_description": "A Next.js, Supabase and Python platform where Claude agents find leads, check sites and draft outreach, all in one queue I approve.",
+   "og_url": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline",
+      "url": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline",
+      "name": "Building Agency OS: Claude agents that run my freelance pipeline - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/12/agency-os-office-1.webp",
+      "datePublished": "2026-12-13T12:23:55+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/12/agency-os-office-1.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/12/agency-os-office-1.webp",
+      "width": 1600,
+      "height": 900,
+      "caption": "Agency OS Office view with demo data: staff for each department work at their desks while their jobs run, with an office chat log beside the room"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=building-agency-os-claude-agents-that-run-my-freelance-pipeline#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Building Agency OS: Claude agents that run my freelance pipeline"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/12/agency-os-office-1.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/12/agency-os-office-1-1024x576.webp",
+   "width": 1600,
+   "height": 900,
+   "alt": "Agency OS Office view with demo data: staff for each department work at their desks while their jobs run, with an office chat log beside the room"
+  },
+  "hjm_platforms": [
+   "AI agents"
+  ]
+ },
+ {
+  "id": 2703,
+  "date": "2026-11-17T10:49:54",
+  "modified": "2026-11-17T10:49:54",
+  "slug": "making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin",
+  "title": {
+   "rendered": "Making my portfolio safe to update: from 23 snippets to one plugin"
+  },
+  "content": {
+   "rendered": "<p>Case study: refactoring Code Snippets into a plugin with automated site checks.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Stable section classes, a one-minute Site check and a single versioned plugin, so Elementor updates can’t quietly break the site.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2701,
+  "menu_order": -8,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/",
+   "hjm_tags": "PHP, Refactoring, Elementor, QA automation",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/plugin-refactor-case-study/",
+   "hjm_metric": "51 stable classes · 73 automated checks · 0 features lost"
+  },
+  "yoast_head_json": {
+   "title": "Making my portfolio safe to update: from 23 snippets to one plugin - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Making my portfolio safe to update: from 23 snippets to one plugin - HJ Miranda",
+   "og_description": "Stable section classes, a one-minute Site check and a single versioned plugin, so Elementor updates can’t quietly break the site.",
+   "og_url": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin",
+      "url": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin",
+      "name": "Making my portfolio safe to update: from 23 snippets to one plugin - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+      "datePublished": "2026-11-17T10:49:54+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Plugin refactor case study cover: the hjm-site plugin file tree beside a Site check card with 38 of 38 checks passed"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=making-my-portfolio-safe-to-update-from-23-snippets-to-one-plugin#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Making my portfolio safe to update: from 23 snippets to one plugin"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-site-plugin-cover-1.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-site-plugin-cover-1-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Plugin refactor case study cover: the hjm-site plugin file tree beside a Site check card with 38 of 38 checks passed"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2695,
+  "date": "2026-11-17T09:37:45",
+  "modified": "2026-11-17T09:37:45",
+  "slug": "cleaning-up-my-homepage-without-deleting-a-single-section",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section",
+  "title": {
+   "rendered": "Cleaning up my homepage without deleting a single section"
+  },
+  "content": {
+   "rendered": "<p>Case study: homepage cleanup and a new About page.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Four sections moved to a new About page and the audit page, cutting the homepage almost in half with nothing deleted.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2693,
+  "menu_order": -7,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/about/",
+   "hjm_tags": "UX, Information architecture, Elementor, Code Snippets",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/homepage-cleanup-case-study/",
+   "hjm_metric": "~47% shorter homepage · 4 sections moved · 0 deleted"
+  },
+  "yoast_head_json": {
+   "title": "Cleaning up my homepage without deleting a single section - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Cleaning up my homepage without deleting a single section - HJ Miranda",
+   "og_description": "Four sections moved to a new About page and the audit page, cutting the homepage almost in half with nothing deleted.",
+   "og_url": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section",
+      "url": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section",
+      "name": "Cleaning up my homepage without deleting a single section - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+      "datePublished": "2026-11-17T09:37:45+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Homepage cleanup case study cover: the homepage section list before and after, with four sections moved to the About and audit pages"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=cleaning-up-my-homepage-without-deleting-a-single-section#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cleaning up my homepage without deleting a single section"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-cleanup-cover-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Homepage cleanup case study cover: the homepage section list before and after, with four sections moved to the About and audit pages"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2687,
+  "date": "2026-11-17T04:59:56",
+  "modified": "2026-11-17T04:59:56",
+  "slug": "building-an-ai-project-planner-that-answers-clients-before-the-first-call",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call",
+  "title": {
+   "rendered": "Building an AI project planner that answers clients before the first call"
+  },
+  "content": {
+   "rendered": "<p>Case study: an AI project planner for lead intake.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Visitors describe their project and get a tailored plan with phases, a timeline and a budget fit check, by email too, while the brief lands in my inbox.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2685,
+  "menu_order": -6,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/start-a-project/",
+   "hjm_tags": "Claude API, WP REST API, Turnstile, Lead intake",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/project-planner-case-study/",
+   "hjm_metric": "~6s per plan · 0 prices shown · 2 places each brief lands"
+  },
+  "yoast_head_json": {
+   "title": "Building an AI project planner that answers clients before the first call - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Building an AI project planner that answers clients before the first call - HJ Miranda",
+   "og_description": "Visitors describe their project and get a tailored plan with phases, a timeline and a budget fit check, by email too, while the brief lands in my inbox.",
+   "og_url": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call",
+      "url": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call",
+      "name": "Building an AI project planner that answers clients before the first call - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+      "datePublished": "2026-11-17T04:59:56+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Project planner case study cover: a generated project plan with a good-fit badge and a four-phase timeline, beside a note that the plan was emailed"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-project-planner-that-answers-clients-before-the-first-call#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Building an AI project planner that answers clients before the first call"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/project-planner-case-study-cover-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Project planner case study cover: a generated project plan with a good-fit badge and a four-phase timeline, beside a note that the plan was emailed"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2675,
+  "date": "2026-11-17T04:46:11",
+  "modified": "2026-11-17T04:46:11",
+  "slug": "building-a-local-business-schema-generator-with-a-live-google-checklist",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist",
+  "title": {
+   "rendered": "Building a local business schema generator with a live Google checklist"
+  },
+  "content": {
+   "rendered": "<p>Case study: a local business schema generator with a live Google checklist.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>A free in-browser tool that turns a business’s details into Google-ready JSON-LD, with a live checklist of what Google requires and recommends.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2673,
+  "menu_order": -5,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/schema-generator/",
+   "hjm_tags": "Schema.org, JSON-LD, Local SEO, Vanilla JS",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/schema-generator-case-study/",
+   "hjm_metric": "11 business types · 9 checklist items · 0 data sent anywhere"
+  },
+  "yoast_head_json": {
+   "title": "Building a local business schema generator with a live Google checklist - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Building a local business schema generator with a live Google checklist - HJ Miranda",
+   "og_description": "A free in-browser tool that turns a business’s details into Google-ready JSON-LD, with a live checklist of what Google requires and recommends.",
+   "og_url": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist",
+      "url": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist",
+      "name": "Building a local business schema generator with a live Google checklist - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+      "datePublished": "2026-11-17T04:46:11+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Schema generator case study cover: a JSON-LD code card for a med spa beside a Google checklist with every item passed"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=building-a-local-business-schema-generator-with-a-live-google-checklist#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Building a local business schema generator with a live Google checklist"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/schema-generator-case-study-cover.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/schema-generator-case-study-cover-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Schema generator case study cover: a JSON-LD code card for a med spa beside a Google checklist with every item passed"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2668,
+  "date": "2026-11-17T04:27:58",
+  "modified": "2026-11-17T04:27:58",
+  "slug": "building-an-ai-google-business-profile-post-generator-with-guardrails",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails",
+  "title": {
+   "rendered": "Building an AI Google Business Profile post generator with guardrails"
+  },
+  "content": {
+   "rendered": "<p>Case study: an AI GBP post generator with guardrails and human review.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>A live tool where AI drafts Google Business Profile posts, server-side guardrails flag risky wording, and a person reviews and approves before anything goes out.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2667,
+  "menu_order": -4,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/gbp-post-generator/",
+   "hjm_tags": "Claude API, WP REST API, Guardrails, Local SEO",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/gbp-post-generator-case-study/",
+   "hjm_metric": "3 drafts per brief · 6 guardrail checks · 0 auto-published posts"
+  },
+  "yoast_head_json": {
+   "title": "Building an AI Google Business Profile post generator with guardrails - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Building an AI Google Business Profile post generator with guardrails - HJ Miranda",
+   "og_description": "A live tool where AI drafts Google Business Profile posts, server-side guardrails flag risky wording, and a person reviews and approves before anything goes out.",
+   "og_url": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails",
+      "url": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails",
+      "name": "Building an AI Google Business Profile post generator with guardrails - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+      "datePublished": "2026-11-17T04:27:58+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "GBP post generator case study cover: a Google Business Profile post draft beside a guardrail checklist with every check passed and an Approved button"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=building-an-ai-google-business-profile-post-generator-with-guardrails#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Building an AI Google Business Profile post generator with guardrails"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "GBP post generator case study cover: a Google Business Profile post draft beside a guardrail checklist with every check passed and an Approved button"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2663,
+  "date": "2026-11-16T12:49:41",
+  "modified": "2026-11-16T12:49:59",
+  "slug": "how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day",
+  "title": {
+   "rendered": "How I rebuilt my homepage into an interactive portfolio in one day"
+  },
+  "content": {
+   "rendered": "<p>Case study: a full revamp of the hjmiranda.com homepage in one day.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>A full homepage revamp on Elementor Free: bento layouts, live PageSpeed and time-zone data, an AI fit checker, a before/after slider, an FAQ with schema and a mobile carousel, with no new plugins.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2662,
+  "menu_order": -3,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/",
+   "hjm_tags": "Elementor, Code Snippets, Vanilla JS, Claude API",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/homepage-revamp-case-study/",
+   "hjm_metric": "13 sections redesigned or new · 0 new plugins · 1 day"
+  },
+  "yoast_head_json": {
+   "title": "How I rebuilt my homepage into an interactive portfolio in one day - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "How I rebuilt my homepage into an interactive portfolio in one day - HJ Miranda",
+   "og_description": "A full homepage revamp on Elementor Free: bento layouts, live PageSpeed and time-zone data, an AI fit checker, a before/after slider, an FAQ with schema and a mobile carousel, with no new plugins.",
+   "og_url": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day",
+   "og_site_name": "HJ Miranda",
+   "article_modified_time": "2026-11-16T12:49:59+00:00",
+   "og_image": [
+    {
+     "width": 1600,
+     "height": 1000,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+     "type": "image/webp"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day",
+      "url": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day",
+      "name": "How I rebuilt my homepage into an interactive portfolio in one day - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+      "datePublished": "2026-11-16T12:49:41+00:00",
+      "dateModified": "2026-11-16T12:49:59+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Homepage revamp case study cover: a sketch of the new hjmiranda.com homepage with a 97 PageSpeed ring, stats strip, code card, six cat avatars and a 62 to 98 before/after slider"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=how-i-rebuilt-my-homepage-into-an-interactive-portfolio-in-one-day#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "How I rebuilt my homepage into an interactive portfolio in one day"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/homepage-revamp-case-study-cover-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Homepage revamp case study cover: a sketch of the new hjmiranda.com homepage with a 97 PageSpeed ring, stats strip, code card, six cat avatars and a 62 to 98 before/after slider"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2659,
+  "date": "2026-11-13T09:55:42",
+  "modified": "2026-11-13T09:55:42",
+  "slug": "ai-seo-content-implementation",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation",
+  "title": {
+   "rendered": "AI-assisted SEO content implementation"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">My manager flagged that each SEO page re-optimization took 2 to 3 hours: about an hour to build the new Elementor template and another hour or more to apply the content. I experimented with Claude and Claude Desktop until it could build the template and insert the approved content for me. Now I review, import the template and set the SEO title and description. Two pages take about 45 minutes instead of 4 to 6 hours.</p><p class=\"wp-block-paragraph\">The client sites are confidential, but I’m happy to walk you through the process on a call.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>A Claude workflow I built at my current agency that turns approved SEO content into ready-to-import Elementor templates. Page re-optimizations went from 2–3 hours to under 30 minutes each.</p>\n",
+   "protected": false
+  },
+  "featured_media": 0,
+  "menu_order": 0,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "",
+   "hjm_tags": "Claude, Elementor, SEO, Automation",
+   "hjm_kind": "nda",
+   "hjm_case_url": "",
+   "hjm_metric": "2–3 hours → under 30 minutes per page"
+  },
+  "yoast_head_json": {
+   "title": "AI-assisted SEO content implementation - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "AI-assisted SEO content implementation - HJ Miranda",
+   "og_description": "A Claude workflow I built at my current agency that turns approved SEO content into ready-to-import Elementor templates. Page re-optimizations went from 2–3 hours to under 30 minutes each.",
+   "og_url": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation",
+      "url": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation",
+      "name": "AI-assisted SEO content implementation - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "datePublished": "2026-11-13T09:55:42+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=ai-seo-content-implementation#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "AI-assisted SEO content implementation"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": null,
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2643,
+  "date": "2026-11-13T09:10:48",
+  "modified": "2026-11-13T09:10:48",
+  "slug": "portfolio-62-to-98",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98",
+  "title": {
+   "rendered": "How I built hjmiranda.com and took it from 62 to 98 on PageSpeed"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">My portfolio is the one project where I own every decision, so I treated it like client work: a design system first, a clean Elementor build, custom CSS and JavaScript where the builder stops, real SEO and schema, and a fast mobile score.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>A design system first, a clean Elementor build, custom CSS and JavaScript where the builder stops, real SEO and schema, and LiteSpeed tuning that took mobile PageSpeed from 62 to 98.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2396,
+  "menu_order": -1,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://hjmiranda.com/",
+   "hjm_tags": "Elementor, Custom CSS & JS, LiteSpeed Cache, Schema",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://hjmiranda.com/work/portfolio-case-study/",
+   "hjm_metric": "62 → 98 mobile PageSpeed · LCP 7.7 s → 2.1 s"
+  },
+  "yoast_head_json": {
+   "title": "How I built hjmiranda.com and took it from 62 to 98 on PageSpeed - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "How I built hjmiranda.com and took it from 62 to 98 on PageSpeed - HJ Miranda",
+   "og_description": "A design system first, a clean Elementor build, custom CSS and JavaScript where the builder stops, real SEO and schema, and LiteSpeed tuning that took mobile PageSpeed from 62 to 98.",
+   "og_url": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98",
+      "url": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98",
+      "name": "How I built hjmiranda.com and took it from 62 to 98 on PageSpeed - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/hjm-case-study-card.webp",
+      "datePublished": "2026-11-13T09:10:48+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=portfolio-62-to-98"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/hjm-case-study-card.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/hjm-case-study-card.webp",
+      "width": 1600,
+      "height": 1000
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=portfolio-62-to-98#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "How I built hjmiranda.com and took it from 62 to 98 on PageSpeed"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/hjm-case-study-card.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/hjm-case-study-card-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": ""
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2642,
+  "date": "2026-11-13T09:10:46",
+  "modified": "2026-11-13T09:10:46",
+  "slug": "headless-wordpress-astro",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro",
+  "title": {
+   "rendered": "Headless WordPress + Astro: same portfolio, two stacks"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">I rebuilt my portfolio as a static Astro site that reads its content from WordPress through the REST API. WordPress stays the CMS; Astro turns the content into plain HTML at build time, Cloudflare Pages serves it, and publishing in WordPress triggers a rebuild through a deploy hook.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I rebuilt my portfolio as a static Astro site that reads its content from WordPress through the REST API, then compared both versions on speed, page weight and editing.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2641,
+  "menu_order": -2,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://lab.hjmiranda.com/",
+   "hjm_tags": "Astro, Headless WordPress, REST API, Cloudflare Pages",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "https://lab.hjmiranda.com/how-its-built/",
+   "hjm_metric": "100 mobile PageSpeed · 0.8 s LCP · 0 KB JavaScript"
+  },
+  "yoast_head_json": {
+   "title": "Headless WordPress + Astro: same portfolio, two stacks - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Headless WordPress + Astro: same portfolio, two stacks - HJ Miranda",
+   "og_description": "I rebuilt my portfolio as a static Astro site that reads its content from WordPress through the REST API, then compared both versions on speed, page weight and editing.",
+   "og_url": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro",
+      "url": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro",
+      "name": "Headless WordPress + Astro: same portfolio, two stacks - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-lab-astro-case-study.webp",
+      "datePublished": "2026-11-13T09:10:46+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=headless-wordpress-astro"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-lab-astro-case-study.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-lab-astro-case-study.webp",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Case study card: headless WordPress and Astro pipeline with a mobile PageSpeed score of 100"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=headless-wordpress-astro#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Headless WordPress + Astro: same portfolio, two stacks"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-lab-astro-case-study.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/11/hjm-lab-astro-case-study-1024x640.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Case study card: headless WordPress and Astro pipeline with a mobile PageSpeed score of 100"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2640,
+  "date": "2026-11-13T08:33:32",
+  "modified": "2026-11-13T08:33:32",
+  "slug": "by-design-coaching",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=by-design-coaching",
+  "title": {
+   "rendered": "By Design Coaching"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Squarespace site extended with custom CSS and scripts for section layouts the default templates couldn’t handle.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Squarespace site extended with custom CSS and scripts for section layouts the default templates couldn’t handle.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2197,
+  "menu_order": 11,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.bydesigncoaching.net/",
+   "hjm_tags": "Squarespace, Custom CSS/JS",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "By Design Coaching - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=by-design-coaching",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "By Design Coaching - HJ Miranda",
+   "og_description": "Squarespace site extended with custom CSS and scripts for section layouts the default templates couldn’t handle.",
+   "og_url": "https://hjmiranda.com/?hjm_project=by-design-coaching",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=by-design-coaching",
+      "url": "https://hjmiranda.com/?hjm_project=by-design-coaching",
+      "name": "By Design Coaching - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=by-design-coaching#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=by-design-coaching#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/By-Design-Coaching.webp",
+      "datePublished": "2026-11-13T08:33:32+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=by-design-coaching#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=by-design-coaching"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=by-design-coaching#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/By-Design-Coaching.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/By-Design-Coaching.webp",
+      "width": 1440,
+      "height": 777,
+      "caption": "By Design Coaching website built in Squarespace"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=by-design-coaching#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "By Design Coaching"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/By-Design-Coaching.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/By-Design-Coaching-1024x553.webp",
+   "width": 1440,
+   "height": 777,
+   "alt": "By Design Coaching website built in Squarespace"
+  },
+  "hjm_platforms": [
+   "Squarespace"
+  ]
+ },
+ {
+  "id": 2639,
+  "date": "2026-11-13T08:33:32",
+  "modified": "2026-11-13T08:33:32",
+  "slug": "csell",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=csell",
+  "title": {
+   "rendered": "Csell"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Webflow work on a Shopify app’s marketing site: new pages, new features and new client entries.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Webflow work on a Shopify app’s marketing site: new pages, new features and new client entries.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2241,
+  "menu_order": 10,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.csell.io/",
+   "hjm_tags": "Webflow, SaaS",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Csell - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=csell",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Csell - HJ Miranda",
+   "og_description": "Webflow work on a Shopify app’s marketing site: new pages, new features and new client entries.",
+   "og_url": "https://hjmiranda.com/?hjm_project=csell",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=csell",
+      "url": "https://hjmiranda.com/?hjm_project=csell",
+      "name": "Csell - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=csell#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=csell#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Csell.webp",
+      "datePublished": "2026-11-13T08:33:32+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=csell#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=csell"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=csell#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Csell.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Csell.webp",
+      "width": 2552,
+      "height": 793,
+      "caption": "Csell Shopify app marketing website built in Webflow"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=csell#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Csell"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Csell.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/Csell-1024x318.webp",
+   "width": 2552,
+   "height": 793,
+   "alt": "Csell Shopify app marketing website built in Webflow"
+  },
+  "hjm_platforms": [
+   "Webflow"
+  ]
+ },
+ {
+  "id": 2638,
+  "date": "2026-11-13T08:33:31",
+  "modified": "2026-11-13T08:33:31",
+  "slug": "dc-kettlebell-club",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club",
+  "title": {
+   "rendered": "DC Kettlebell Club"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Conversion-focused landing site built around one goal: booking a free consultation, with clear packages and member testimonials.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Conversion-focused landing site built around one goal: booking a free consultation, with clear packages and member testimonials.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2199,
+  "menu_order": 9,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://dckettlebellclub.com/",
+   "hjm_tags": "WordPress, Elementor, Fitness",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "DC Kettlebell Club - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "DC Kettlebell Club - HJ Miranda",
+   "og_description": "Conversion-focused landing site built around one goal: booking a free consultation, with clear packages and member testimonials.",
+   "og_url": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club",
+      "url": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club",
+      "name": "DC Kettlebell Club - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/DC-Kettlebell-Club.webp",
+      "datePublished": "2026-11-13T08:33:31+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=dc-kettlebell-club"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/DC-Kettlebell-Club.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/DC-Kettlebell-Club.webp",
+      "width": 1440,
+      "height": 757,
+      "caption": "DC Kettlebell Club landing page"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=dc-kettlebell-club#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "DC Kettlebell Club"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/DC-Kettlebell-Club.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/DC-Kettlebell-Club-1024x538.webp",
+   "width": 1440,
+   "height": 757,
+   "alt": "DC Kettlebell Club landing page"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2637,
+  "date": "2026-11-13T08:33:30",
+  "modified": "2026-11-13T08:33:30",
+  "slug": "bordelons-plumbing",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=bordelons-plumbing",
+  "title": {
+   "rendered": "Bordelon’s Plumbing"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Full Squarespace build for a Rochester, MN plumber, with residential and commercial service pages and estimate requests.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Full Squarespace build for a Rochester, MN plumber, with residential and commercial service pages and estimate requests.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2204,
+  "menu_order": 8,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.bordelonsplumbing.com/",
+   "hjm_tags": "Squarespace, Custom CSS/JS, Local business",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Bordelon’s Plumbing - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=bordelons-plumbing",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Bordelon’s Plumbing - HJ Miranda",
+   "og_description": "Full Squarespace build for a Rochester, MN plumber, with residential and commercial service pages and estimate requests.",
+   "og_url": "https://hjmiranda.com/?hjm_project=bordelons-plumbing",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=bordelons-plumbing",
+      "url": "https://hjmiranda.com/?hjm_project=bordelons-plumbing",
+      "name": "Bordelon’s Plumbing - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=bordelons-plumbing#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=bordelons-plumbing#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Bordelons-Plumbing.webp",
+      "datePublished": "2026-11-13T08:33:30+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=bordelons-plumbing#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=bordelons-plumbing"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=bordelons-plumbing#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Bordelons-Plumbing.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Bordelons-Plumbing.webp",
+      "width": 1440,
+      "height": 761,
+      "caption": "Bordelon's Plumbing website built in Squarespace"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=bordelons-plumbing#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Bordelon’s Plumbing"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Bordelons-Plumbing.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/Bordelons-Plumbing-1024x541.webp",
+   "width": 1440,
+   "height": 761,
+   "alt": "Bordelon's Plumbing website built in Squarespace"
+  },
+  "hjm_platforms": [
+   "Squarespace"
+  ]
+ },
+ {
+  "id": 2636,
+  "date": "2026-11-13T08:33:29",
+  "modified": "2026-11-13T08:33:29",
+  "slug": "meetedgar",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=meetedgar",
+  "title": {
+   "rendered": "MeetEdgar"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Ongoing Webflow work for a SaaS marketing site: CMS collections, responsive page builds and on-page SEO.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Ongoing Webflow work for a SaaS marketing site: CMS collections, responsive page builds and on-page SEO.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2198,
+  "menu_order": 7,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://meetedgar.com/",
+   "hjm_tags": "Webflow, CMS, SaaS",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "MeetEdgar - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=meetedgar",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "MeetEdgar - HJ Miranda",
+   "og_description": "Ongoing Webflow work for a SaaS marketing site: CMS collections, responsive page builds and on-page SEO.",
+   "og_url": "https://hjmiranda.com/?hjm_project=meetedgar",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=meetedgar",
+      "url": "https://hjmiranda.com/?hjm_project=meetedgar",
+      "name": "MeetEdgar - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=meetedgar#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=meetedgar#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/MeetEdgar.webp",
+      "datePublished": "2026-11-13T08:33:29+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=meetedgar#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=meetedgar"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=meetedgar#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/MeetEdgar.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/MeetEdgar.webp",
+      "width": 2552,
+      "height": 1161,
+      "caption": "MeetEdgar SaaS marketing website built in Webflow"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=meetedgar#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "MeetEdgar"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/MeetEdgar.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/MeetEdgar-1024x466.webp",
+   "width": 2552,
+   "height": 1161,
+   "alt": "MeetEdgar SaaS marketing website built in Webflow"
+  },
+  "hjm_platforms": [
+   "Webflow"
+  ]
+ },
+ {
+  "id": 2635,
+  "date": "2026-11-13T08:33:29",
+  "modified": "2026-11-13T08:33:29",
+  "slug": "ibew-local-343",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=ibew-local-343",
+  "title": {
+   "rendered": "IBEW Local 343"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Full build for a southern Minnesota electricians’ union, with events, a members-only login and member resources.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Full build for a southern Minnesota electricians’ union, with events, a members-only login and member resources.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2203,
+  "menu_order": 6,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.ibewlocal343.org/",
+   "hjm_tags": "WordPress, Elementor, Union",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "IBEW Local 343 - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=ibew-local-343",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "IBEW Local 343 - HJ Miranda",
+   "og_description": "Full build for a southern Minnesota electricians’ union, with events, a members-only login and member resources.",
+   "og_url": "https://hjmiranda.com/?hjm_project=ibew-local-343",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=ibew-local-343",
+      "url": "https://hjmiranda.com/?hjm_project=ibew-local-343",
+      "name": "IBEW Local 343 - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=ibew-local-343#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=ibew-local-343#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/IBEW-Local-343.webp",
+      "datePublished": "2026-11-13T08:33:29+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=ibew-local-343#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=ibew-local-343"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=ibew-local-343#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/IBEW-Local-343.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/IBEW-Local-343.webp",
+      "width": 2552,
+      "height": 800,
+      "caption": "IBEW Local 343 union website homepage"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=ibew-local-343#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "IBEW Local 343"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/IBEW-Local-343.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/IBEW-Local-343-1024x321.webp",
+   "width": 2552,
+   "height": 800,
+   "alt": "IBEW Local 343 union website homepage"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2634,
+  "date": "2026-11-13T08:33:28",
+  "modified": "2026-11-13T08:33:28",
+  "slug": "gregory-euclide",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=gregory-euclide",
+  "title": {
+   "rendered": "Gregory Euclide"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Portfolio and print shop for a Minnesota artist: a works gallery sorted by medium and a WooCommerce store for prints.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Portfolio and print shop for a Minnesota artist: a works gallery sorted by medium and a WooCommerce store for prints.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2202,
+  "menu_order": 5,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.gregoryeuclide.com/",
+   "hjm_tags": "WordPress, Elementor, WooCommerce",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Gregory Euclide - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=gregory-euclide",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Gregory Euclide - HJ Miranda",
+   "og_description": "Portfolio and print shop for a Minnesota artist: a works gallery sorted by medium and a WooCommerce store for prints.",
+   "og_url": "https://hjmiranda.com/?hjm_project=gregory-euclide",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=gregory-euclide",
+      "url": "https://hjmiranda.com/?hjm_project=gregory-euclide",
+      "name": "Gregory Euclide - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=gregory-euclide#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=gregory-euclide#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Gregory-Euclide.webp",
+      "datePublished": "2026-11-13T08:33:28+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=gregory-euclide#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=gregory-euclide"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=gregory-euclide#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Gregory-Euclide.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Gregory-Euclide.webp",
+      "width": 1440,
+      "height": 390,
+      "caption": "Gregory Euclide artist portfolio and print shop website"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=gregory-euclide#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Gregory Euclide"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Gregory-Euclide.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/Gregory-Euclide-1024x277.webp",
+   "width": 1440,
+   "height": 390,
+   "alt": "Gregory Euclide artist portfolio and print shop website"
+  },
+  "hjm_platforms": [
+   "WooCommerce",
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2633,
+  "date": "2026-11-13T08:33:27",
+  "modified": "2026-11-13T08:33:27",
+  "slug": "large-jewelry-store-speed-overhaul",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul",
+  "title": {
+   "rendered": "Large jewelry store speed overhaul"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Audited a slow WooCommerce store, removed heavy plugins, optimized images and scripts, and rebuilt key templates in PHP. Load time went from 6s to 2.5s, and conversions rose 12%.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Audited a slow WooCommerce store, removed heavy plugins, optimized images and scripts, and rebuilt key templates in PHP. Load time went from 6s to 2.5s, and conversions rose 12%.</p>\n",
+   "protected": false
+  },
+  "featured_media": 0,
+  "menu_order": 4,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "",
+   "hjm_tags": "WooCommerce, Speed, PHP",
+   "hjm_kind": "case-study",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Large jewelry store speed overhaul - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Large jewelry store speed overhaul - HJ Miranda",
+   "og_description": "Audited a slow WooCommerce store, removed heavy plugins, optimized images and scripts, and rebuilt key templates in PHP. Load time went from 6s to 2.5s, and conversions rose 12%.",
+   "og_url": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul",
+      "url": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul",
+      "name": "Large jewelry store speed overhaul - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "datePublished": "2026-11-13T08:33:27+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=large-jewelry-store-speed-overhaul#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Large jewelry store speed overhaul"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": null,
+  "hjm_platforms": [
+   "WooCommerce"
+  ]
+ },
+ {
+  "id": 2632,
+  "date": "2026-11-13T08:33:27",
+  "modified": "2026-11-13T08:33:27",
+  "slug": "storemapper",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=storemapper",
+  "title": {
+   "rendered": "Storemapper"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Webflow marketing site for a store locator app. I built most of the pages and much of the site’s custom functionality.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Webflow marketing site for a store locator app. I built most of the pages and much of the site’s custom functionality.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2201,
+  "menu_order": 3,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.storemapper.com/",
+   "hjm_tags": "Webflow, CMS, SaaS",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Storemapper - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=storemapper",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Storemapper - HJ Miranda",
+   "og_description": "Webflow marketing site for a store locator app. I built most of the pages and much of the site’s custom functionality.",
+   "og_url": "https://hjmiranda.com/?hjm_project=storemapper",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=storemapper",
+      "url": "https://hjmiranda.com/?hjm_project=storemapper",
+      "name": "Storemapper - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=storemapper#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=storemapper#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Storemapper.webp",
+      "datePublished": "2026-11-13T08:33:27+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=storemapper#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=storemapper"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=storemapper#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Storemapper.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Storemapper.webp",
+      "width": 2552,
+      "height": 879,
+      "caption": "Storemapper store locator website built in Webflow"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=storemapper#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Storemapper"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Storemapper.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/Storemapper-1024x353.webp",
+   "width": 2552,
+   "height": 879,
+   "alt": "Storemapper store locator website built in Webflow"
+  },
+  "hjm_platforms": [
+   "Webflow"
+  ]
+ },
+ {
+  "id": 2631,
+  "date": "2026-11-13T08:33:26",
+  "modified": "2026-11-13T08:33:26",
+  "slug": "ronald-mcdonald-house-mn-wi",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi",
+  "title": {
+   "rendered": "Ronald McDonald House MN &#038; WI"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Full Elementor build with mega menu, donation and volunteer flows, and accessible, descriptive image alt text throughout.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Full Elementor build with mega menu, donation and volunteer flows, and accessible, descriptive image alt text throughout.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2196,
+  "menu_order": 2,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.ronaldmcdonaldhousemnwi.org/",
+   "hjm_tags": "WordPress, Elementor, Nonprofit",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Ronald McDonald House MN & WI - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Ronald McDonald House MN & WI - HJ Miranda",
+   "og_description": "Full Elementor build with mega menu, donation and volunteer flows, and accessible, descriptive image alt text throughout.",
+   "og_url": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi",
+      "url": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi",
+      "name": "Ronald McDonald House MN & WI - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Ronald-McDonald-House-MN-WI.webp",
+      "datePublished": "2026-11-13T08:33:26+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Ronald-McDonald-House-MN-WI.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Ronald-McDonald-House-MN-WI.webp",
+      "width": 2552,
+      "height": 1253,
+      "caption": "Ronald McDonald House of Minnesota & Western Wisconsin website homepage"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=ronald-mcdonald-house-mn-wi#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Ronald McDonald House MN &#038; WI"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Ronald-McDonald-House-MN-WI.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/Ronald-McDonald-House-MN-WI-1024x503.webp",
+   "width": 2552,
+   "height": 1253,
+   "alt": "Ronald McDonald House of Minnesota & Western Wisconsin website homepage"
+  },
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2630,
+  "date": "2026-11-13T08:33:25",
+  "modified": "2026-11-13T08:58:23",
+  "slug": "hiller-commercial-floors",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors",
+  "title": {
+   "rendered": "Hiller Commercial Floors"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Elementor and WooCommerce build for a commercial flooring company. The product pages are almost all custom code, plus quote and estimate requests across the site.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Elementor and WooCommerce build for a commercial flooring company. The product pages are almost all custom code, plus quote and estimate requests across the site.</p>\n",
+   "protected": false
+  },
+  "featured_media": 2195,
+  "menu_order": 1,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "https://www.hillerfloors.com/",
+   "hjm_tags": "WooCommerce, Elementor, Custom PHP",
+   "hjm_kind": "public",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Hiller Commercial Floors - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Hiller Commercial Floors - HJ Miranda",
+   "og_description": "Elementor and WooCommerce build for a commercial flooring company. The product pages are almost all custom code, plus quote and estimate requests across the site.",
+   "og_url": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors",
+   "og_site_name": "HJ Miranda",
+   "article_modified_time": "2026-11-13T08:58:23+00:00",
+   "og_image": [
+    {
+     "width": 2552,
+     "height": 773,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+     "type": "image/webp"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors",
+      "url": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors",
+      "name": "Hiller Commercial Floors - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "primaryImageOfPage": {
+       "@id": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors#primaryimage"
+      },
+      "image": {
+       "@id": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors#primaryimage"
+      },
+      "thumbnailUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+      "datePublished": "2026-11-13T08:33:25+00:00",
+      "dateModified": "2026-11-13T08:58:23+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=hiller-commercial-floors"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors#primaryimage",
+      "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+      "contentUrl": "https://hjmiranda.com/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+      "width": 2552,
+      "height": 773,
+      "caption": "Hiller Commercial Floors website built with Elementor and WooCommerce"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=hiller-commercial-floors#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hiller Commercial Floors"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": {
+   "url": "https://hjmiranda.com/wp-content/uploads/2026/10/Hiller-Commercial-Floors.webp",
+   "large": "https://hjmiranda.com/wp-content/uploads/2026/10/Hiller-Commercial-Floors-1024x310.webp",
+   "width": 2552,
+   "height": 773,
+   "alt": "Hiller Commercial Floors website built with Elementor and WooCommerce"
+  },
+  "hjm_platforms": [
+   "WooCommerce",
+   "WordPress"
+  ]
+ },
+ {
+  "id": 2629,
+  "date": "2026-11-13T08:33:24",
+  "modified": "2026-11-13T08:33:24",
+  "slug": "healthcare-med-spa-sites",
+  "status": "publish",
+  "type": "hjm_project",
+  "link": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites",
+  "title": {
+   "rendered": "Healthcare &#038; med spa sites"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\">Elementor builds from Figma for U.S. medical spa, wellness and healthcare clients, with custom code, technical SEO, schema, speed and QA. Confidential, but I’m happy to walk you through them on a call.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Elementor builds from Figma for U.S. medical spa, wellness and healthcare clients, with custom code, technical SEO, schema, speed and QA. Confidential, but I’m happy to walk you through them on a call.</p>\n",
+   "protected": false
+  },
+  "featured_media": 0,
+  "menu_order": 0,
+  "template": "",
+  "meta": {
+   "_acf_changed": false,
+   "hjm_url": "",
+   "hjm_tags": "WordPress, Elementor, Schema, Core Web Vitals",
+   "hjm_kind": "nda",
+   "hjm_case_url": "",
+   "hjm_metric": ""
+  },
+  "yoast_head_json": {
+   "title": "Healthcare & med spa sites - HJ Miranda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Healthcare & med spa sites - HJ Miranda",
+   "og_description": "Elementor builds from Figma for U.S. medical spa, wellness and healthcare clients, with custom code, technical SEO, schema, speed and QA. Confidential, but I’m happy to walk you through them on a call.",
+   "og_url": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites",
+   "og_site_name": "HJ Miranda",
+   "og_image": [
+    {
+     "width": 1200,
+     "height": 630,
+     "url": "https://hjmiranda.com/wp-content/uploads/2026/10/og-image-1200x630-1.jpg",
+     "type": "image/jpeg"
+    }
+   ],
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites",
+      "url": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites",
+      "name": "Healthcare & med spa sites - HJ Miranda",
+      "isPartOf": {
+       "@id": "https://hjmiranda.com/#website"
+      },
+      "datePublished": "2026-11-13T08:33:24+00:00",
+      "breadcrumb": {
+       "@id": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://hjmiranda.com/?hjm_project=healthcare-med-spa-sites#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://hjmiranda.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Healthcare &#038; med spa sites"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://hjmiranda.com/#website",
+      "url": "https://hjmiranda.com/",
+      "name": "HJ Miranda",
+      "description": "AI and Full-Stack Developer",
+      "publisher": {
+       "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://hjmiranda.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": [
+       "Person",
+       "Organization"
+      ],
+      "@id": "https://hjmiranda.com/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+      "name": "HJ Miranda",
+      "image": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "url": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "contentUrl": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg",
+       "width": 140,
+       "height": 36,
+       "caption": "HJ Miranda"
+      },
+      "logo": {
+       "@id": "https://hjmiranda.com/wp-content/uploads/2025/08/hj-logo.svg"
+      },
+      "sameAs": [
+       "https://hjmiranda.com"
+      ]
+     }
+    ]
+   }
+  },
+  "hjm_image": null,
+  "hjm_platforms": [
+   "WordPress"
+  ]
+ }
+]

@@ -1,0 +1,938 @@
+{
+ "id": 2666,
+ "path": "/work/gbp-post-generator-case-study/",
+ "title": "Building an AI GBP Post Generator",
+ "modified": "2026-11-17T04:28:04",
+ "seo": {
+  "title": "Case Study: AI Google Business Profile Post Generator | HJ Miranda",
+  "description": "How I built an AI tool that drafts Google Business Profile posts, checks them against guardrails and keeps a human in the loop before anything is published.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Study: AI Google Business Profile Post Generator | HJ Miranda",
+  "ogDescription": "How I built an AI tool that drafts Google Business Profile posts, checks them against guardrails and keeps a human in the loop before anything is published.",
+  "ogImage": "wp:2026/11/gbp-post-generator-case-study-cover.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/gbp-post-generator-case-study/",
+     "url": "{SITE}/work/gbp-post-generator-case-study/",
+     "name": "Case Study: AI Google Business Profile Post Generator | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/gbp-post-generator-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/gbp-post-generator-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+     "datePublished": "2026-11-17T04:26:50+00:00",
+     "dateModified": "2026-11-17T04:28:04+00:00",
+     "description": "How I built an AI tool that drafts Google Business Profile posts, checks them against guardrails and keeps a human in the loop before anything is published.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/gbp-post-generator-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/gbp-post-generator-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/gbp-post-generator-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "GBP post generator case study cover: a Google Business Profile post draft beside a guardrail checklist with every check passed and an Approved button"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/gbp-post-generator-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Building an AI GBP Post Generator"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2666 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2666",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2666.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2666 elementor-bc-flex-widget",
+  "elementorId": "2666",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "810d0b1",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "a44a8ed",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d568498",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ac0ae55",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · AI automation · Local SEO"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "c0dcbd1",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Building an AI Google Business Profile post generator with guardrails"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "eb0b067",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Agencies are starting to automate Google Business Profile posts with AI: approved photos go in, AI drafts the posts, guardrails catch risky wording, and a person approves before anything goes live. I built a working version of the middle of that pipeline as a free tool on my site, so I could learn the workflow by shipping it.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "ba72df7",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "02f49aa",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "8186cc8",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Idea, prompt design, development"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "5090d8d",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Nov 2026 · 1 day"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "06528a7",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · Claude API · WP REST API"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "4e6604b",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Live tool",
+       "desc": "<a href=\"/gbp-post-generator/\">Try the generator ↗</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "8cd8b57",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "229bc7f",
+     "img": {
+      "src": "wp:2026/11/gbp-post-generator-case-study-cover.webp",
+      "alt": "GBP post generator case study cover: a Google Business Profile post draft beside a guardrail checklist with every check passed and an Approved button",
+      "width": 1600,
+      "height": 1000,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "87947df",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d106c2c",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "4102273",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "cfe832d",
+         "titleTag": "div",
+         "title": "3",
+         "desc": "Drafts per brief"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "918ba94",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "update, offer, tip"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "14a9899",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "293c523",
+         "titleTag": "div",
+         "title": "6",
+         "desc": "Guardrail checks"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "e2f31f2",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "server and browser"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "5863760",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "8c99186",
+         "titleTag": "div",
+         "title": "~11s",
+         "desc": "Per run"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "34800f0",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "in my first live test"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "78694d1",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "bd1acbd",
+         "titleTag": "div",
+         "title": "5",
+         "desc": "Runs per hour"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "bfa7254",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "per visitor, plus a daily cap"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "9970e74",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "7459e39",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "Auto-published posts"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "41de5de",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "a human approves first"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "7e33812",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "350d929",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4820be0",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The idea"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "5a3b7a9",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "AI drafts, people decide"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "137497d",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>A teammate shared that other agencies have fully automated GBP posts: they link a Google Drive folder of approved images to each client, AI writes the posts within set guardrails, and someone quickly reviews and publishes. For med spa and dental clients that last part matters. One careless “guaranteed results” can break Google’s rules or a client’s compliance, so I set a few rules before building:</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "7f6e09a",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Guardrails in two places.</strong> The prompt tells the AI the rules, and the server checks every draft again, because a prompt alone isn’t a guarantee.</li><li><strong>Nothing goes out without a person.</strong> Drafts land in a review step. Approve stays blocked while any check fails.</li><li><strong>Never invent offers.</strong> Prices, discounts and dates appear only if the brief includes them.</li><li><strong>Safe to leave public.</strong> Rate limits, a daily cap and caching keep the API bill predictable.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "8293828",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "26589d8",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Claude API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0d2692e",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "WP REST API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "27f9ca2",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Prompt design"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "8a92d31",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Guardrails"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "376bab1",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Vanilla JS"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "13d845c",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Code Snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "89a5433",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Local SEO"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "5a54c46",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Google Business Profile"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "705e989",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "fd038a9",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "44bfbf8",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — How it works"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "8d6dbc5",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Five steps, three of them live"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "8939376",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The full pipeline has five steps. The public demo runs steps 2 to 4; steps 1 and 5 are what a client setup adds.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "c3be75a",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>1. Approved photos.</strong> In a client setup, each business has a Drive folder of photos it has already approved. The demo suggests which photo would fit each post.</li><li><strong>2. AI drafts.</strong> A short brief (business, city, service, offer, tone, brand rules) becomes three different posts: an update, an offer if one was given, and a tip or FAQ.</li><li><strong>3. Guardrails.</strong> Every draft is checked for length, phone numbers, links, risky medical or outcome claims, a local mention and a call-to-action button.</li><li><strong>4. Human review.</strong> Each draft is shown as a Google-style post next to its checklist. You can edit it, and the checks re-run as you type, then approve or copy it.</li><li><strong>5. Publish.</strong> Approved posts go to the client’s Business Profile. In production this is a scheduled job; in the demo, you copy the text.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "08b8e96",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "5c51da1",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "a41224c",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3cc2f0c",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "A small API with the rules built in"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "b6eedb7",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The tool is one Code Snippet: a WordPress REST endpoint, a shortcode for the interface and a little CSS. It reuses the same secure server-side connection to the Claude API as the “check my fit” assistant on my homepage, so the API key never reaches the browser.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "a680b2d",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Structured output.</strong> The AI must return JSON with a type, title, body, call-to-action and photo idea for each post. The server pulls out the JSON, validates every field and whitelists the post types and buttons.</li><li><strong>Same rules, both sides.</strong> The guardrail list lives in PHP and is passed to the browser, so a post the server flagged and a post you edit are judged by identical rules.</li><li><strong>Built to look familiar.</strong> Drafts render like a real Business Profile post, so a reviewer sees what customers will see.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "a842719",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "92182d2",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// Server-side guardrail: flag risky claims, even if the prompt was ignored</span>\n<span class=\"k\">foreach</span> ( hjm_gbp_banned() <span class=\"k\">as</span> $w ) {\n  <span class=\"k\">if</span> ( false !== mb_strpos( $low, $w ) ) $hit[] = $w;\n}\n$checks[] = [ <span class=\"s\">'claims'</span>, $hit ? <span class=\"s\">'fail'</span> : <span class=\"s\">'ok'</span>,\n  $hit ? <span class=\"s\">'Risky claim: '</span> . implode( <span class=\"s\">', '</span>, $hit ) : <span class=\"s\">'No guarantees or medical claims'</span> ];</code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "faae69b",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d7d3fc4",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Edge cases I designed for"
+      },
+      {
+       "t": "box",
+       "id": "504c44b",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "506bf5d",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "23e5901",
+           "titleTag": "h3",
+           "title": "Models don’t always return clean JSON",
+           "desc": "Sometimes an answer comes wrapped in extra words. The server extracts the first JSON object, rejects anything missing posts, and cleans every field before it reaches the page."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "e028cbc",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "6f16263",
+           "titleTag": "h3",
+           "title": "A prompt is a request, not a rule",
+           "desc": "The AI is told to avoid claims like “guaranteed” or “painless”, but the server still checks every draft, and I tested it by editing a draft to break the rules on purpose."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "8633f16",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "f79ff6a",
+           "titleTag": "h3",
+           "title": "A public AI tool can get expensive",
+           "desc": "Each visitor gets 5 runs an hour, every run counts toward a shared daily cap, and identical briefs are served from a 24-hour cache."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "ecd7986",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "ab0acdc",
+           "titleTag": "h3",
+           "title": "Approve has to mean something",
+           "desc": "The Approve button won’t work while any check fails. It shakes instead, so a risky post can’t slip through with one click."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "d9667c9",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "16d09d8",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "8388419",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — What I learned"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ab21f97",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Local SEO is mostly consistency"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "f6d5773",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Building this taught me why agencies care so much about Google Business Profile: for local businesses it’s often where customers first meet them, and regular, accurate posts keep the profile active. It also showed me where AI fits best: drafting quickly within clear rules, with a person making the final call.</p>"
+      },
+      {
+       "t": "box",
+       "id": "8b07530",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "2bb120e",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I’d build next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "1fc4a00",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Connect step 1 to a real Drive folder per client, add a review queue the agency team can share, and publish approved posts on a schedule through Google’s Business Profile API.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "3f1e1a8",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "1874a26",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "12828f5",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "0e98a2e",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "ac68a4e",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "1370cd5",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "f04ee46",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "8c548fb",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

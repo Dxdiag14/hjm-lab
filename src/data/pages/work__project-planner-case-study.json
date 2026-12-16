@@ -1,0 +1,937 @@
+{
+ "id": 2686,
+ "path": "/work/project-planner-case-study/",
+ "title": "Project Planner Case Study",
+ "modified": "2026-11-17T04:59:55",
+ "seo": {
+  "title": "Case Study: AI Project Planner for Client Briefs | HJ Miranda",
+  "description": "How I built an AI project planner that turns a client brief into phases, a timeline and a budget fit check, then emails it, before the first call.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Study: AI Project Planner for Client Briefs | HJ Miranda",
+  "ogDescription": "How I built an AI project planner that turns a client brief into phases, a timeline and a budget fit check, then emails it, before the first call.",
+  "ogImage": "wp:2026/11/project-planner-case-study-cover.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/project-planner-case-study/",
+     "url": "{SITE}/work/project-planner-case-study/",
+     "name": "Case Study: AI Project Planner for Client Briefs | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/project-planner-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/project-planner-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+     "datePublished": "2026-11-17T04:59:55+00:00",
+     "description": "How I built an AI project planner that turns a client brief into phases, a timeline and a budget fit check, then emails it, before the first call.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/project-planner-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/project-planner-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/project-planner-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/project-planner-case-study-cover.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "Project planner case study cover: a generated project plan with a good-fit badge and a four-phase timeline, beside a note that the plan was emailed"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/project-planner-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Project Planner Case Study"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2686 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2686",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2686.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2686 elementor-bc-flex-widget",
+  "elementorId": "2686",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "cc911ee",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "711fde5",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "957ae5d",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "15bf43b",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · AI automation · Lead intake"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "af57e7c",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Building an AI project planner that answers clients before the first call"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "7b7845c",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Most enquiries start with the same back-and-forth: what do you need, when, and what’s the budget? I built a project planner on my site that does that first step for me. A visitor describes their project, picks a budget range, and gets a tailored plan right away, with phases, a timeline and an honest fit check. A copy goes to their inbox, and the brief lands in mine.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "e56effe",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "6bf7761",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "89c949d",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Idea, UX, prompt design, development"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "2c728e0",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Nov 2026 · 1 day"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "7941df4",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · Claude API · WP REST API"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "467fbc9",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Live tool",
+       "desc": "<a href=\"/start-a-project/\">Plan a project ↗</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "708aad5",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "bd5c27a",
+     "img": {
+      "src": "wp:2026/11/project-planner-case-study-cover.webp",
+      "alt": "Project planner case study cover: a generated project plan with a good-fit badge and a four-phase timeline, beside a note that the plan was emailed",
+      "width": 1600,
+      "height": 1000,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "f2894ae",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "49d93a2",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "cd1e693",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "0b025c3",
+         "titleTag": "div",
+         "title": "~6s",
+         "desc": "Per plan"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c8cd6bb",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "in my live tests"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "509d6c0",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "69cac00",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "Prices shown"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "01d61b0",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "budget only checks fit"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "95a654b",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "1af1b6c",
+         "titleTag": "div",
+         "title": "4",
+         "desc": "Fit outcomes"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "5e42ccf",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "from good fit to first phase"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "a545bcc",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "10d9c42",
+         "titleTag": "div",
+         "title": "3",
+         "desc": "Plans per hour"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "4420a82",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "per visitor, plus a daily cap"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "431f8f1",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "13f59e5",
+         "titleTag": "div",
+         "title": "2",
+         "desc": "Places each brief lands"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3ef3dea",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "my inbox and wp-admin"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "7b8dd3a",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "09509ff",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bab3388",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The idea"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bafcc1d",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Answer the first questions before the first call"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "33828eb",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>I wanted potential clients to see how I work before they ever book a call, the way many startups qualify leads with a short brief. The planner had to feel helpful, not like a gate, so I set a few rules before building:</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "60b1bdd",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>No prices on screen.</strong> Visitors pick a budget range, but the plan only says whether it fits. My rates stay a conversation.</li><li><strong>Honest about fit.</strong> If the budget is tight, the plan suggests launching the essentials first instead of pretending everything fits.</li><li><strong>AI drafts, I decide.</strong> Every plan says it’s an estimate, and I read every brief myself.</li><li><strong>Never lose a lead.</strong> Each brief is saved privately in WordPress, even if an email fails to send.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "9180298",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1f71bfe",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Claude API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "480c765",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "WP REST API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1fdc2a0",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Prompt design"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "a9f4f42",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Lead intake"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "8c49a39",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Vanilla JS"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "d42f89e",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Code Snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "9d930db",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Cloudflare Turnstile"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "9c0b899",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Email automation"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "aa6beda",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d20b116",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f5be995",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — How it works"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "57adbbb",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Three steps in, a full plan out"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "06ca2ff",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The form is three short steps, and the plan appears on the same page in a few seconds.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "e6ff7ba",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>1. What are we building?</strong> Project type, rough size, timing and the features they need, picked from chips.</li><li><strong>2. Tell me about it.</strong> A short description and a budget range, labelled clearly as only used to check fit.</li><li><strong>3. Where should I send it?</strong> Name, email, and a quick human check.</li><li><strong>The plan.</strong> A summary in their own terms, a fit badge, a phase-by-phase timeline, what I’ll need from them and the questions I’ll ask on our call.</li><li><strong>The follow-up.</strong> They get the plan by email if they want it, and I get the full brief with their email set as the reply-to, so I can answer in one click.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "e461023",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "e2a2811",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1ff6eb2",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "ee08aa7",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Rules in code, writing by AI"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "6144588",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The planner is one Code Snippet: a WordPress REST endpoint, a shortcode for the form and some CSS. It reuses the secure server-side Claude API connection from my homepage assistant, so the API key never reaches the browser.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "bb8ab39",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>The fit check isn’t AI.</strong> A small PHP function compares the budget band with the project type, adjusting for size and heavy features, so the answer is consistent every time. The AI is only told the result.</li><li><strong>Typical timelines come from me.</strong> Each project type has a timeline range in the settings, and the AI adjusts it for scope and urgency.</li><li><strong>Money filter.</strong> Any line in the plan that mentions prices or costs is removed on the server, even if the prompt was ignored.</li><li><strong>Always a plan.</strong> If the AI is slow or returns bad JSON, it retries once, then falls back to a simple template.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "9410923",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "8c258a0",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// Budget fit is decided in PHP, not by the AI</span>\n$need = $c[<span class=\"s\">'types'</span>][ $type ][2];\n<span class=\"k\">if</span> ( in_array( $pages, [ <span class=\"s\">'15'</span>, <span class=\"s\">'16'</span> ], <span class=\"k\">true</span> ) ) $need++;\n<span class=\"k\">if</span> ( count( $heavy ) &gt;= 2 ) $need++;\n<span class=\"k\">if</span> ( $budget &gt;= $need ) <span class=\"k\">return</span> [ <span class=\"s\">'good'</span>, <span class=\"s\">'Good fit'</span> ];\n<span class=\"k\">if</span> ( $budget === $need - 1 ) <span class=\"k\">return</span> [ <span class=\"s\">'tight'</span>, <span class=\"s\">'Tight but workable'</span> ];\n<span class=\"k\">return</span> [ <span class=\"s\">'phase'</span>, <span class=\"s\">'Best as a smaller first phase'</span> ];</code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "14c9c0a",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "8925157",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Edge cases I designed for"
+      },
+      {
+       "t": "box",
+       "id": "c59c3ab",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "712c8f6",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "2ccc558",
+           "titleTag": "h3",
+           "title": "AI can promise things I didn’t",
+           "desc": "In testing, a plan offered “one round of revisions” and promised to send a booking link this week. I told the AI not to state policies or commit me to actions, and made the closing line fixed text."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "6f05132",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "838c91a",
+           "titleTag": "h3",
+           "title": "Names aren’t always first names",
+           "desc": "“Dr. Ana Reyes” first came out as “Hi, Dr.” The greeting now skips titles, and the AI writes to the client as “you” so it never guesses anyone’s gender."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "850b816",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "31588e2",
+           "titleTag": "h3",
+           "title": "A contact form can be abused",
+           "desc": "Because it sends email, the planner has a Cloudflare Turnstile check, a hidden honeypot field, 3 plans per visitor an hour and a shared daily AI cap."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "1db2517",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "dd1f9d7",
+           "titleTag": "h3",
+           "title": "The model can run out of room",
+           "desc": "One test came back with no text at all. I gave the model more room to answer, added one automatic retry and kept a template plan as the last fallback."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "c5988f3",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "22bec8d",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f9384db",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — What I learned"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "47db5ae",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Use AI for the writing, not the decisions"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "ee2d919",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The parts that need to be exact, like the budget fit, timelines and limits, work best as plain code. The AI is good at the part people actually read: turning a messy brief into a clear plan in their own words. Testing with realistic briefs mattered more than the prompt itself, because every real issue showed up there first.</p>"
+      },
+      {
+       "t": "box",
+       "id": "583d502",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "9e3a5c4",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I’d build next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "57b6d57",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Add a booking link to the plan once I set up a calendar, send a short follow-up if a brief gets no reply in a few days, and add a simple dashboard to track which project types people ask for most.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "866fb49",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "72e0500",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3821cb5",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d249a6e",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "925aa91",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "7027437",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "6e0bcf0",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "c2c9c3c",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

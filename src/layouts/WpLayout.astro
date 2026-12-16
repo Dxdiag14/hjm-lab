@@ -1,0 +1,84 @@
+---
+/**
+ * The page shell: <head> with SEO tags, the page's CSS, Google Tag Manager,
+ * then header, content and footer. Used by GenPage for every page.
+ *
+ * CSS: each page lists the stylesheets WordPress loaded for it. We inline them
+ * here in the same order, and scripts/purge-css.mjs later strips every rule the
+ * page doesn't use. Result: one small <style> per page, no render-blocking files.
+ */
+import Node from "../components/Node.astro";
+import site from "../data/site.json";
+import { optimize, resolveHtml } from "../lib/images";
+
+interface Props {
+  page: any;
+}
+const { page } = Astro.props;
+const seo = page.seo;
+
+const sheets = import.meta.glob<string>("/src/styles/wp/*.css", { query: "?raw", import: "default", eager: true });
+const css = await resolveHtml(
+  page.styles.map((name: string) => sheets[`/src/styles/wp/${name}`] ?? "").join("\n")
+);
+const extra = (await import("../styles/no-js.css?raw")).default;
+
+const canonical = new URL(page.path, Astro.site).href;
+const ogImage = seo.ogImage ? new URL((await optimize(seo.ogImage, 1200)).src, Astro.site).href : undefined;
+const schema = seo.schema ? JSON.stringify(seo.schema).replaceAll("{SITE}", Astro.site!.origin) : null;
+const robots = `${seo.robots.index ? "index" : "noindex"}, ${seo.robots.follow ? "follow" : "nofollow"}, max-image-preview:large`;
+const gtm = import.meta.env.PUBLIC_GTM_ID;
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{seo.title}</title>
+    {seo.description && <meta name="description" content={seo.description} />}
+    <meta name="robots" content={robots} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="preload" href="/wp-content/themes/hello-elementor-child/fonts/Geist-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/wp-content/themes/hello-elementor-child/fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content={page.path === "/" ? "website" : "article"} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={seo.ogTitle || seo.title} />
+    {(seo.ogDescription || seo.description) && <meta property="og:description" content={seo.ogDescription || seo.description} />}
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    {schema && <script type="application/ld+json" set:html={schema} />}
+    {gtm && (
+      <script is:inline define:vars={{ gtm }}>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtm);
+      </script>
+    )}
+    <style is:inline data-wp-css set:html={css} />
+    <style is:inline set:html={extra} />
+  </head>
+  <body class={page.bodyCls}>
+    {gtm && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtm}`} height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>}
+    {!page.canvas && (
+      <>
+        <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+        <div class={site.header.cls}>
+          <div class={site.header.root.cls} data-elementor-id={site.header.root.elementorId} data-elementor-type={site.header.root.elementorType}>
+            {site.header.nodes.map((n: any) => <Node node={n} />)}
+          </div>
+        </div>
+      </>
+    )}
+
+    {page.canvas ? <slot /> : <main {...page.main}><slot /></main>}
+
+    {!page.canvas && (
+      <div class={site.footer.cls}>
+        <div class={site.footer.root.cls} data-elementor-id={site.footer.root.elementorId} data-elementor-type={site.footer.root.elementorType}>
+          {site.footer.nodes.map((n: any) => <Node node={n} />)}
+        </div>
+      </div>
+    )}
+  </body>
+</html>

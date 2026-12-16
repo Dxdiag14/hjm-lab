@@ -1,0 +1,1133 @@
+{
+ "id": 2690,
+ "path": "/about/",
+ "title": "About",
+ "modified": "2026-12-13T08:52:39",
+ "seo": {
+  "title": "About HJ Miranda: WordPress Developer, Experience & Toolkit",
+  "description": "Meet HJ Miranda, a WordPress developer in the Philippines building fast, SEO-ready sites. Work history, toolkit and AI workflow, plus life off the clock.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "About HJ Miranda: WordPress Developer, Experience & Toolkit",
+  "ogDescription": "Meet HJ Miranda, a WordPress developer in the Philippines building fast, SEO-ready sites. Work history, toolkit and AI workflow, plus life off the clock.",
+  "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/about/",
+     "url": "{SITE}/about/",
+     "name": "About HJ Miranda: WordPress Developer, Experience & Toolkit",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "datePublished": "2026-11-17T09:33:25+00:00",
+     "dateModified": "2026-12-13T08:52:39+00:00",
+     "description": "Meet HJ Miranda, a WordPress developer in the Philippines building fast, SEO-ready sites. Work history, toolkit and AI workflow, plus life off the clock.",
+     "breadcrumb": {
+      "@id": "{SITE}/about/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/about/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/about/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "About"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template page-template-elementor_header_footer page page-id-2690 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2690",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2690.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "plugins_elementor_assets_css_widget-divider.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "inline-hjm-exp-d68ec2.css",
+  "inline-hjm-tk-827f60.css",
+  "inline-hjm-about-3685c3.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2690",
+  "elementorId": "2690",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "c23851b",
+   "layout": "flex",
+   "boxed": false,
+   "level": "parent",
+   "children": [
+    {
+     "t": "html",
+     "w": "html",
+     "id": "42218ca",
+     "html": "<section class=\"hjm-about-hero\" style=\"max-width:1421px;margin:0 auto;padding:calc(var(--hjm-hd-h,88px) + clamp(40px,6vw,80px)) 40px clamp(48px,6vw,72px)\">\n<p style=\"margin:0 0 18px;font:400 13px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.04em;color:var(--hjm-cobalt,#2952E3)\">ABOUT</p>\n<h1 style=\"margin:0 0 18px;max-width:20ch;font:600 clamp(2.5rem,4.44vw,4rem)/1.04 'Geist',system-ui,sans-serif;letter-spacing:-.035em;color:var(--hjm-ink,#0B0B0C)\">Hi, I’m HJ. I build fast, SEO‑ready WordPress sites.</h1>\n<p style=\"margin:0;max-width:62ch;font-size:18px;line-height:1.6;color:var(--hjm-graphite,#4B4B52)\">Here’s the longer version: who I am off the clock, where I’ve worked, and the tools and AI workflow I use every day.</p>\n</section><style>@media(max-width:767px){.hjm-about-hero{padding-left:20px!important;padding-right:20px!important}}</style>"
+    }
+   ]
+  },
+  {
+   "t": "html",
+   "html": "<section class=\"hjm-ab in\" id=\"about\" aria-labelledby=\"hjm-ab-h\">\n  <div class=\"hjm-ab-in\">\n    <div class=\"head\">\n      <div>\n        <p class=\"eb\">Off the clock</p>\n        <h2 id=\"hjm-ab-h\">The person behind <em>the code</em></h2>\n      </div>\n      <p>A few things you won’t find on my résumé. If we end up working together, you’ll probably hear about the cats.</p>\n    </div>\n    <div class=\"hjm-ab-grid\">\n      <div class=\"card intro\" style=\"--i:0\">\n        <div>\n          <span class=\"lbl\">Hello</span>\n          <p class=\"hi\">I’m HJ <span class=\"wave\" aria-hidden=\"true\">👋</span></p>\n          <p>Developer by day, cat dad all the time. I live on my own with my six babies, and playing with them is the best part of every day.</p>\n        </div>\n        <div class=\"nums\" aria-label=\"Quick facts\">\n          <div><b>6</b><span>cats</span></div>\n          <div><b>1</b><span>motorcycle</span></div>\n          <div><b>∞</b><span>curiosity</span></div>\n        </div>\n      </div>\n\n      <div class=\"card cats\" style=\"--i:1\">\n        <div class=\"top\">\n          <div><span class=\"lbl\">Meet the crew</span><h3>Six cats, one very busy home</h3></div>\n          <span class=\"pets\" aria-live=\"polite\">Pets given: <b class=\"n\">0</b></span>\n        </div>\n        <div class=\"crew\">\n                    <button type=\"button\" class=\"cat\" style=\"--c:#2952E3\" aria-label=\"Pet Hercule\">\n            <span class=\"bub\" aria-hidden=\"true\">mrrp!</span>\n            <svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><g class=\"face\">\n              <path d=\"M12 26 L14 8 L26 18 Z M48 26 L46 8 L34 18 Z\" fill=\"#2952E3\"></path>\n              <ellipse cx=\"30\" cy=\"34\" rx=\"20\" ry=\"18\" fill=\"#2952E3\"></ellipse>\n              <ellipse class=\"eye\" cx=\"23\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse><ellipse class=\"eye\" cx=\"37\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse>\n              <path d=\"M28 39 h4 l-2 2.4 z\" fill=\"#FFB4C8\"></path>\n              <path d=\"M30 41.5 q-3 3 -6 1 M30 41.5 q3 3 6 1\" stroke=\"#fff\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"></path>\n              <path d=\"M8 36 h8 M8 40 h8 M44 36 h8 M44 40 h8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n            </g></svg>\n            <span>Hercule</span>\n          </button>\n                    <button type=\"button\" class=\"cat\" style=\"--c:#7A5AF8\" aria-label=\"Pet Cloud\">\n            <span class=\"bub\" aria-hidden=\"true\">mrrp!</span>\n            <svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><g class=\"face\">\n              <path d=\"M12 26 L14 8 L26 18 Z M48 26 L46 8 L34 18 Z\" fill=\"#7A5AF8\"></path>\n              <ellipse cx=\"30\" cy=\"34\" rx=\"20\" ry=\"18\" fill=\"#7A5AF8\"></ellipse>\n              <ellipse class=\"eye\" cx=\"23\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse><ellipse class=\"eye\" cx=\"37\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse>\n              <path d=\"M28 39 h4 l-2 2.4 z\" fill=\"#FFB4C8\"></path>\n              <path d=\"M30 41.5 q-3 3 -6 1 M30 41.5 q3 3 6 1\" stroke=\"#fff\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"></path>\n              <path d=\"M8 36 h8 M8 40 h8 M44 36 h8 M44 40 h8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n            </g></svg>\n            <span>Cloud</span>\n          </button>\n                    <button type=\"button\" class=\"cat\" style=\"--c:#F79009\" aria-label=\"Pet Coco\">\n            <span class=\"bub\" aria-hidden=\"true\">mrrp!</span>\n            <svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><g class=\"face\">\n              <path d=\"M12 26 L14 8 L26 18 Z M48 26 L46 8 L34 18 Z\" fill=\"#F79009\"></path>\n              <ellipse cx=\"30\" cy=\"34\" rx=\"20\" ry=\"18\" fill=\"#F79009\"></ellipse>\n              <ellipse class=\"eye\" cx=\"23\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse><ellipse class=\"eye\" cx=\"37\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse>\n              <path d=\"M28 39 h4 l-2 2.4 z\" fill=\"#FFB4C8\"></path>\n              <path d=\"M30 41.5 q-3 3 -6 1 M30 41.5 q3 3 6 1\" stroke=\"#fff\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"></path>\n              <path d=\"M8 36 h8 M8 40 h8 M44 36 h8 M44 40 h8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n            </g></svg>\n            <span>Coco</span>\n          </button>\n                    <button type=\"button\" class=\"cat\" style=\"--c:#12B76A\" aria-label=\"Pet Kulas\">\n            <span class=\"bub\" aria-hidden=\"true\">mrrp!</span>\n            <svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><g class=\"face\">\n              <path d=\"M12 26 L14 8 L26 18 Z M48 26 L46 8 L34 18 Z\" fill=\"#12B76A\"></path>\n              <ellipse cx=\"30\" cy=\"34\" rx=\"20\" ry=\"18\" fill=\"#12B76A\"></ellipse>\n              <ellipse class=\"eye\" cx=\"23\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse><ellipse class=\"eye\" cx=\"37\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse>\n              <path d=\"M28 39 h4 l-2 2.4 z\" fill=\"#FFB4C8\"></path>\n              <path d=\"M30 41.5 q-3 3 -6 1 M30 41.5 q3 3 6 1\" stroke=\"#fff\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"></path>\n              <path d=\"M8 36 h8 M8 40 h8 M44 36 h8 M44 40 h8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n            </g></svg>\n            <span>Kulas</span>\n          </button>\n                    <button type=\"button\" class=\"cat\" style=\"--c:#EE46BC\" aria-label=\"Pet Bunso\">\n            <span class=\"bub\" aria-hidden=\"true\">mrrp!</span>\n            <svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><g class=\"face\">\n              <path d=\"M12 26 L14 8 L26 18 Z M48 26 L46 8 L34 18 Z\" fill=\"#EE46BC\"></path>\n              <ellipse cx=\"30\" cy=\"34\" rx=\"20\" ry=\"18\" fill=\"#EE46BC\"></ellipse>\n              <ellipse class=\"eye\" cx=\"23\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse><ellipse class=\"eye\" cx=\"37\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse>\n              <path d=\"M28 39 h4 l-2 2.4 z\" fill=\"#FFB4C8\"></path>\n              <path d=\"M30 41.5 q-3 3 -6 1 M30 41.5 q3 3 6 1\" stroke=\"#fff\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"></path>\n              <path d=\"M8 36 h8 M8 40 h8 M44 36 h8 M44 40 h8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n            </g></svg>\n            <span>Bunso</span>\n          </button>\n                    <button type=\"button\" class=\"cat\" style=\"--c:#64748B\" aria-label=\"Pet Smeagol\">\n            <span class=\"bub\" aria-hidden=\"true\">mrrp!</span>\n            <svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><g class=\"face\">\n              <path d=\"M12 26 L14 8 L26 18 Z M48 26 L46 8 L34 18 Z\" fill=\"#64748B\"></path>\n              <ellipse cx=\"30\" cy=\"34\" rx=\"20\" ry=\"18\" fill=\"#64748B\"></ellipse>\n              <ellipse class=\"eye\" cx=\"23\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse><ellipse class=\"eye\" cx=\"37\" cy=\"32\" rx=\"2.6\" ry=\"3.4\" fill=\"#fff\"></ellipse>\n              <path d=\"M28 39 h4 l-2 2.4 z\" fill=\"#FFB4C8\"></path>\n              <path d=\"M30 41.5 q-3 3 -6 1 M30 41.5 q3 3 6 1\" stroke=\"#fff\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"></path>\n              <path d=\"M8 36 h8 M8 40 h8 M44 36 h8 M44 40 h8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n            </g></svg>\n            <span>Smeagol</span>\n          </button>\n                  </div>\n        <p class=\"note\">Tap one to say hi. They’re the reason my work breaks are never boring.</p>\n      </div>\n\n      <div class=\"card s4 game\" style=\"--i:2\">\n        <div class=\"vis\" aria-hidden=\"true\"><span class=\"xh\"></span><span class=\"hs\">HEADSHOT</span></div>\n        <span class=\"lbl\">Downtime</span>\n        <h3>Valorant and mobile games</h3>\n        <p>When I log off from work, I usually log into a match. Valorant first, then whatever mobile game has my attention that month.</p>\n      </div>\n\n      <div class=\"card s4 ride\" style=\"--i:3\">\n        <div class=\"vis\" aria-hidden=\"true\"><span class=\"sun\"></span><span class=\"hill\"></span><svg class=\"moto\" viewBox=\"0 0 64 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"30\" r=\"8\"></circle><circle cx=\"52\" cy=\"30\" r=\"8\"></circle><path d=\"M12 30l10-12h14l6 12\"></path><path d=\"M36 18l6-6h6\"></path><path d=\"M22 18l-4-6h-6\"></path><path d=\"M42 30h-8l-6-8\"></path></svg><span class=\"road\"></span></div>\n        <span class=\"lbl\">Offline</span>\n        <h3>Rides and good company</h3>\n        <p>Going out for a ride on my motorcycle, or hanging out with my friends. Time away from the screen keeps the ideas coming.</p>\n      </div>\n\n      <div class=\"card s4 cur\" style=\"--i:4\">\n        <div class=\"vis\" aria-hidden=\"true\"><span class=\"orbit\"><i></i><i></i><i></i></span></div>\n        <span class=\"lbl\">Always</span>\n        <h3>Curious about everything</h3>\n        <p>I keep stepping out of my comfort zone and exploring new things. It’s how I went from SQL reports to WordPress, SEO and AI.</p>\n      </div>\n\n\n      <div class=\"card s4 music\" style=\"--i:5\">\n        <div class=\"vis\" aria-hidden=\"false\"><span class=\"vinyl\" aria-hidden=\"true\"></span>\n          <div class=\"pl\" aria-hidden=\"true\"><span class=\"np\">Now playing</span><span class=\"tt\">My escape playlist</span><span class=\"eq\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>\n          <button type=\"button\" class=\"pbtn\" aria-label=\"Pause the music animation\"><svg class=\"pa\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"6\" y=\"5\" width=\"4\" height=\"14\" rx=\"1\"></rect><rect x=\"14\" y=\"5\" width=\"4\" height=\"14\" rx=\"1\"></rect></svg><svg class=\"pp\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 5v14l11-7z\"></path></svg></button>\n        </div>\n        <span class=\"lbl\">Escape</span>\n        <h3>Music is my reset button</h3>\n        <p>When I’m stressed, cooked or just need a breather, I put my headphones on. Music is my escape, and it’s how I reset.</p>\n      </div>\n      <div class=\"card story\" style=\"--i:6\">\n        <div>\n          <span class=\"lbl\">Life as a dev</span>\n          <h3>Hungry, one step at a time.</h3>\n          <div class=\"steps\" aria-hidden=\"true\"><span>Dreamed it</span><span>Learned it</span><span>Built it</span><span>Still hungry</span></div>\n        </div>\n        <div>\n          <p>Development changed my life. It helps me support my family, and it let me build a life of my own with my cats.</p>\n          <p>I’ve always believed I’m going to be successful. So far my career has been great, and that hunger is what got me here: step by step, I’ve reached things I used to only dream about. I bring the same drive to every project.</p>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>"
+  },
+  {
+   "t": "box",
+   "id": "2e6bfd3",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-2e6bfd3 hjm-sec-exp",
+   "attrs": {
+    "id": "exp",
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "c94bb16",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-c94bb16",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "357fea8",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — EXPERIENCE"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "9e8fd72",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Where I've worked"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "9a04432",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/wp-content/uploads/2026/12/HJ-Miranda-Resume.pdf\" target=\"_blank\">Download full resume</a>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "c3e05cd",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-c3e05cd",
+     "children": [
+      {
+       "t": "box",
+       "id": "393b34b",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "540de99",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7cd05a4",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WordPress Developer · U.S. web agency"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "bfdee30",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Mar 2026 — Present"
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "5f10d89",
+         "html": "U.S. agency. Building Elementor sites from Figma for medical spa, wellness and healthcare clients, with custom code, technical SEO, speed and QA."
+        }
+       ]
+      },
+      {
+       "t": "raw",
+       "type": "divider",
+       "w": "divider",
+       "id": "e599132",
+       "wtype": "divider.default",
+       "html": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+      },
+      {
+       "t": "box",
+       "id": "98037a5",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "41e59ea",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "fba718c",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WordPress Developer · Delesign"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "71c7d8d",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Jun 2023 — Jun 2026"
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "5992267",
+         "html": "Built and launched 10+ client sites. Custom post types and fields cut plugin reliance by 30%. GA4, GTM and schema setup across WordPress, Webflow, Shopify, Squarespace, HubSpot and GoHighLevel."
+        }
+       ]
+      },
+      {
+       "t": "raw",
+       "type": "divider",
+       "w": "divider",
+       "id": "6e78541",
+       "wtype": "divider.default",
+       "html": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+      },
+      {
+       "t": "box",
+       "id": "099c999",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "c3f9129",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "672be39",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WordPress Developer &amp; SEO · Nova Recovery"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "75f1c18",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Oct — Dec 2025"
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "427a78a",
+         "html": "Fixed technical SEO issues (broken links, speed, schema) with SEMrush and Search Console, and optimized pages for target keywords."
+        }
+       ]
+      },
+      {
+       "t": "raw",
+       "type": "divider",
+       "w": "divider",
+       "id": "5377373",
+       "wtype": "divider.default",
+       "html": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+      },
+      {
+       "t": "box",
+       "id": "0abe692",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "a0fc02c",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "46aa3b9",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WordPress Developer · Jewelry Store Marketers"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "d09936f",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Aug — Nov 2024"
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "57f0ce4",
+         "html": "Cut a large WooCommerce store’s load time from 6s to 2.5s, lifting conversions 12%. Custom PHP for product display and checkout."
+        }
+       ]
+      },
+      {
+       "t": "raw",
+       "type": "divider",
+       "w": "divider",
+       "id": "81335c1",
+       "wtype": "divider.default",
+       "html": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+      },
+      {
+       "t": "box",
+       "id": "bc0efda",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "a7344ef",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "9a05d4c",
+           "tag": "h3",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Earlier"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7fe768d",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "2022 — 2023"
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "7de86d2",
+         "html": "Junior Programmer at Moylan’s Insurance Underwriters (SQL reporting, system upgrade support). Junior UI/UX Designer at Z Corporation. BS Information Systems, University of Caloocan City."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "b805cad",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-b805cad hjm-sec-toolkit",
+   "attrs": {
+    "id": "toolkit",
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "9fd42ea",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bbe3dc4",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — TOOLKIT &amp; AI"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d2fe532",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "My stack, and where AI fits in"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "0b8b56b",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "cls": "toolkit hjm-card hjm-e-0b8b56b",
+     "attrs": {
+      "data-settings": "{\"background_background\":\"classic\"}"
+     },
+     "children": [
+      {
+       "t": "box",
+       "id": "a38f48c",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-e-a38f48c",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0c51b19",
+         "cls": "hjm-e-0c51b19",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "AI-ASSISTED WORKFLOW"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "bd9526b",
+         "cls": "hjm-e-bd9526b",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "AI makes me faster. I make sure it's right."
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "e820afb",
+         "html": "I use AI every day to research, debug, draft code and write first versions of content. Then I review, test and refine every output before it ships, so clients get the speed without the risk."
+        },
+        {
+         "t": "box",
+         "id": "0dc1faf",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "df6f51d",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "ChatGPT"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "32dbaef",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Claude"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "2c88803",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "AI code review &amp; debugging"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "9e7fdaa",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Prompting for content &amp; SEO"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "29ed548",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-e-29ed548",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "e84ad73",
+         "cls": "hjm-e-e84ad73",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "LEARNING NOW"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0a3621c",
+         "cls": "hjm-e-0a3621c",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Headless WordPress, automation &amp; AI"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "8044891",
+         "html": "<p>Building real projects to add here as case studies: Astro front ends powered by WordPress content, and small automations like form leads to CRM and AI-written alt text. The AI fit checker on this site is the first one live.</p>"
+        },
+        {
+         "t": "box",
+         "id": "951b6f4",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-e-951b6f4",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "a6514fe",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "n8n"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "9479d4c",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Zapier"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "d689b7f",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Make"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f745004",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "OpenAI API"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "170ace1",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Claude API"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "789ab65",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Astro"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "306424f",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Headless WordPress"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "1ba0c47",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WPGraphQL"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "1c57fc3",
+           "cls": "tool-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Vercel"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "90ca113",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "cls": "hjm-e-90ca113",
+     "children": [
+      {
+       "t": "box",
+       "id": "c4f0740",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-c4f0740",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "a54104e",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Frontend"
+        },
+        {
+         "t": "box",
+         "id": "12f0667",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "8ab80b4",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "HTML5"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "2c90837",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "CSS3"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7b21d6a",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "JavaScript ES6+"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "8ae6540",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "React"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "dc9d80d",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Tailwind CSS"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "b042ef9",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "jQuery"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "b12b2a3",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Responsive design"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "bfa28ae",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-bfa28ae",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "44ebe00",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Backend &amp; APIs"
+        },
+        {
+         "t": "box",
+         "id": "f8a4023",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "b0eeeec",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "PHP"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f29b54d",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "MySQL"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "8e79449",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "SQL"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "6c33d21",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "REST APIs"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "4f7bb0c",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "JSON"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "7d4a1f2",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Custom post types &amp; ACF"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "eae8255",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-eae8255",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "fee75d1",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "CMS &amp; e-commerce"
+        },
+        {
+         "t": "box",
+         "id": "63d389b",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "ce987d3",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WordPress"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "26b542b",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Elementor"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f59e0f7",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "WooCommerce"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "2233668",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Shopify (Liquid)"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "41b985b",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Webflow"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "528b0c3",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "HubSpot"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "a1b7997",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Squarespace"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "fedaf00",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "GoHighLevel"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "e9092fc",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "cls": "hjm-card hjm-e-e9092fc",
+       "attrs": {
+        "data-settings": "{\"background_background\":\"classic\"}"
+       },
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "9dac95f",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "SEO, data &amp; workflow"
+        },
+        {
+         "t": "box",
+         "id": "9b3a9bd",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "children": [
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f1ebf9e",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Search Console"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "bb09b04",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "GA4"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "1155e1a",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Tag Manager"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "f08eae7",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "SEMrush"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "3a13ce9",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Schema markup"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "07f3bbc",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Core Web Vitals"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "32b4e28",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Git &amp; GitHub"
+          },
+          {
+           "t": "heading",
+           "w": "heading",
+           "id": "ca3cf93",
+           "cls": "skill-tag",
+           "tag": "span",
+           "titleCls": "elementor-heading-title elementor-size-default",
+           "html": "Figma"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "28d0245",
+   "layout": "flex",
+   "boxed": false,
+   "level": "parent",
+   "children": [
+    {
+     "t": "html",
+     "w": "html",
+     "id": "422e4a3",
+     "html": "<section class=\"hjm-about-cta\" style=\"padding:clamp(64px,8vw,110px) 40px\"><div style=\"max-width:1341px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:clamp(24px,4vw,40px);border-radius:24px;background:#0B0B0C;color:#F4F4F2;border:1px solid rgba(255,255,255,.08)\">\n<div><p style=\"margin:0 0 8px!important;font:400 12px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.06em;color:#A99BFF!important\">WORK WITH ME</p><h2 style=\"margin:0!important;font:600 clamp(1.5rem,2.4vw,2rem)/1.15 'Geist',system-ui,sans-serif;letter-spacing:-.02em;color:#F4F4F2!important\">Have a site to build, fix or speed up?</h2></div>\n<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><a href=\"/start-a-project/\" class=\"hjm-ab-btn\" style=\"display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;background:#F4F4F2;color:#0B0B0C;font:500 15px/1 'Geist',system-ui,sans-serif;text-decoration:none\">Plan my project →</a><a href=\"/#contact\" class=\"hjm-ab-btn2\" style=\"display:inline-flex;align-items:center;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.25);color:#F4F4F2;font:500 15px/1 'Geist',system-ui,sans-serif;text-decoration:none\">Contact me</a></div></div></section>\n<style>.hjm-about-cta .hjm-ab-btn:hover{background:#fff!important;color:#0B0B0C!important}.hjm-about-cta .hjm-ab-btn2:hover{border-color:#F4F4F2!important;background:transparent!important;color:#F4F4F2!important}@media(max-width:767px){.hjm-about-cta{padding:64px 20px!important}}</style>"
+    }
+   ]
+  }
+ ]
+}

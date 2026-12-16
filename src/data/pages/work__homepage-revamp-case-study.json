@@ -1,0 +1,1116 @@
+{
+ "id": 2661,
+ "path": "/work/homepage-revamp-case-study/",
+ "title": "How I Rebuilt My Homepage in One Day",
+ "modified": "2026-11-17T04:14:29",
+ "seo": {
+  "title": "Homepage Revamp Case Study: 13 Sections in One Day | HJ Miranda",
+  "description": "How I rebuilt my portfolio homepage on Elementor Free in one day: bento layouts, live PageSpeed, an AI fit checker, FAQ schema and a mobile carousel, with no new plugins.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Homepage Revamp Case Study: 13 Sections in One Day | HJ Miranda",
+  "ogDescription": "How I rebuilt my portfolio homepage on Elementor Free in one day: bento layouts, live PageSpeed, an AI fit checker, FAQ schema and a mobile carousel, with no new plugins.",
+  "ogImage": "wp:2026/11/homepage-revamp-case-study-cover.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/homepage-revamp-case-study/",
+     "url": "{SITE}/work/homepage-revamp-case-study/",
+     "name": "Homepage Revamp Case Study: 13 Sections in One Day | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/homepage-revamp-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/homepage-revamp-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+     "datePublished": "2026-11-16T12:46:52+00:00",
+     "dateModified": "2026-11-17T04:14:29+00:00",
+     "description": "How I rebuilt my portfolio homepage on Elementor Free in one day: bento layouts, live PageSpeed, an AI fit checker, FAQ schema and a mobile carousel, with no new plugins.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/homepage-revamp-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/homepage-revamp-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/homepage-revamp-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/homepage-revamp-case-study-cover.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "Homepage revamp case study cover: a sketch of the new hjmiranda.com homepage with a 97 PageSpeed ring, stats strip, code card, six cat avatars and a 62 to 98 before/after slider"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/homepage-revamp-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "How I Rebuilt My Homepage in One Day"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2661 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2661",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2661.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2661 elementor-bc-flex-widget",
+  "elementorId": "2661",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "e50c6c7",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "ff4e6b2",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "dbf328c",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "6bab162",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · Homepage revamp"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f781d28",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "How I rebuilt my homepage into an interactive portfolio in one day"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "9c5a72c",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>My homepage worked, but it read like a résumé: walls of tags, plain four-column text and the same layout in every section. I spent a day turning it into something that shows what I can build: interactive sections, live data, an AI assistant and a mobile layout that finally fits. It still runs on Elementor Free, and every word is still edited in Elementor.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "68ac532",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "688b431",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "50df236",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Design, development, copy"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "7c3cb31",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Nov 2026 · 1 day"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "5a335ef",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · Elementor Free · Code Snippets"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "69b5c20",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Live site",
+       "desc": "<a href=\"/\">hjmiranda.com ↗</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "8c11735",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "99f42fe",
+     "img": {
+      "src": "wp:2026/11/homepage-revamp-case-study-cover.webp",
+      "alt": "Homepage revamp case study cover: a sketch of the new hjmiranda.com homepage with a 97 PageSpeed ring, stats strip, code card, six cat avatars and a 62 to 98 before/after slider",
+      "width": 1600,
+      "height": 1000,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "8c80d00",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "f9326c9",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "7064950",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "2c003bc",
+         "titleTag": "div",
+         "title": "13",
+         "desc": "Homepage sections"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3a53f02",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "redesigned or new"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "33e8f6d",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "867d31a",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "New plugins"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "dbff7cb",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "all custom code"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "c9a7cc4",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "fe21f9d",
+         "titleTag": "div",
+         "title": "15",
+         "desc": "Code snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "16e3686",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "each one switchable"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "0d27a5f",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "cbfc584",
+         "titleTag": "div",
+         "title": "97",
+         "desc": "Mobile PageSpeed"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c0f56de",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "live badge, re-tested daily"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "4b85b39",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "7c1ac0f",
+         "titleTag": "div",
+         "title": "3",
+         "desc": "Breakpoints checked"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "69e5554",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "1440 · 768 · 375"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "6af83db",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "27fe8a2",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "5fd7053",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The goal"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1f6e10c",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Show the skills, don’t list them"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "60eabd0",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Recruiters and agency owners skim. The old homepage told them what I can do with tag clouds and blocks of text. I wanted every section to prove a skill instead (interaction design, front-end code, performance, SEO and AI) without slowing the site down or locking the content away from Elementor. I set a few rules first:</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "dc23fa8",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>No new plugins.</strong> Every feature is a Code Snippet I can switch off on its own.</li><li><strong>Elementor stays the source of truth.</strong> The new layouts read their text from the Elementor widgets, so editing a title still updates the design.</li><li><strong>Vanilla only.</strong> No jQuery, GSAP or slider libraries. CSS Grid, IntersectionObserver and the View Transitions API do the work.</li><li><strong>Checked, not assumed.</strong> Every change tested at 1440, 768 and 375 px, in light and dark mode, with nothing scrolling sideways.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "c14e354",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "2237c3d",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Elementor Free"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3b378d6",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Code Snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "05ff9de",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Vanilla JS"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "25cc1d4",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "CSS Grid"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "36059db",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "View Transitions"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "b6202f8",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "IntersectionObserver"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "e12013b",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "WP REST API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1d56890",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Claude API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "9a106b6",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "PageSpeed API"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "f51713e",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Schema (JSON-LD)"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "aad6fc4",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "LiteSpeed Cache"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "a14990e",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "0e93398",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "db3a34b",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — What changed"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1315295",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Section by section"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "bc922fc",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Almost every section got a new layout, and four are brand new. The goal for each one was the same: less to read, more to try.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "7e0fbc0",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Hero.</strong> The live Manila clock and PageSpeed score moved onto my photo as glass chips, so the left side is just the pitch. The stats strip counts up, and “6s → 2.5s” counts down.</li><li><strong>Dark mode and menu.</strong> Light by default with a smooth View Transitions swap, plus a full-screen menu with a circle reveal and a morphing burger.</li><li><strong>Selected work.</strong> A bento grid with browser-framed screenshots and whole-card clicks on desktop, and a swipe carousel with a counter on phones.</li><li><strong>Before/after slider.</strong> The portfolio case study card now has a drag-to-compare PageSpeed report: 62 before, 98 after.</li><li><strong>What I do.</strong> Each service has its own live illustration: a page assembling itself, a code editor, a Google result with schema, and my real PageSpeed ring.</li><li><strong>Toolkit and AI.</strong> An animated Research → Draft → Review → Test → Ship pipeline, a scrolling “learning now” list and a stack switcher that shows one category at a time.</li><li><strong>Experience and process.</strong> Timelines that fill as you scroll, with a pulsing dot on my current role.</li><li><strong>Off the clock.</strong> A new about-me section with my six cats (tap them), Valorant, motorcycle rides, a mini “now playing” card for the music that gets me through stressful days, and the story behind the hunger.</li><li><strong>Tools for visitors.</strong> A free site audit with a sample report, an AI “check my fit” assistant, an FAQ and live time zones next to the contact form.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "d71c663",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "5249af0",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "97a141f",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bff6616",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Elementor for content, snippets for the rest"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "2c8f5b4",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Each feature is one PHP snippet that prints its own scoped CSS and a small script for the homepage only. The script finds the Elementor widgets, reads their text and rebuilds the layout around them. If the snippet is switched off, the original Elementor section is still there.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "35924d9",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Live data, cached.</strong> The PageSpeed score comes from a WordPress REST endpoint that calls Google once a day through WP-Cron, so visitors never wait on Google.</li><li><strong>AI behind a proxy.</strong> The fit checker calls the Claude API from the server, with per-visitor and daily rate limits, and the key never reaches the browser.</li><li><strong>Motion with manners.</strong> Animations use transform and opacity, start when a section scrolls into view, and switch off for anyone who prefers reduced motion.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "afc3a94",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "0b0d268",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// Toolkit · build the stack switcher from Elementor content</span>\n<span class=\"k\">var</span> cats = [...grid.querySelectorAll(<span class=\"s\">'.e-con'</span>)].map(c =&gt; ({\n  name:  c.querySelector(<span class=\"s\">'.elementor-heading-title'</span>).textContent,\n  items: [...c.querySelectorAll(<span class=\"s\">'.skill-tag'</span>)]\n           .map(t =&gt; t.textContent)\n}));\n<span class=\"c\">// edit a tag in Elementor → the new design updates too</span></code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "fadaccc",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "b38cf87",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Problems I had to solve"
+      },
+      {
+       "t": "box",
+       "id": "1b1a738",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "2105099",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "c5eaf31",
+           "titleTag": "h3",
+           "title": "A dot grid broke every phone",
+           "desc": "The hero’s animated canvas was drawn at 2× pixel density with no CSS size, so on phones it rendered 750 px wide and stretched the page. Pinning its CSS width to 100% fixed both the zoomed-out mobile layout and the off-center tablet header."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "ec98d3f",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "9f1668a",
+           "titleTag": "h3",
+           "title": "The AI answered with nothing",
+           "desc": "The fit checker returned 502 errors. The model’s thinking used up the whole token budget before writing any text. Raising the limit and joining only the text blocks fixed it."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "b2b0453",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "e432de7",
+           "titleTag": "h3",
+           "title": "The cache ate the page transitions",
+           "desc": "LiteSpeed stripped the inline <code>@view-transition</code> CSS for logged-out visitors. Injecting it from a small script that LiteSpeed skips brought the transitions back."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "d7d7634",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "385bedf",
+           "titleTag": "h3",
+           "title": "Elementor fought the carousel",
+           "desc": "Container widths and the theme’s scroll-reveal kept the mobile carousel cards narrow and invisible. Forcing the flex widths and skipping the reveal for sideways cards made it swipe properly."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "2bd1484",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "f09203c",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "a2f275b",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — SEO, AI search &amp; copy"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "8bfa3b0",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Clearer words, richer markup"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "072fef2",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "065471b",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "5456eec",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Structured data"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "2fe4846",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>The new FAQ answers the questions recruiters ask most, in plain language, and is marked up as <code>FAQPage</code> schema next to the existing <code>ProfilePage</code> and <code>Person</code>. That gives Google and AI search tools ready-made answers about how I work.</p>"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "7886cb8",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "00a747c",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Copy"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "c68000f",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>I rewrote the hero, section intros and contact copy to say more in fewer words, and to be clear about AI: it speeds up research, debugging and first drafts, and I review and test everything before it ships. The old text is backed up and can be restored in one click.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "html",
+     "w": "html",
+     "id": "db3f1d0",
+     "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// FAQ schema (excerpt)</span>\n{\n  <span class=\"s\">\"@type\"</span>: <span class=\"s\">\"FAQPage\"</span>,\n  <span class=\"s\">\"mainEntity\"</span>: [{\n    <span class=\"s\">\"@type\"</span>: <span class=\"s\">\"Question\"</span>,\n    <span class=\"s\">\"name\"</span>: <span class=\"s\">\"How do you work with U.S. teams from Manila?\"</span>,\n    <span class=\"s\">\"acceptedAnswer\"</span>: { <span class=\"s\">\"@type\"</span>: <span class=\"s\">\"Answer\"</span>, … }\n  }, …]\n}</code></pre>"
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "99de04d",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "4b74c26",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "42abb7f",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "05 — Performance"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4ca329b",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "More motion, same speed budget"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0688250",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Adding this much interaction to a homepage can easily undo the speed work from my first case study. Everything new loads after the page is usable, uses no libraries, and only animates while it’s on screen. The live badge in the hero reads <strong>97</strong> on mobile PageSpeed.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "d7c86cf",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Speculation Rules prefetch the next page when you hover a link, and cross-document View Transitions make moving between pages feel instant. I also removed the third-party chat widget from the homepage, since the AI assistant now answers those questions.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "9aaf2d7",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "45f86e1",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "6274821",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "06 — How I worked"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "0c35fc4",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "AI as a pair, me as the reviewer"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "97b828e",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>I paired with Claude for the whole revamp: exploring layouts, writing first versions of each snippet and checking every breakpoint in a real browser. I made the calls on design and copy, pushed back when something didn’t feel right (the cursor follower, the X-ray mode and the dot grid all got cut), and kept the content honest, like using only real numbers in the before/after slider.</p>"
+      },
+      {
+       "t": "box",
+       "id": "b906ab7",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "9b937b3",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I’d do next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "2318d9b",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Add real photos of the cats, track engagement on the new sections with GA4 events, and move the snippets into a versioned child theme on GitHub.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "350471e",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "6ee974c",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "21b3ca9",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "9246b99",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "5966901",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "7f7f86c",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "19df5cf",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "029d27e",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

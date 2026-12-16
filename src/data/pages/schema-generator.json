@@ -1,0 +1,152 @@
+{
+ "id": 2672,
+ "path": "/schema-generator/",
+ "title": "Local Business Schema Generator",
+ "modified": "2026-11-17T04:46:15",
+ "seo": {
+  "title": "Free Local Business Schema Generator (JSON-LD) | HJ Miranda",
+  "description": "Create Google-ready LocalBusiness schema in seconds. Fill in name, address, hours and profiles, get JSON-LD to paste, plus a live checklist. Free, runs in your browser.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Free Local Business Schema Generator (JSON-LD) | HJ Miranda",
+  "ogDescription": "Create Google-ready LocalBusiness schema in seconds. Fill in name, address, hours and profiles, get JSON-LD to paste, plus a live checklist. Free, runs in your browser.",
+  "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/schema-generator/",
+     "url": "{SITE}/schema-generator/",
+     "name": "Free Local Business Schema Generator (JSON-LD) | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "datePublished": "2026-11-17T04:42:05+00:00",
+     "dateModified": "2026-11-17T04:46:15+00:00",
+     "description": "Create Google-ready LocalBusiness schema in seconds. Fill in name, address, hours and profiles, get JSON-LD to paste, plus a live checklist. Free, runs in your browser.",
+     "breadcrumb": {
+      "@id": "{SITE}/schema-generator/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/schema-generator/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/schema-generator/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Local Business Schema Generator"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template page-template-elementor_header_footer page page-id-2672 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "_wp-includes_css_dist_block-library_style.min.css",
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-hjm-sg-css-3a8bf0.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "html",
+ "html": "<section class=\"hjm-audit-page\" style=\"max-width:1200px;margin:0 auto;padding:calc(var(--hjm-hd-h,88px) + clamp(40px,6vw,80px)) 24px clamp(64px,8vw,120px)\">\n<p style=\"margin:0 0 18px;font:400 13px/1 'Geist Mono',ui-monospace,monospace;color:var(--hjm-cobalt,#2952E3)\">FREE TOOL · LOCAL SEO</p>\n<h1 style=\"margin:0 0 16px;max-width:18ch;font:600 clamp(2.5rem,4.44vw,4rem)/1.04 'Geist',system-ui,sans-serif;letter-spacing:-.035em;color:var(--hjm-ink,#0B0B0C)\">Local business schema generator</h1>\n<p style=\"margin:0 0 40px;max-width:62ch;font-size:18px;line-height:1.6;color:var(--hjm-graphite,#4B4B52)\">Fill in a business’s details and get ready-to-paste structured data (JSON-LD) that helps Google understand its name, address, hours and profiles. A live checklist shows what Google requires and recommends. Everything runs in your browser, so nothing you type is sent anywhere.</p>\n<div class=\"hjm-sg\" id=\"schema-tool\">\n  <form class=\"hjm-sg-form\" novalidate=\"\" autocomplete=\"off\">\n    <fieldset><legend>Business</legend>\n      <label>Business type<select name=\"type\">\n        <option value=\"MedicalBusiness|HealthAndBeautyBusiness\">Med spa</option>\n        <option value=\"Dentist\">Dental practice</option>\n        <option value=\"MedicalClinic\">Medical clinic</option>\n        <option value=\"Physician\">Physician / doctor’s office</option>\n        <option value=\"DaySpa\">Day spa</option>\n        <option value=\"BeautySalon\">Beauty salon</option>\n        <option value=\"HairSalon\">Hair salon</option>\n        <option value=\"HealthClub\">Gym / fitness studio</option>\n        <option value=\"Restaurant\">Restaurant</option>\n        <option value=\"LegalService\">Law firm</option>\n        <option value=\"LocalBusiness\">Other local business</option>\n      </select></label>\n      <label>Business name<input name=\"name\" placeholder=\"Glow Med Spa\"></label>\n      <div class=\"two\"><label>Website<input name=\"url\" type=\"url\" placeholder=\"https://glowmedspa.com\"></label><label>Phone<input name=\"telephone\" placeholder=\"+1-802-555-0134\"></label></div>\n      <div class=\"two\"><label>Logo URL<input name=\"logo\" type=\"url\" placeholder=\"https://…/logo.png\"></label><label>Main photo URL<input name=\"image\" type=\"url\" placeholder=\"https://…/storefront.jpg\"></label></div>\n      <label>Short description <small>optional</small><textarea name=\"description\" rows=\"2\" placeholder=\"Medical spa offering HydraFacials, injectables and laser treatments.\"></textarea></label>\n      <label>Price range <small>optional</small><select name=\"priceRange\"><option value=\"\">Not set</option><option>$</option><option>$$</option><option>$$$</option><option>$$$$</option></select></label>\n    </fieldset>\n    <fieldset><legend>Address</legend>\n      <label>Street<input name=\"street\" placeholder=\"123 Church St, Suite 2\"></label>\n      <div class=\"three\"><label>City<input name=\"city\" placeholder=\"Burlington\"></label><label>State<input name=\"region\" placeholder=\"VT\"></label><label>ZIP<input name=\"zip\" placeholder=\"05401\"></label></div>\n      <div class=\"two\"><label>Country<input name=\"country\" value=\"US\"></label><label>Google Maps link <small>optional</small><input name=\"map\" type=\"url\" placeholder=\"https://maps.google.com/…\"></label></div>\n      <div class=\"two\"><label>Latitude <small>optional</small><input name=\"lat\" placeholder=\"44.4759\"></label><label>Longitude <small>optional</small><input name=\"lng\" placeholder=\"-73.2121\"></label></div>\n    </fieldset>\n    <fieldset><legend>Opening hours</legend>\n      <div class=\"hours\"></div>\n    </fieldset>\n    <fieldset><legend>Profiles <small>optional</small></legend>\n      <label>Social and listing links, one per line<textarea name=\"sameAs\" rows=\"3\" placeholder=\"https://www.instagram.com/glowmedspa\nhttps://www.facebook.com/glowmedspa\"></textarea></label>\n    </fieldset>\n  </form>\n  <div class=\"hjm-sg-out\">\n    <div class=\"card\">\n      <div class=\"bar\"><span><i></i><i></i><i></i></span><b>JSON-LD</b><div class=\"acts\"><button type=\"button\" class=\"cp\">Copy code</button><a class=\"rt\" href=\"https://search.google.com/test/rich-results\" target=\"_blank\" rel=\"noopener\">Test in Google ↗</a></div></div>\n      <pre><code class=\"code\"></code></pre>\n    </div>\n    <div class=\"card chk\"><div class=\"rh\"><span>Google checklist</span><span class=\"sc\"></span></div><ul></ul></div>\n    <p class=\"how\"><b>How to use it:</b> paste the code into your site’s <code>&lt;head&gt;</code> (in WordPress: a header-scripts plugin, a code snippet or your SEO plugin’s custom schema field), then run Google’s Rich Results Test to confirm.</p>\n  </div>\n</div>\n<script id=\"hjm-sg-js\">\n(function(){\n  var root=document.getElementById('schema-tool');if(!root||root.dataset.ready)return;root.dataset.ready=1;\n  var f=root.querySelector('form'),code=root.querySelector('.code'),ul=root.querySelector('.chk ul'),sc=root.querySelector('.chk .sc');\n  var DAYS=[['Mo','Monday'],['Tu','Tuesday'],['We','Wednesday'],['Th','Thursday'],['Fr','Friday'],['Sa','Saturday'],['Su','Sunday']];\n  var h=root.querySelector('.hours');\n  h.innerHTML=DAYS.map(function(d,i){var on=i<5||i===5;return '<div class=\"day\"><label class=\"sw\"><input type=\"checkbox\" name=\"d_'+d[0]+'\"'+(i<5?' checked':'')+'><span>'+d[1].slice(0,3)+'</span></label><input name=\"o_'+d[0]+'\" type=\"time\" value=\"'+(i===5?'10:00':'09:00')+'\"><em>to</em><input name=\"c_'+d[0]+'\" type=\"time\" value=\"'+(i===5?'15:00':'18:00')+'\"></div>'}).join('');\n  function v(n){var e=f.elements[n];return e?String(e.value||'').trim():''}\n  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}\n  function hl(json){return esc(json).replace(/(\"(?:\\\\.|[^\"\\\\])*\")(\\s*:)?/g,function(m,s,c){return c?'<span class=\"k\">'+s+'</span>'+c:'<span class=\"s\">'+s+'</span>'}).replace(/\\b(-?\\d+\\.?\\d*)\\b(?![^<]*<\\/span>)/g,'<span class=\"n\">$1</span>')}\n  function build(){\n    var t=v('type').split('|'),o={'@context':'https://schema.org','@type':t.length>1?t:t[0]};\n    if(v('name'))o.name=v('name');\n    if(v('url')){o.url=v('url');o['@id']=v('url').replace(/\\/?$/,'/')+'#business'}\n    if(v('description'))o.description=v('description');\n    if(v('telephone'))o.telephone=v('telephone');\n    if(v('logo'))o.logo=v('logo');\n    if(v('image'))o.image=v('image');\n    if(v('priceRange'))o.priceRange=v('priceRange');\n    var a={'@type':'PostalAddress'};if(v('street'))a.streetAddress=v('street');if(v('city'))a.addressLocality=v('city');if(v('region'))a.addressRegion=v('region');if(v('zip'))a.postalCode=v('zip');if(v('country'))a.addressCountry=v('country');\n    if(Object.keys(a).length>1)o.address=a;\n    var lat=parseFloat(v('lat')),lng=parseFloat(v('lng'));if(!isNaN(lat)&&!isNaN(lng))o.geo={'@type':'GeoCoordinates',latitude:lat,longitude:lng};\n    if(v('map'))o.hasMap=v('map');\n    if(v('city'))o.areaServed={'@type':'City',name:v('city')};\n    var groups={};DAYS.forEach(function(d){if(f.elements['d_'+d[0]].checked){var k=v('o_'+d[0])+'-'+v('c_'+d[0]);(groups[k]=groups[k]||[]).push(d[1])}});\n    var oh=Object.keys(groups).map(function(k){var p=k.split('-');return {'@type':'OpeningHoursSpecification',dayOfWeek:groups[k],opens:p[0],closes:p[1]}});\n    if(oh.length)o.openingHoursSpecification=oh;\n    var same=v('sameAs').split(/\\n+/).map(function(s){return s.trim()}).filter(function(s){return /^https?:\\/\\//.test(s)});if(same.length)o.sameAs=same;\n    return o;\n  }\n  function checks(o){var a=o.address||{},c=[];\n    c.push([o.name?'ok':'fail','Business name','Required']);\n    c.push([a.streetAddress&&a.addressLocality?'ok':'fail','Full address (street and city)','Required']);\n    c.push([a.postalCode&&a.addressRegion?'ok':'warn','State and ZIP','Recommended']);\n    c.push([o.telephone?'ok':'warn','Phone number','Recommended']);\n    c.push([o.url?(/^https:\\/\\//.test(o.url)?'ok':'warn'):'warn','Website URL'+(o.url&&!/^https:\\/\\//.test(o.url)?' (use https)':''),'Recommended']);\n    c.push([o.openingHoursSpecification?'ok':'warn','Opening hours','Recommended']);\n    c.push([o.geo?'ok':'warn','Map coordinates','Recommended']);\n    c.push([o.image?'ok':'warn','Photo','Recommended']);\n    c.push([o.sameAs?'ok':'warn','Social / listing profiles','Helps Google connect your listings']);\n    return c}\n  function render(){var o=build(),json=JSON.stringify(o,null,2);code.innerHTML=hl('<script type=\"application/ld+json\">\\n'+json+'\\n<\\/script>');\n    var c=checks(o);ul.innerHTML=c.map(function(x){return '<li class=\"'+x[0]+'\"><i aria-hidden=\"true\">'+(x[0]==='ok'?'✓':x[0]==='warn'?'!':'✕')+'</i><span>'+esc(x[1])+'<small>'+esc(x[2])+'</small></span></li>'}).join('');\n    var req=c.filter(function(x){return x[2]==='Required'&&x[0]!=='ok'}).length,okn=c.filter(function(x){return x[0]==='ok'}).length;\n    sc.className='sc '+(req?'fail':'ok');sc.textContent=req?req+' required missing':okn+' of '+c.length+' done';\n    root.dataset.json='<script type=\"application/ld+json\">\\n'+json+'\\n<\\/script>'}\n  f.addEventListener('input',render);f.addEventListener('change',render);render();\n  root.querySelector('.cp').addEventListener('click',function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(root.dataset.json):Promise.reject()).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy code'},1500)}).catch(function(){})});\n})();\n</script>\n\t\n<p style=\"margin:40px 0 0;font-size:15px;color:var(--hjm-graphite,#4B4B52)\">Curious how I built it? <a href=\"/work/schema-generator-case-study/\" style=\"color:var(--hjm-cobalt,#2952E3)\">Read the case study →</a></p>\n</section>"
+}

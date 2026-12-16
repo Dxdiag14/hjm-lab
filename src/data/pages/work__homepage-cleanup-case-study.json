@@ -1,0 +1,938 @@
+{
+ "id": 2694,
+ "path": "/work/homepage-cleanup-case-study/",
+ "title": "Homepage Cleanup Case Study",
+ "modified": "2026-11-17T10:23:47",
+ "seo": {
+  "title": "Case Study: Homepage Cleanup and New About Page | HJ Miranda",
+  "description": "How I cut my portfolio homepage almost in half by moving four sections to better pages, with a backup, no deleted content and the scripts moved with them.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Case Study: Homepage Cleanup and New About Page | HJ Miranda",
+  "ogDescription": "How I cut my portfolio homepage almost in half by moving four sections to better pages, with a backup, no deleted content and the scripts moved with them.",
+  "ogImage": "wp:2026/11/homepage-cleanup-cover.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/homepage-cleanup-case-study/",
+     "url": "{SITE}/work/homepage-cleanup-case-study/",
+     "name": "Case Study: Homepage Cleanup and New About Page | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/homepage-cleanup-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/homepage-cleanup-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+     "datePublished": "2026-11-17T09:37:44+00:00",
+     "dateModified": "2026-11-17T10:23:47+00:00",
+     "description": "How I cut my portfolio homepage almost in half by moving four sections to better pages, with a backup, no deleted content and the scripts moved with them.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/homepage-cleanup-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/homepage-cleanup-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/homepage-cleanup-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/homepage-cleanup-cover.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "Homepage cleanup case study cover: the homepage section list before and after, with four sections moved to the About and audit pages"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/homepage-cleanup-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Homepage Cleanup Case Study"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2694 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2694",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2694.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2694 elementor-bc-flex-widget",
+  "elementorId": "2694",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "06b53de",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "5d8123f",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4a85315",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "eed35ef",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · UX · Content strategy"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "18b2924",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Cleaning up my homepage without deleting a single section"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "81cc2bd",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>After a day of adding tools, my homepage had grown to eleven sections and about 16,000 pixels of scrolling. Everything on it was good, but not everything belonged there. I moved four sections to pages where they fit better and cut the homepage almost in half, without deleting any content.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "4cbf687",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "d9f2526",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "d165f88",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Content strategy, UX, development"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "43fed00",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Nov 2026 · half a day"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "b11fbcc",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · Elementor · Code Snippets"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "6d49cdb",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Live pages",
+       "desc": "<a href=\"/\">Homepage</a> · <a href=\"/about/\">About ↗</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "368bf5c",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "e7697b2",
+     "img": {
+      "src": "wp:2026/11/homepage-cleanup-cover.webp",
+      "alt": "Homepage cleanup case study cover: the homepage section list before and after, with four sections moved to the About and audit pages",
+      "width": 1600,
+      "height": 1000,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "98a7731",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "0a2f87e",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "f51fd65",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "253c15c",
+         "titleTag": "div",
+         "title": "~47%",
+         "desc": "Shorter homepage"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "3b9a94f",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "about 16,000px to 8,500px"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "abef18c",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "f166723",
+         "titleTag": "div",
+         "title": "11 → 8",
+         "desc": "Homepage sections"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "db81668",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "one of them a new teaser"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "0c126ac",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "b661d7f",
+         "titleTag": "div",
+         "title": "4",
+         "desc": "Sections moved"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "317d21f",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "to /about/ and /audit/"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "7587b80",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "3b38eb5",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "Sections deleted"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c683215",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "plus a full backup"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "66e20f8",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "6f5e77b",
+         "titleTag": "div",
+         "title": "1",
+         "desc": "New About page"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "e728481",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "with its own SEO title"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "5a8c08a",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "834583a",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "d77cdac",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The problem"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "65b4e25",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Too much of a good thing"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "e85d82b",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>A homepage has one job: show a visitor in a few seconds who I am, what I build and how to reach me. Mine had become a tour of everything, so the main message got buried under the extras. I sorted every section with one question:</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "740ad06",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Does it help someone decide to hire me?</strong> Work, services, process, FAQ and contact stay.</li><li><strong>Is it about me rather than the work?</strong> Experience, toolkit and life off the clock move to a new About page.</li><li><strong>Does it already have its own page?</strong> The audit tool already lives at /audit/, so the homepage links to it instead of repeating it.</li><li><strong>Can people still find it?</strong> Everything moved is one click away, from the menu or a new teaser card.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "2c9b08f",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "62e0f2e",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Information architecture"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "b8af830",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Elementor"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "e6a866a",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Code Snippets"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "bbb2a18",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "UX"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "eadfd87",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "SEO"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "7522775",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Navigation"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "4ba9930",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Content strategy"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "2c38c84",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Refactoring"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "5168ba3",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "c894c79",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "0e7c708",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — What changed"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "0eae387",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Eight sections, one clear story"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "46ddd0f",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The homepage now reads top to bottom as a pitch, and the About page tells the personal story.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "02fb23e",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Homepage:</strong> hero, stats and live tools, selected work, client testimonials, what I do, process, a short About teaser, FAQ and contact. Section numbers now run 01 to 05.</li><li><strong>New About page:</strong> an intro, the “person behind the code” section with the cats and hobbies, my work history and the toolkit and AI section, ending with a call to action.</li><li><strong>Audit tool:</strong> the homepage card now opens the dedicated /audit/ page.</li><li><strong>Navigation, pages only:</strong> the menu used to mix real pages with homepage anchors, which jumped visitors around. Now every item is a page: Work, Case studies, Tools, About and Let’s talk, which opens the project planner. A new Tools page gathers the four free tools in one place.</li><li><strong>Social proof:</strong> a “Kind words” section after Selected work, with three real client messages from my Delesign projects. Names are left out because they were private conversations, and one client’s result (21 fewer site errors, site health up to 83%) sits next to its quote.</li><li><strong>Process timeline:</strong> the steps used to light up as you scrolled, so the last step often looked unfinished. Now all four light up in order once the section is in view.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "3c8b179",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "4481f51",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bbaa1c4",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "fbb74da",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Moving sections without breaking them"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "22dcd66",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>The moved sections weren’t just Elementor content. Each one had a Code Snippet adding its layout and interactions, and those snippets only ran on the homepage. Moving the content alone would have left plain, unstyled sections.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "dde3926",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Backup first.</strong> I saved the full homepage layout as a private draft before changing anything, so it can be restored in minutes.</li><li><strong>Same IDs, new page.</strong> The sections kept their Elementor element IDs, so all their styles and scripts still match.</li><li><strong>Snippets follow the content.</strong> Each snippet now runs on the page its section lives on, and the audit section can come back with one setting.</li><li><strong>Quiet bugs fixed.</strong> A homepage script kept checking for the audit section every 0.4 seconds forever once it was gone, so I capped it. I also fixed an About heading that had lost its style.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "4c1e374",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "1e139ab",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// The section moved, so its snippet moves with it</span>\nadd_action( <span class=\"s\">'wp_footer'</span>, <span class=\"k\">function</span> () {\n  <span class=\"k\">if</span> ( ! is_page( <span class=\"s\">'about'</span> ) ) <span class=\"k\">return</span>; <span class=\"c\">// was: is_front_page()</span>\n  <span class=\"c\">// ...render the “person behind the code” section</span>\n} );</code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "6a223c5",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "a9ec01e",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Edge cases I designed for"
+      },
+      {
+       "t": "box",
+       "id": "6a121a7",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "a20f38b",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "7628246",
+           "titleTag": "h3",
+           "title": "Old links still work",
+           "desc": "Links to /#exp and /#toolkit from earlier menus now point to the About page, and the homepage has a teaser card so returning visitors find the story."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "74cc2c6",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "e255ba7",
+           "titleTag": "h3",
+           "title": "Shared snippets",
+           "desc": "One snippet styled both the experience section and parts of the hero, so it now runs on both pages instead of moving outright."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "77362c3",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "570b47a",
+           "titleTag": "h3",
+           "title": "A section with no home",
+           "desc": "The “about me” section was placed after the experience section by script. On the new page it goes first, so the story opens with the person and then the work."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "f2a595c",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "cfc4534",
+           "titleTag": "h3",
+           "title": "Easy to undo",
+           "desc": "The original homepage is a private draft, nothing was deleted, and each change is a small, labelled edit in a snippet."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "36ed2f9",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "bc91434",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4e420b1",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — What I learned"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "69fa278",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Editing is a feature too"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "a933a8b",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Adding things is easy. Deciding what belongs on a page is harder and matters more. The best cleanup keeps everything but gives each piece the right home, so the homepage pitches and the About page tells the story.</p>"
+      },
+      {
+       "t": "box",
+       "id": "9373a90",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "84c2a80",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I’d do next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "7897fff",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<p>Watch scroll depth and clicks in Google Analytics for a few weeks to see whether more visitors now reach the work and contact sections, then adjust the order based on real data.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "fdb0db8",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "834585e",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "bd72296",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4bdc9ee",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "41e0e0d",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "7f040bb",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "cf70eb3",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "342faba",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

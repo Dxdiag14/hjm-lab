@@ -1,0 +1,1579 @@
+{
+ "id": 2390,
+ "path": "/work/portfolio-case-study/",
+ "title": "Portfolio Case Study",
+ "modified": "2026-11-13T08:14:57",
+ "seo": {
+  "title": "Portfolio Case Study: From 62 to 98 PageSpeed | HJ Miranda",
+  "description": "Portfolio case study: how I designed and built hjmiranda.com with Elementor, custom CSS and JS, SEO and schema, and took mobile PageSpeed from 62 to 98.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Portfolio Case Study: From 62 to 98 PageSpeed | HJ Miranda",
+  "ogDescription": "Portfolio case study: how I designed and built hjmiranda.com with Elementor, custom CSS and JS, SEO and schema, and took mobile PageSpeed from 62 to 98.",
+  "ogImage": "wp:2026/10/hjm-case-study-og.jpg",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/work/portfolio-case-study/",
+     "url": "{SITE}/work/portfolio-case-study/",
+     "name": "Portfolio Case Study: From 62 to 98 PageSpeed | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/work/portfolio-case-study/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/work/portfolio-case-study/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/10/hjm-case-study-hero.webp",
+     "datePublished": "2026-10-26T14:45:40+00:00",
+     "dateModified": "2026-11-13T08:14:57+00:00",
+     "description": "Portfolio case study: how I designed and built hjmiranda.com with Elementor, custom CSS and JS, SEO and schema, and took mobile PageSpeed from 62 to 98.",
+     "breadcrumb": {
+      "@id": "{SITE}/work/portfolio-case-study/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/work/portfolio-case-study/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/work/portfolio-case-study/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/10/hjm-case-study-hero.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/10/hjm-case-study-hero.webp",
+     "width": 1600,
+     "height": 900,
+     "caption": "Case study cover: hjmiranda.com homepage with a mobile PageSpeed score of 98"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/work/portfolio-case-study/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Work",
+       "item": "{SITE}/work/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Portfolio Case Study"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template-default page page-id-2390 page-child parent-pageid-2217 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-2390",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "inline-elementor-frontend-inline-css-acb490.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-2390.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-image-box.min.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "elementor",
+ "root": {
+  "cls": "elementor elementor-2390",
+  "elementorId": "2390",
+  "elementorType": "wp-page"
+ },
+ "nodes": [
+  {
+   "t": "box",
+   "id": "343a8bc",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "reading-progress",
+   "children": [
+    {
+     "t": "box",
+     "id": "f01041b",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "463086b",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "<a href=\"/work/\"><u>Work</u></a>  /  Case study"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "7313b22",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Case study · My portfolio"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1eff247",
+       "cls": "cobalt",
+       "tag": "h1",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "How I built hjmiranda.com and took it from 62 to 98 on PageSpeed"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "88edd71",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>My portfolio is the one project where I own every decision, so I treated it like client work: a design system first, a clean Elementor build, custom CSS and JavaScript where the builder stops, real SEO and schema, and a fast mobile score. This is how it came together.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "1c5eda5",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "box",
+     "id": "99c3f67",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "a039599",
+       "titleTag": "div",
+       "title": "Role",
+       "desc": "Design, development, SEO"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "1f07922",
+       "titleTag": "div",
+       "title": "Timeline",
+       "desc": "Oct 2026 · 3 days"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "ef91773",
+       "titleTag": "div",
+       "title": "Platform",
+       "desc": "WordPress · Elementor Free"
+      },
+      {
+       "t": "imageBox",
+       "w": "image-box",
+       "id": "c21c1c1",
+       "cls": "hover-link-box",
+       "titleTag": "div",
+       "title": "Live site",
+       "desc": "<a href=\"/\">hjmiranda.com ↗</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "1dd9a03",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "children": [
+    {
+     "t": "image",
+     "w": "image",
+     "id": "ff9f0c0",
+     "img": {
+      "src": "wp:2026/10/hjm-case-study-hero.webp",
+      "alt": "Case study cover: hjmiranda.com homepage with a mobile PageSpeed score of 98",
+      "width": 1600,
+      "height": 900,
+      "cls": "attachment-full size-full",
+      "loading": "eager"
+     }
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "065b7a4",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "fcea3b8",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "c489545",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "cf1fb40",
+         "titleTag": "div",
+         "title": "98",
+         "desc": "Mobile PageSpeed"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "6e6f40a",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "was 62"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "42c1800",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "8e06835",
+         "titleTag": "div",
+         "title": "2.1s",
+         "desc": "Largest Contentful Paint"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "b7059b4",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "was 7.7s"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "b8e8b27",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "c4cd06d",
+         "titleTag": "div",
+         "title": "0 ms",
+         "desc": "Total Blocking Time"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "ddb9468",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "was 130 ms"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "d4af9a4",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "13d5460",
+         "titleTag": "div",
+         "title": "100",
+         "desc": "SEO &amp; Best Practices"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0f39d32",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Lighthouse"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "5df9b71",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "imageBox",
+         "w": "image-box",
+         "id": "d8fdbc7",
+         "titleTag": "div",
+         "title": "0",
+         "desc": "Schema errors"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "009bb0f",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Schema.org validator"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "7cf76f5",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-7cf76f5",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "90316ee",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3eb88b3",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "01 — The goal"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3b6a054",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "A portfolio that proves the work"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "e51df56",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "I tell clients I build fast, SEO-ready WordPress sites. My own site had to show that, not just say it. I set a few rules before designing anything:"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "6b3edb7",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Minimal and easy to scan.</strong> Recruiters and agency owners skim, so the work and contact details come first.</li><li><strong>Elementor Free on a Hello child theme.</strong> The same stack many of my clients use, with code where the builder isn’t enough.</li><li><strong>Honest content.</strong> My current healthcare work is under NDA, so it’s described, not shown. Things I’m still learning are labeled “Learning now.”</li><li><strong>Measured, not guessed.</strong> PageSpeed, the Schema.org validator and Lighthouse decide when it’s done.</li></ul>"
+      },
+      {
+       "t": "box",
+       "id": "6c6085e",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c251a85",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "WordPress"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "4eaefb0",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Elementor Free"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "be7c53c",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Hello Elementor child"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "93f5622",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Custom CSS"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "99fd0aa",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Vanilla JS"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1b1c7eb",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Yoast SEO"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "af285d8",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Schema (JSON-LD)"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0bc4c0a",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Contact Form 7"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "8fa2f87",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Cloudflare Turnstile"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "aa709db",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "LiteSpeed Cache"
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "dbdc40b",
+         "cls": "tag-badge",
+         "tag": "span",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Tidio Lyro"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "649c81a",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d8f2b4c",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "2e6746a",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "02 — Design"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "eb500f4",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Three directions, one system"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "d788167",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>I explored three directions before writing any code: a refined black-and-white layout, a dark “Midnight &amp; Lime” look, and a minimal device-style design. I picked the first one. It reads as calm and trustworthy, and it keeps the projects in focus. The first version used red as the accent, but red read like an error message, so I switched to cobalt.</p>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "b0a9f58",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "image",
+       "w": "image",
+       "id": "1cbba58",
+       "img": {
+        "src": "wp:2026/10/design-directions.webp",
+        "alt": "Three homepage design directions: refined classic, Midnight and Lime, and System",
+        "width": 1600,
+        "height": 408,
+        "cls": "attachment-full size-full"
+       }
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "77894a4",
+       "tag": "p",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "The three directions. Left: Refined classic (chosen). Middle: Midnight &amp; Lime. Right: System."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "3ffdb95",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "c01ff1b",
+       "tag": "h3",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "The design system"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0a24795",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Everything uses <strong>15 colors</strong> and <strong>14 text styles</strong>, set up as Elementor global colors and fonts with the same names. Geist handles all text and Geist Mono the small labels. Headings scale with clamp(), while body text, buttons and labels use rem. Every text color passes the 4.5:1 contrast ratio.</p>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "e240e4b",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "0e08315",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "02ab893",
+         "img": {
+          "src": "wp:2026/10/design-system-colors.webp",
+          "alt": "Color palette with 15 named colors and hex codes",
+          "width": 1200,
+          "height": 790,
+          "cls": "attachment-full size-full"
+         }
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c17cdcb",
+         "tag": "p",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "15 named colors, from Ink #0B0B0C to Cobalt #2952E3."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "6aeca2a",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "c351376",
+         "img": {
+          "src": "wp:2026/10/design-system-type.webp",
+          "alt": "Type scale with text styles, sizes and clamp values",
+          "width": 1200,
+          "height": 1265,
+          "cls": "attachment-full size-full"
+         }
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "0bd0e25",
+         "tag": "p",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "14 text styles with desktop and mobile sizes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "1672adf",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "5972d37",
+       "tag": "h3",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "A build spec, not just a mockup"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "3b97925",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "Before building, I made a labeled version of the homepage. Every text element shows its style and color, and every section shows its background, border and padding. Building in Elementor became a matter of matching labels, not eyeballing."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "4aa4d3d",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "image",
+       "w": "image",
+       "id": "c501c40",
+       "img": {
+        "src": "wp:2026/10/build-spec-labeled.webp",
+        "alt": "Homepage design with yellow labels naming the style and color of each text element",
+        "width": 1440,
+        "height": 1560,
+        "cls": "attachment-full size-full"
+       }
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "a03d543",
+       "tag": "p",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "The build spec: yellow tags name the global style, and striped bars give each section’s background and spacing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "2edd324",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-2edd324",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "71bf133",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "e1bdcc2",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "03 — Build"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "948a979",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Elementor for layout, code for the rest"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "d87238e",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<p>Elementor handles the layout with containers and global styles. Everything else lives in a Hello Elementor child theme that I wrote and organized myself.</p>"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "0b6a59f",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>Self-hosted fonts.</strong> Geist files in the theme, registered in Elementor’s font list with a PHP filter, with the two main weights preloaded. No Google Fonts request.</li><li><strong>One organized stylesheet.</strong> Ten labeled sections, color tokens as CSS variables, and every media query in one place at the bottom.</li><li><strong>One small JavaScript file, no libraries.</strong> No jQuery or GSAP in my code. It handles the sticky header, scroll reveal, mobile menu state, Work page filters with automatic counts, and anchor links that stop below the fixed header.</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "b5fe403",
+     "layout": "grid",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "html",
+       "w": "html",
+       "id": "18167ab",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// functions.php · show self-hosted fonts in Elementor</span>\nadd_filter( <span class=\"s\">'elementor/fonts/additional_fonts'</span>,\n  function ( $fonts ) {\n    $fonts[<span class=\"s\">'Geist'</span>]      = <span class=\"s\">'system'</span>;\n    $fonts[<span class=\"s\">'Geist Mono'</span>] = <span class=\"s\">'system'</span>;\n    return $fonts;\n  } );</code></pre>"
+      },
+      {
+       "t": "html",
+       "w": "html",
+       "id": "de8d197",
+       "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// main.js · Work page filters</span>\ncards.forEach(function (card) {\n  var show = key === <span class=\"s\">\"all\"</span> ||\n    card.classList.contains(<span class=\"s\">\"cat-\"</span> + key);\n  card.style.display = show ? <span class=\"s\">\"\"</span> : <span class=\"s\">\"none\"</span>;\n});</code></pre>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "f49e0f9",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "02e4bac",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "dcccf4a",
+         "img": {
+          "src": "wp:2026/10/design-homepage.webp",
+          "alt": "Final homepage design for hjmiranda.com",
+          "width": 591,
+          "height": 2560,
+          "cls": "attachment-full size-full"
+         }
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "2c54cfd",
+         "tag": "p",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "The homepage design (top section shown)."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "9cd6276",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "857940c",
+         "img": {
+          "src": "wp:2026/10/design-work-page.webp",
+          "alt": "Work page design with filter buttons and project cards",
+          "width": 1440,
+          "height": 1460,
+          "cls": "attachment-full size-full"
+         }
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "1d5dfdf",
+         "tag": "p",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "The Work page: 12 projects with platform filters. My NDA work is summarized, not linked."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "796a6b0",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "b708f43",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Problems I had to solve"
+      },
+      {
+       "t": "box",
+       "id": "fc37772",
+       "layout": "grid",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "box",
+         "id": "0625284",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "6149593",
+           "titleTag": "h3",
+           "title": "One missing function stopped every script",
+           "desc": "A leftover <code>initBackToTop()</code> call from an older theme threw a ReferenceError, so the filters and everything after it never ran. I found it in the Console, removed it and moved every feature into one init block."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "c24852a",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "3a6553b",
+           "titleTag": "h3",
+           "title": "Turnstile landed outside the form",
+           "desc": "Contact Form 7 inserts the Cloudflare widget at the top of the form. I made the whole form the dark panel, set the inner wrapper to <code>display: contents</code> and used flex <code>order</code> to place it right above the button."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "a5a4929",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "62209a3",
+           "titleTag": "h3",
+           "title": "Three menu links looked active at once",
+           "desc": "WordPress marks every <code>/#section</code> link as \"current\" on the homepage. A small CSS rule resets the active color for hash links only, so \"Work\" still highlights on the Work page."
+          }
+         ]
+        },
+        {
+         "t": "box",
+         "id": "49c8780",
+         "layout": "flex",
+         "boxed": false,
+         "level": "child",
+         "cls": "hjm-card",
+         "children": [
+          {
+           "t": "imageBox",
+           "w": "image-box",
+           "id": "4c9b715",
+           "titleTag": "h3",
+           "title": "The tablet menu fought itself",
+           "desc": "Desktop menu rules started at <code>768px</code> while the mobile menu ran up to <code>1024px</code>, so tablets got both. Moving the desktop breakpoint to <code>1025px</code> fixed it."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "f8a4102",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "2ddeefd",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4a14db3",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "04 — SEO &amp; schema"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "40293f2",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Built to be found and understood"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "4771849",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "3799052",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "38d57ac",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "On-page SEO"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "0098f71",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<ul><li>A unique title and meta description for every page in Yoast, sized to avoid truncation</li><li>Site name “HJ Miranda” and Yoast set to represent a Person</li><li>One H1 per page and a clean H2 → H3 order</li><li>Descriptive alt text on every image</li><li>A 1200 × 630 social image, and the sitemap submitted to Search Console</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "311dd0d",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "c7bfd84",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Structured data"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "0c42c32",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<ul><li><strong>Homepage:</strong> ProfilePage with a Person (role, skills, contact, LinkedIn and GitHub)</li><li><strong>Work page:</strong> an ItemList of 10 public projects, each linked back to the same Person</li><li>Added as PHP snippets that check the page in code, because the free snippet plugin has no page conditions</li><li>Validated with <strong>0 errors and 0 warnings</strong></li></ul>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "html",
+     "w": "html",
+     "id": "d8110d8",
+     "html": "<pre class=\"hjm-code\"><code><span class=\"c\">// Homepage schema (excerpt)</span>\n{\n  <span class=\"s\">\"@type\"</span>: <span class=\"s\">\"ProfilePage\"</span>,\n  <span class=\"s\">\"mainEntity\"</span>: {\n    <span class=\"s\">\"@type\"</span>: <span class=\"s\">\"Person\"</span>,\n    <span class=\"s\">\"name\"</span>: <span class=\"s\">\"HJ Miranda\"</span>,\n    <span class=\"s\">\"jobTitle\"</span>: <span class=\"s\">\"WordPress Developer\"</span>,\n    <span class=\"s\">\"knowsAbout\"</span>: [\n      <span class=\"s\">\"WordPress\"</span>, <span class=\"s\">\"Elementor\"</span>, <span class=\"s\">\"WooCommerce\"</span>,\n      <span class=\"s\">\"Technical SEO\"</span>, <span class=\"s\">\"Schema markup\"</span>\n    ]\n  }\n}</code></pre>"
+    },
+    {
+     "t": "box",
+     "id": "17e52d8",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "image",
+       "w": "image",
+       "id": "8b34105",
+       "img": {
+        "src": "wp:2026/10/schema-validator-homepage.webp",
+        "alt": "Schema.org validator showing 0 errors and 0 warnings for the homepage",
+        "width": 1282,
+        "height": 250,
+        "cls": "attachment-full size-full"
+       }
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "b256253",
+       "tag": "p",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Schema.org validator result for the homepage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "9194767",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-9194767",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "478b6d9",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "f533ff2",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "05 — Performance"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "e46cc8d",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "62 → 98 without changing the design"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "5224c6d",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "The first mobile test scored 62. The filmstrip showed a white screen for about three and a half seconds. My own CSS and JavaScript were small. The problem was around 30 CSS and JavaScript files from Elementor, a menu add-on and jQuery, all blocking the first paint, plus third-party scripts."
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "dd73e0e",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "<ul><li><strong>LiteSpeed Cache:</strong> minified and combined CSS, loaded CSS asynchronously with generated critical CSS, deferred JavaScript, turned on Guest Mode</li><li><strong>Images:</strong> above-the-fold images are never lazy-loaded, and the hero photo is excluded and served as an 18 KB WebP</li><li><strong>Fewer requests:</strong> removed Google Fonts and WordPress emoji scripts</li><li><strong>My code:</strong> fixed a forced reflow in main.js by deferring the header’s first scroll check to the next frame</li></ul>"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "836aef7",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "image",
+       "w": "image",
+       "id": "3ab25a2",
+       "img": {
+        "src": "wp:2026/10/pagespeed-62-to-98.webp",
+        "alt": "PageSpeed mobile score rising from 62 to 98 with metric comparison",
+        "width": 1600,
+        "height": 900,
+        "cls": "attachment-full size-full"
+       }
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "7c2d017",
+       "tag": "p",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Same page, same design. LCP went from 7.7 s to 2.1 s, and Total Blocking Time dropped to 0 ms."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "0d3858e",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "0c74ec6",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "8fc79a2",
+         "img": {
+          "src": "wp:2026/10/pagespeed-before-62.webp",
+          "alt": "PageSpeed Insights mobile report before optimization: Performance 62",
+          "width": 940,
+          "height": 690,
+          "cls": "attachment-full size-full"
+         }
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "33157ee",
+         "tag": "p",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Before: Performance 62."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "9518d0c",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "image",
+         "w": "image",
+         "id": "d8d2886",
+         "img": {
+          "src": "wp:2026/10/pagespeed-after-98.webp",
+          "alt": "PageSpeed Insights mobile report after optimization: Performance 98",
+          "width": 970,
+          "height": 750,
+          "cls": "attachment-full size-full"
+         }
+        },
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "88aa192",
+         "tag": "p",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "After: Performance 98, Best Practices 100, SEO 100."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "27269cf",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "4555b00",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "9b1258c",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "06 — Contact &amp; AI chat"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "5c13e02",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Easy to reach, hard to spam"
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "265394b",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "box",
+       "id": "e33337f",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "15dc407",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "Contact form"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "355f267",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "Contact Form 7, restyled to match the dark design, with Cloudflare Turnstile to block bots without a puzzle. Every message emails me with Reply-To set to the sender. WhatsApp and Viber links sit next to the email for clients who prefer chat."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "id": "62ee331",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "f3ff057",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "AI chat assistant"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "0ddce24",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "A Tidio Lyro assistant answers questions about my services and projects. It’s trained only on my site and a short FAQ, and told never to quote rates or name current clients. Anything it can’t answer becomes an email to me."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "4e7d6c7",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-4e7d6c7",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "d543fc1",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "1a7bda6",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "07 — How I worked"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "4175069",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "AI as a pair, me as the reviewer"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "76fcb95",
+       "cls": "elementor-widget-laptop__width-inherit",
+       "html": "I used Claude as a pair throughout: to explore design directions, draft code, and review my CSS and JavaScript. I made the decisions, built everything in Elementor, and tested every change on the live site, including the bugs it didn’t catch, like the crashed script and the tablet menu clash. That’s the same workflow I bring to client projects: faster, but checked."
+      },
+      {
+       "t": "box",
+       "id": "bf5b48b",
+       "layout": "flex",
+       "boxed": false,
+       "level": "child",
+       "children": [
+        {
+         "t": "heading",
+         "w": "heading",
+         "id": "092277b",
+         "tag": "h3",
+         "titleCls": "elementor-heading-title elementor-size-default",
+         "html": "What I'd do next"
+        },
+        {
+         "t": "text",
+         "w": "text-editor",
+         "id": "7f93b5d",
+         "cls": "elementor-widget-laptop__width-inherit",
+         "html": "<ul><li>Rebuild the same site as headless WordPress with Astro, and compare speed and editing side by side</li><li>Route form and chat inquiries through an n8n workflow into a simple lead tracker</li></ul>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "box",
+   "id": "e52049a",
+   "layout": "flex",
+   "boxed": true,
+   "level": "parent",
+   "cls": "hjm-e-e52049a",
+   "attrs": {
+    "data-settings": "{\"background_background\":\"classic\"}"
+   },
+   "children": [
+    {
+     "t": "box",
+     "id": "59a5ac8",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "3f02574",
+       "tag": "span",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "NEXT PROJECT"
+      },
+      {
+       "t": "heading",
+       "w": "heading",
+       "id": "27b8ab1",
+       "tag": "h2",
+       "titleCls": "elementor-heading-title elementor-size-default",
+       "html": "Have a site to build or fix?"
+      },
+      {
+       "t": "text",
+       "w": "text-editor",
+       "id": "878897a",
+       "html": "Tell me about the project, or about a role you’re hiring for. I reply within one business day."
+      }
+     ]
+    },
+    {
+     "t": "box",
+     "id": "8791ac7",
+     "layout": "flex",
+     "boxed": false,
+     "level": "child",
+     "children": [
+      {
+       "t": "button",
+       "w": "button",
+       "id": "e2674d8",
+       "cls": "btn-primary btn-white",
+       "href": "/#contact",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "Let's talk"
+      },
+      {
+       "t": "button",
+       "w": "button",
+       "id": "60a0ce2",
+       "href": "/work/",
+       "linkCls": "elementor-button elementor-button-link elementor-size-sm",
+       "linkAttrs": {},
+       "text": "See all projects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": 2665,
+ "path": "/gbp-post-generator/",
+ "title": "GBP Post Generator",
+ "modified": "2026-11-17T04:28:30",
+ "seo": {
+  "title": "Free GBP Post Generator: AI Google Business Profile Posts | HJ Miranda",
+  "description": "Draft three Google Business Profile posts with AI in seconds. Every draft is checked for phone numbers, links and risky medical claims before you approve it.",
+  "robots": {
+   "index": true,
+   "follow": true
+  },
+  "ogTitle": "Free GBP Post Generator: AI Google Business Profile Posts | HJ Miranda",
+  "ogDescription": "Draft three Google Business Profile posts with AI in seconds. Every draft is checked for phone numbers, links and risky medical claims before you approve it.",
+  "ogImage": "wp:2026/11/gbp-post-generator-case-study-cover.webp",
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{SITE}/gbp-post-generator/",
+     "url": "{SITE}/gbp-post-generator/",
+     "name": "Free GBP Post Generator: AI Google Business Profile Posts | HJ Miranda",
+     "isPartOf": {
+      "@id": "{SITE}/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "{SITE}/gbp-post-generator/#primaryimage"
+     },
+     "image": {
+      "@id": "{SITE}/gbp-post-generator/#primaryimage"
+     },
+     "thumbnailUrl": "{SITE}/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+     "datePublished": "2026-11-17T04:25:27+00:00",
+     "dateModified": "2026-11-17T04:28:30+00:00",
+     "description": "Draft three Google Business Profile posts with AI in seconds. Every draft is checked for phone numbers, links and risky medical claims before you approve it.",
+     "breadcrumb": {
+      "@id": "{SITE}/gbp-post-generator/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "{SITE}/gbp-post-generator/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "{SITE}/gbp-post-generator/#primaryimage",
+     "url": "{SITE}/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+     "contentUrl": "{SITE}/wp-content/uploads/2026/11/gbp-post-generator-case-study-cover.webp",
+     "width": 1600,
+     "height": 1000,
+     "caption": "GBP post generator case study cover: a Google Business Profile post draft beside a guardrail checklist with every check passed and an Approved button"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "{SITE}/gbp-post-generator/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{SITE}/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "GBP Post Generator"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "{SITE}/#website",
+     "url": "{SITE}/",
+     "name": "HJ Miranda",
+     "description": "AI and Full-Stack Developer",
+     "publisher": {
+      "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{SITE}/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "{SITE}/#/schema/person/2e2fe2876d95faee36e3a57f839272d6",
+     "name": "HJ Miranda",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "url": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "contentUrl": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg",
+      "width": 140,
+      "height": 36,
+      "caption": "HJ Miranda"
+     },
+     "logo": {
+      "@id": "{SITE}/wp-content/uploads/2025/08/hj-logo.svg"
+     },
+     "sameAs": [
+      "{SITE}"
+     ]
+    }
+   ]
+  }
+ },
+ "bodyCls": "wp-singular page-template page-template-elementor_header_footer page page-id-2665 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child ally-default hello-elementor-default elementor-default elementor-template-full-width elementor-kit-5",
+ "main": {
+  "id": "content",
+  "class": "site-main hjm-main",
+  "tabindex": "-1"
+ },
+ "styles": [
+  "_wp-includes_css_dist_block-library_style.min.css",
+  "inline-global-styles-inline-css-5ceec2.css",
+  "plugins_contact-form-7_includes_css_styles.css",
+  "themes_hello-elementor_assets_css_reset.css",
+  "themes_hello-elementor_assets_css_theme.css",
+  "themes_hello-elementor_assets_css_header-footer.css",
+  "uploads_elementor_css_custom-frontend.min.css",
+  "uploads_elementor_css_post-5.css",
+  "uploads_elementor_css_post-1980.css",
+  "plugins_elementor_assets_css_widget-image.min.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_common.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_nav-menu.css",
+  "uploads_elementor_css_post-2158.css",
+  "plugins_elementor_assets_css_widget-heading.min.css",
+  "uploads_elementor_css_custom-widget-icon-list.min.css",
+  "uploads_elementor_css_base-desktop.css",
+  "uploads_elementor_css_base-mobile.css",
+  "themes_hello-elementor-child_style.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-search.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-offcanvas.css",
+  "plugins_elementskit-lite_widgets_init_assets_css_header-info.css",
+  "inline-hjm-a11y-493fde.css",
+  "inline-hjm-gbp-css-83bc8f.css",
+  "inline-inline-9e02a7.css",
+  "inline-hjm-dark-mode-089101.css",
+  "inline-hjm-extras-eda6a2.css",
+  "inline-hjm-menu-da8657.css",
+  "inline-hjm-home-6c3191.css",
+  "plugins_elementskit-lite_modules_elementskit-icon-pack_assets_css_ekiticons.css",
+  "inline-hjm-ai-7e6fe5.css"
+ ],
+ "layout": "html",
+ "html": "<section class=\"hjm-audit-page\" style=\"max-width:1200px;margin:0 auto;padding:calc(var(--hjm-hd-h,88px) + clamp(40px,6vw,80px)) 24px clamp(64px,8vw,120px)\">\n<p style=\"margin:0 0 18px;font:400 13px/1 'Geist Mono',ui-monospace,monospace;color:var(--hjm-cobalt,#2952E3)\">FREE TOOL · LOCAL SEO</p>\n<h1 style=\"margin:0 0 16px;max-width:18ch;font:600 clamp(2.5rem,4.44vw,4rem)/1.04 'Geist',system-ui,sans-serif;letter-spacing:-.035em;color:var(--hjm-ink,#0B0B0C)\">Google Business Profile post generator</h1>\n<p style=\"margin:0 0 40px;max-width:62ch;font-size:18px;line-height:1.6;color:var(--hjm-graphite,#4B4B52)\">Describe a local business and a service, and AI drafts three Google Business Profile posts. Every draft is checked against guardrails (no phone numbers, links or medical claims) and waits for a human to approve it. It’s a demo of the AI-assisted workflow I build for agencies.</p>\n<div class=\"hjm-gbp\" id=\"gbp-tool\">\n  <ol class=\"hjm-gbp-flow\" aria-label=\"How the automation works\">\n    <li><b>01</b><span>Approved photos</span><em>Client’s Drive folder</em></li>\n    <li class=\"on\"><b>02</b><span>AI drafts</span><em>3 posts per brief</em></li>\n    <li class=\"on\"><b>03</b><span>Guardrails</span><em>Checked automatically</em></li>\n    <li class=\"on\"><b>04</b><span>Human review</span><em>Approve, edit, copy</em></li>\n    <li><b>05</b><span>Publish</span><em>To Google</em></li>\n  </ol>\n  <p class=\"hjm-gbp-note\">This demo runs steps 2–4 live. In a full setup, step 1 reads the client’s image folder and step 5 publishes approved posts.</p>\n  <div class=\"hjm-gbp-grid\">\n    <form class=\"hjm-gbp-form\" novalidate=\"\">\n      <label>Business name<input name=\"name\" required=\"\" maxlength=\"80\" placeholder=\"Glow Med Spa\"></label>\n      <div class=\"two\">\n        <label>Business type<select name=\"type\"><option>Med spa</option><option>Dental practice</option><option>Wellness clinic</option><option>Chiropractor</option><option>Salon</option><option>Restaurant</option><option>Other local business</option></select></label>\n        <label>City<input name=\"city\" maxlength=\"60\" placeholder=\"Burlington, VT\"></label>\n      </div>\n      <label>Service or topic<input name=\"service\" required=\"\" maxlength=\"120\" placeholder=\"HydraFacial\"></label>\n      <label>Details or offer <small>optional</small><textarea name=\"details\" rows=\"3\" maxlength=\"500\" placeholder=\"New client special: $50 off your first HydraFacial in December.\"></textarea></label>\n      <div class=\"two\">\n        <label>Tone<select name=\"tone\"><option>Friendly</option><option>Professional</option><option>Playful</option></select></label>\n        <label>Extra brand rules <small>optional</small><input name=\"rules\" maxlength=\"400\" placeholder=\"Say “treatment”, never “procedure”\"></label>\n      </div>\n      <button type=\"submit\" class=\"go\"><span>Draft 3 posts</span><i aria-hidden=\"true\">✦</i></button>\n      <p class=\"fine\">Free demo · 5 runs per hour · nothing you type is published anywhere.</p>\n    </form>\n    <div class=\"hjm-gbp-out\" aria-live=\"polite\">\n      <div class=\"empty\"><div class=\"ghost\"><i></i><i></i><i></i></div><p>Your drafts appear here, each with a guardrail check and a review step.</p></div>\n    </div>\n  </div>\n</div>\n<script id=\"hjm-gbp-js\">\n(function(){\n  var root=document.getElementById('gbp-tool');if(!root||root.dataset.ready)return;root.dataset.ready=1;\n  var form=root.querySelector('form'),out=root.querySelector('.hjm-gbp-out'),btn=form.querySelector('.go'),BAN=[\"guarantee\",\"guaranteed\",\"cure\",\"cures\",\"permanent\",\"permanently\",\"risk-free\",\"risk free\",\"painless\",\"no side effects\",\"best in\",\"#1\",\"number one\",\"miracle\",\"instant results\",\"100%\",\"fda approved\"];\n  var CTA={BOOK:'Book',CALL:'Call now',LEARN_MORE:'Learn more',ORDER:'Order online',SIGN_UP:'Sign up'};\n  function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\"/g,'&quot;')}\n  function checks(body,title,city,cta){var len=body.length,low=(body+' '+title).toLowerCase(),c=[];\n    c.push(['len',len<=1500?(len<=900?'ok':'warn'):'fail',len.toLocaleString()+' / 1,500 characters'+(len>900&&len<=1500?' (shorter reads better)':'')]);\n    c.push(['phone',/(\\+?\\d[\\d\\s().-]{7,}\\d)/.test(body)?'fail':'ok','No phone number in the text (Google often rejects these)']);\n    c.push(['url',/(https?:\\/\\/|www\\.)/i.test(body)?'fail':'ok','No links in the text (use the button instead)']);\n    var hit=BAN.filter(function(w){return low.indexOf(w)>-1});\n    c.push(['claims',hit.length?'fail':'ok',hit.length?'Risky claim: “'+hit.join('”, “')+'”':'No guarantees or medical claims']);\n    c.push(['city',city&&body.toLowerCase().indexOf(city.toLowerCase())>-1?'ok':'warn',city?'Mentions '+city+' for local relevance':'Add a city for local relevance']);\n    c.push(['cta',cta?'ok':'warn','Has a call-to-action button']);return c}\n  function renderChecks(ul,c){ul.innerHTML=c.map(function(x){return '<li class=\"'+x[1]+'\"><i aria-hidden=\"true\">'+(x[1]==='ok'?'✓':x[1]==='warn'?'!':'✕')+'</i>'+esc(x[2])+'</li>'}).join('');\n    var bad=c.filter(function(x){return x[1]==='fail'}).length;ul.parentNode.querySelector('.score').className='score '+(bad?'fail':'ok');ul.parentNode.querySelector('.score').textContent=bad?bad+' to fix':'Ready for review'}\n  function card(p,i,d){var init=(d.name||'B').trim().charAt(0).toUpperCase();\n    return '<article class=\"post\" data-i=\"'+i+'\"><div class=\"gpost\"><div class=\"gh\"><span class=\"av\">'+esc(init)+'</span><span><b>'+esc(d.name)+'</b><small>Just now · '+(p.type==='offer'?'Offer':'Update')+'</small></span></div>'+\n      '<div class=\"img\"><span>📷 Photo from approved folder</span><em>'+esc(p.image_idea)+'</em></div>'+\n      (p.title?'<h4>'+esc(p.title)+'</h4>':'')+'<p class=\"body\" spellcheck=\"true\">'+esc(p.body)+'</p><span class=\"ctab\">'+esc(CTA[p.cta]||'Learn more')+'</span></div>'+\n      '<div class=\"review\"><div class=\"rh\"><span>Guardrails</span><span class=\"score\"></span></div><ul class=\"chk\"></ul>'+\n      '<div class=\"acts\"><button type=\"button\" class=\"ap\">Approve</button><button type=\"button\" class=\"ed\">Edit</button><button type=\"button\" class=\"cp\">Copy text</button></div></div></article>'}\n  form.addEventListener('submit',function(e){e.preventDefault();var fd=new FormData(form),data={};fd.forEach(function(v,k){data[k]=String(v).trim()});\n    if(data.name.length<2||data.service.length<3){out.innerHTML='<p class=\"err\">Add at least a business name and a service.</p>';return}\n    btn.disabled=true;btn.classList.add('busy');btn.querySelector('span').textContent='Drafting…';\n    out.innerHTML='<div class=\"loading\">'+[0,1,2].map(function(){return '<div class=\"sk\"><i></i><i></i><i></i><i></i></div>'}).join('')+'<p>Writing 3 drafts and checking them against the guardrails…</p></div>';\n    fetch('/wp-json/hjm/v1/gbp',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})}).then(function(x){\n      if(!x.ok||!x.j.posts){out.innerHTML='<p class=\"err\">'+esc(x.j.message||'Something went wrong. Try again.')+'</p>';return}\n      var d=x.j;out.innerHTML='<div class=\"posts\">'+d.posts.map(function(p,i){return card(p,i,d)}).join('')+'</div><p class=\"sum\"><b class=\"n\">0</b> of '+d.posts.length+' approved · edit any draft and the checks update as you type.</p>';\n      out.querySelectorAll('.post').forEach(function(el,i){var p=d.posts[i],ul=el.querySelector('.chk'),body=el.querySelector('.body'),title=el.querySelector('h4');renderChecks(ul,p.checks.map(function(c){return c}));\n        function re(){renderChecks(ul,checks(body.innerText.trim(),title?title.innerText:'',d.city,p.cta))}\n        el.querySelector('.ed').addEventListener('click',function(){var on=body.isContentEditable;body.contentEditable=on?'false':'true';this.textContent=on?'Edit':'Done';if(!on){body.focus();el.classList.remove('approved');upd()}});\n        body.addEventListener('input',re);\n        el.querySelector('.ap').addEventListener('click',function(){if(el.querySelector('.score.fail')){el.classList.add('shake');setTimeout(function(){el.classList.remove('shake')},500);return}el.classList.toggle('approved');this.textContent=el.classList.contains('approved')?'Approved ✓':'Approve';upd()});\n        el.querySelector('.cp').addEventListener('click',function(){var b=this,t=(title?title.innerText+'\\n\\n':'')+body.innerText.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy text'},1400)}).catch(function(){})});\n      });\n      function upd(){out.querySelector('.sum .n').textContent=out.querySelectorAll('.post.approved').length}\n    }).catch(function(){out.innerHTML='<p class=\"err\">Couldn’t reach the generator. Check your connection and try again.</p>'}).finally(function(){btn.disabled=false;btn.classList.remove('busy');btn.querySelector('span').textContent='Draft 3 posts'})});\n})();\n</script>\n\t\n<p style=\"margin:40px 0 0;font-size:16px;color:var(--hjm-graphite,#4B4B52)\">Curious how it works? <a href=\"/work/gbp-post-generator-case-study/\" style=\"color:var(--hjm-cobalt,#2952E3);font-weight:500\">Read how I built it, guardrails and all →</a></p>\n</section>"
+}

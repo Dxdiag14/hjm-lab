@@ -1,0 +1,26 @@
+---
+/**
+ * GenPage: the one template every page goes through.
+ * It takes a page's data (src/data/pages/*.json) and renders it:
+ *   - "elementor" pages: the node tree, through <Node />
+ *   - "html" pages (hand-coded Custom HTML): the HTML block as-is
+ * The shell (head, header, footer, CSS) comes from WpLayout.
+ */
+import WpLayout from "../layouts/WpLayout.astro";
+import Node from "./Node.astro";
+import { resolveHtml } from "../lib/images";
+
+interface Props {
+  page: any;
+}
+const { page } = Astro.props;
+---
+<WpLayout page={page}>
+  {page.layout === "elementor" ? (
+    <div class={page.root.cls} data-elementor-id={page.root.elementorId} data-elementor-type={page.root.elementorType}>
+      {page.nodes.map((n: any, i: number) => <Node node={n} eager={i === 0} />)}
+    </div>
+  ) : (
+    <Fragment set:html={await resolveHtml(page.html)} />
+  )}
+</WpLayout>
