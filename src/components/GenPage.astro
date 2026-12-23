@@ -8,6 +8,7 @@
  */
 import WpLayout from "../layouts/WpLayout.astro";
 import Node from "./Node.astro";
+import Popup from "./Popup.astro";
 import { resolveHtml } from "../lib/images";
 
 interface Props {
@@ -23,4 +24,5 @@ const { page } = Astro.props;
   ) : (
     <Fragment set:html={await resolveHtml(page.html)} />
   )}
+  {page.path === "/" && <Popup />}
 </WpLayout>

@@ -1,0 +1,41 @@
+---
+/**
+ * Homepage popup. The image, wording and button come from src/data/popup.json,
+ * so a normal popup update only touches that file and the image.
+ * Set "enabled" to false to turn it off. It opens once per browser tab.
+ */
+import popup from "../data/popup.json";
+import { optimize } from "../lib/images";
+
+const img = popup.enabled ? await optimize(popup.image, 520) : null;
+---
+{img && (
+  <dialog class="site-popup" id="site-popup" aria-labelledby="site-popup-title">
+    <form method="dialog"><button class="close" aria-label="Close popup">&times;</button></form>
+    <img src={img.src} srcset={img.srcset} sizes={img.sizes} width={img.width} height={img.height} alt={popup.imageAlt} />
+    <div class="body">
+      <h2 id="site-popup-title">{popup.heading}</h2>
+      <p>{popup.text}</p>
+      <a href={popup.buttonHref}>{popup.buttonText}</a>
+    </div>
+  </dialog>
+  <script is:inline>
+    (function (d) {
+      try { if (sessionStorage.getItem("popup-seen")) return; sessionStorage.setItem("popup-seen", "1"); } catch (e) {}
+      d.showModal();
+      d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    })(document.getElementById("site-popup"));
+  </script>
+)}
+
+<style>
+  .site-popup { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 24px; overflow: auto; background: #fff; color: #4b4b52; font-family: Geist, system-ui, sans-serif; }
+  .site-popup::backdrop { background: rgba(11, 11, 12, 0.6); }
+  .site-popup img { display: block; width: 100%; height: auto; }
+  .site-popup .body { padding: 28px; }
+  .site-popup h2 { margin: 0 0 10px; font-size: 28px; line-height: 1.15; letter-spacing: -0.03em; font-weight: 600; color: #0b0b0c; }
+  .site-popup p { margin: 0 0 22px; font-size: 17px; line-height: 1.55; }
+  .site-popup a { display: inline-block; padding: 14px 24px; border-radius: 999px; background: #0b0b0c; color: #fff; font-weight: 500; text-decoration: none; }
+  .site-popup .close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #fff; color: #0b0b0c; font-size: 26px; line-height: 1; cursor: pointer; }
+  .site-popup .close:hover, .site-popup .close:focus-visible { background: #0b0b0c; color: #fff; }
+</style>

@@ -1,0 +1,9 @@
+{
+ "enabled": true,
+ "image": "wp:2026/12/practice-popup-1.webp",
+ "imageAlt": "Sample image 1",
+ "heading": "Sample popup heading",
+ "text": "This is the first version of the sample popup text.",
+ "buttonText": "See services",
+ "buttonHref": "/services/"
+}
