@@ -62,27 +62,21 @@
       "label": "Main menu",
       "items": [
        {
-        "text": "Work",
-        "href": "/work/",
-        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2260 nav-item elementskit-mobile-builder-content",
-        "aCls": "ekit-menu-nav-link"
-       },
-       {
         "text": "Services",
         "href": "/services/",
         "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2746 nav-item elementskit-mobile-builder-content",
         "aCls": "ekit-menu-nav-link"
        },
        {
-        "text": "Case studies",
-        "href": "/case-studies/",
-        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2651 nav-item elementskit-mobile-builder-content",
+        "text": "Work",
+        "href": "/work/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2260 nav-item elementskit-mobile-builder-content",
         "aCls": "ekit-menu-nav-link"
        },
        {
-        "text": "Tools",
-        "href": "/tools/",
-        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1230 nav-item elementskit-mobile-builder-content",
+        "text": "Case studies",
+        "href": "/case-studies/",
+        "liCls": "menu-item menu-item-type-post_type menu-item-object-page menu-item-2651 nav-item elementskit-mobile-builder-content",
         "aCls": "ekit-menu-nav-link"
        },
        {
