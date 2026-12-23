@@ -193,7 +193,7 @@
        "id": "1036a11",
        "tag": "div",
        "titleCls": "elementor-heading-title elementor-size-default",
-       "html": "WORK · 16 PROJECTS"
+       "html": "WORK · 15 PROJECTS"
       },
       {
        "t": "heading",
@@ -1318,93 +1318,6 @@
            "id": "d97ccce",
            "cls": "text-link",
            "href": "https://dckettlebellclub.com/",
-           "linkCls": "elementor-button elementor-button-link elementor-size-sm",
-           "linkAttrs": {
-            "target": "_blank"
-           },
-           "text": "Visit site"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "t": "box",
-       "id": "1274ec1",
-       "layout": "flex",
-       "boxed": false,
-       "level": "child",
-       "cls": "hjm-card cat-webflow",
-       "attrs": {
-        "data-settings": "{\"background_background\":\"classic\"}"
-       },
-       "children": [
-        {
-         "t": "image",
-         "w": "image",
-         "id": "5629704",
-         "img": {
-          "src": "wp:2026/10/Csell.webp",
-          "alt": "Csell Shopify app marketing website built in Webflow",
-          "width": 800,
-          "height": 248,
-          "cls": "attachment-large size-large"
-         }
-        },
-        {
-         "t": "box",
-         "id": "4bc8996",
-         "layout": "flex",
-         "boxed": false,
-         "level": "child",
-         "children": [
-          {
-           "t": "box",
-           "id": "576de74",
-           "layout": "flex",
-           "boxed": false,
-           "level": "child",
-           "children": [
-            {
-             "t": "heading",
-             "w": "heading",
-             "id": "c525ed5",
-             "cls": "tag-badge",
-             "tag": "span",
-             "titleCls": "elementor-heading-title elementor-size-default",
-             "html": "Webflow"
-            },
-            {
-             "t": "heading",
-             "w": "heading",
-             "id": "5a2916c",
-             "cls": "tag-badge",
-             "tag": "span",
-             "titleCls": "elementor-heading-title elementor-size-default",
-             "html": "SaaS"
-            }
-           ]
-          },
-          {
-           "t": "heading",
-           "w": "heading",
-           "id": "0b7f9b3",
-           "tag": "h2",
-           "titleCls": "elementor-heading-title elementor-size-default",
-           "html": "Csell"
-          },
-          {
-           "t": "text",
-           "w": "text-editor",
-           "id": "e6d3db4",
-           "html": "Webflow work on a Shopify app’s marketing site: new pages, new features and new client entries."
-          },
-          {
-           "t": "button",
-           "w": "button",
-           "id": "3ff7792",
-           "cls": "text-link",
-           "href": "https://www.csell.io/",
            "linkCls": "elementor-button elementor-button-link elementor-size-sm",
            "linkAttrs": {
             "target": "_blank"
