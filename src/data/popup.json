@@ -1,9 +1,9 @@
 {
  "enabled": true,
- "image": "wp:2026/12/practice-popup-1.webp",
- "imageAlt": "Sample image 1",
- "heading": "Sample popup heading",
- "text": "This is the first version of the sample popup text.",
- "buttonText": "See services",
- "buttonHref": "/services/"
+ "image": "wp:2026/12/practice-popup-2.webp",
+ "imageAlt": "Sample image 2",
+ "heading": "Updated popup heading",
+ "text": "This is the new popup text. The image, heading, text and button were all changed.",
+ "buttonText": "Plan my project",
+ "buttonHref": "/start-a-project/"
 }
