@@ -13,7 +13,18 @@ html:has(.hjm-nav-toggle:checked){overflow:hidden}
 html:has(.hjm-nav-toggle:checked) .elementskit-menu-hamburger.hjm-burger::before{transform:rotate(45deg)!important}
 html:has(.hjm-nav-toggle:checked) .elementskit-menu-hamburger.hjm-burger::after{transform:rotate(-45deg)!important}
 html:has(.hjm-nav-toggle:checked) .main-hd{background:transparent!important;box-shadow:none!important}
-@media (min-width:1025px){.hjm-nav{display:none}}
+/* The hamburger is a <label> here, not a <button>, so the WordPress rule that hides it on desktop misses it */
+@media (min-width:1025px){.hjm-nav,label.hjm-burger{display:none}}
+
+/* Frosted header after scrolling (WpLayout adds is-header-scrolled).
+   The blur sits on ::before: on the header itself it would trap the full-screen mobile menu inside the header. */
+html:not(.hjm-nav-open) body .main-hd.is-header-scrolled{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+.main-hd.is-header-scrolled::before{content:""!important;position:absolute;inset:0;z-index:-1;width:auto;height:auto;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.86) 0%,rgba(255,255,255,.66) 100%);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 6px 14px -12px rgba(11,11,12,.14)}
+
+/* Homepage stats: 3 items, but WordPress set 4 columns. Stacked on phones. */
+.elementor-1840 .elementor-element.hjm-e-eb1a623{--e-con-grid-template-columns:repeat(3,1fr)}
+.hjm-e-eb1a623 .elementor-image-box-content{text-align:center}
+@media (max-width:767px){.elementor-1840 .elementor-element.hjm-e-eb1a623{--e-con-grid-template-columns:1fr}}
 
 /* Blocks WordPress faded in on scroll with JS: show them straight away */
 .hjm-ab .card,.hjm-exp-row.reveal-in{opacity:1;transform:none}

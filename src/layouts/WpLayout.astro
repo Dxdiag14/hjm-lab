@@ -68,6 +68,10 @@ const gtm = import.meta.env.PUBLIC_GTM_ID;
             {site.header.nodes.map((n: any) => <Node node={n} />)}
           </div>
         </div>
+        {/* Marks the header once the page is scrolled; the frosted look is in no-js.css */}
+        <script is:inline>
+          (function(h){if(!h)return;function f(){h.classList.toggle("is-header-scrolled",window.scrollY>10)}addEventListener("scroll",f,{passive:true});f()})(document.querySelector(".main-hd"));
+        </script>
       </>
     )}
 
