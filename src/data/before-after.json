@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Category A",
+  "sets": [
+   {
+    "before": "wp:2026/12/practice-a-1-before.webp",
+    "after": "wp:2026/12/practice-a-1-after.webp",
+    "alt": "Category A, set 1"
+   },
+   {
+    "before": "wp:2026/12/practice-a-2-before.webp",
+    "after": "wp:2026/12/practice-a-2-after.webp",
+    "alt": "Category A, set 2"
+   }
+  ]
+ },
+ {
+  "name": "Category B",
+  "sets": [
+   {
+    "before": "wp:2026/12/practice-b-1-before.webp",
+    "after": "wp:2026/12/practice-b-1-after.webp",
+    "alt": "Category B, set 1"
+   },
+   {
+    "before": "wp:2026/12/practice-b-2-before.webp",
+    "after": "wp:2026/12/practice-b-2-after.webp",
+    "alt": "Category B, set 2"
+   }
+  ]
+ },
+ {
+  "name": "Category C",
+  "sets": [
+   {
+    "before": "wp:2026/12/practice-c-1-before.webp",
+    "after": "wp:2026/12/practice-c-1-after.webp",
+    "alt": "Category C, set 1"
+   }
+  ]
+ }
+]

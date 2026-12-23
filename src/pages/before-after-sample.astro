@@ -1,0 +1,57 @@
+---
+/**
+ * Practice before and after gallery (sample, hidden from Google).
+ * Categories and images come from src/data/before-after.json: adding images to
+ * a category means adding a set there. The category buttons work without
+ * JavaScript: each one is a radio button that shows its own panel.
+ */
+import WpLayout from "../layouts/WpLayout.astro";
+import { simplePage } from "../lib/simple-page";
+import { optimize } from "../lib/images";
+import categories from "../data/before-after.json";
+
+const page = simplePage({ path: "/before-after-sample/", title: "Before and after (sample)", eyebrow: "", heading: "", body: "" });
+const groups = await Promise.all(categories.map(async (c) => ({
+  name: c.name,
+  sets: await Promise.all(c.sets.map(async (s) => ({ alt: s.alt, before: await optimize(s.before, 450), after: await optimize(s.after, 450) })))
+})));
+---
+<WpLayout page={page}>
+  <section class="ba">
+    <h1>Before and after</h1>
+    <p>Sample gallery with placeholder images. Pick a category.</p>
+    {groups.map((g, i) => (
+      <Fragment>
+        <input type="radio" name="ba" id={`ba-${i}`} checked={i === 0} />
+        <label for={`ba-${i}`}>{g.name}</label>
+      </Fragment>
+    ))}
+    {groups.map((g) => (
+      <div class="panel" role="group" aria-label={g.name}>
+        {g.sets.map((s) => (
+          <figure>
+            <img {...s.before} alt={`${s.alt}, before`} loading="lazy" />
+            <img {...s.after} alt={`${s.alt}, after`} loading="lazy" />
+          </figure>
+        ))}
+      </div>
+    ))}
+  </section>
+</WpLayout>
+
+<style>
+  .ba { max-width: 1200px; margin: 0 auto; padding: calc(var(--hjm-hd-h, 88px) + clamp(40px, 6vw, 80px)) 24px clamp(64px, 8vw, 120px); font-family: Geist, system-ui, sans-serif; color: #4b4b52; }
+  .ba h1 { margin: 0 0 16px; font-size: clamp(2.5rem, 4.44vw, 4rem); line-height: 1.04; letter-spacing: -0.035em; font-weight: 600; color: #0b0b0c; }
+  .ba > p { margin: 0 0 28px; font-size: 18px; }
+  .ba input { position: absolute; opacity: 0; }
+  .ba label { display: inline-block; margin: 0 8px 12px 0; padding: 12px 22px; border: 1px solid #d6d6d3; border-radius: 999px; color: #0b0b0c; cursor: pointer; }
+  .ba input:checked + label { background: #0b0b0c; border-color: #0b0b0c; color: #fff; }
+  .ba input:focus-visible + label { outline: 2px solid #2952e3; outline-offset: 3px; }
+  .panel { display: none; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 20px; }
+  .ba input:nth-of-type(1):checked ~ .panel:nth-of-type(1),
+  .ba input:nth-of-type(2):checked ~ .panel:nth-of-type(2),
+  .ba input:nth-of-type(3):checked ~ .panel:nth-of-type(3) { display: grid; }
+  .panel figure { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 0; border-radius: 20px; overflow: hidden; }
+  .panel img { display: block; width: 100%; height: auto; border-radius: 0; }
+  @media (max-width: 767px) { .panel { grid-template-columns: 1fr; } }
+</style>

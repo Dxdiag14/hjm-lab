@@ -12,7 +12,7 @@ const noindex = readdirSync("./src/data/pages")
   .map((f) => JSON.parse(readFileSync(`./src/data/pages/${f}`, "utf8")))
   .filter((p) => !p.seo.robots.index)
   .map((p) => new URL(p.path, SITE).href);
-const hidden = [...noindex, ...["/404/", "/thank-you/", "/message-failed/"].map((p) => new URL(p, SITE).href)];
+const hidden = [...noindex, ...["/404/", "/before-after-sample/", "/thank-you/", "/message-failed/"].map((p) => new URL(p, SITE).href)];
 
 // Fully static: every page is plain HTML built once at deploy time.
 export default defineConfig({
