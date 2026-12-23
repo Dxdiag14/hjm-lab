@@ -26,9 +26,17 @@ const projects = await read("src/content/wp/projects.json");
 const r = (source, destination, extra = {}) => ({ source, destination, permanent: true, ...extra });
 const redirects = [];
 
+// Pages deleted on purpose: old path -> the page that replaces it.
+// Delete the page's file in src/data/pages/ too, then run npm run wp:redirects.
+const DELETED_PAGES = {
+  "/new-project/": "/tools/"
+};
+for (const [from, to] of Object.entries(DELETED_PAGES)) redirects.push(r(from, to));
+
 // Old ID-based links (WordPress shortlinks, old shares): /?page_id=2690 -> /about/
 for (const p of pages) {
-  const path = new URL(p.link).pathname;
+  const oldPath = new URL(p.link).pathname;
+  const path = DELETED_PAGES[oldPath] ?? oldPath; // straight to the new page, not via the deleted one
   redirects.push(r("/", path, { has: [{ type: "query", key: "page_id", value: String(p.id) }] }));
   redirects.push(r("/", path, { has: [{ type: "query", key: "p", value: String(p.id) }] }));
 }

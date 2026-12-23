@@ -7,6 +7,11 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/new-project/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
       "source": "/",
       "destination": "/work/agency-os-case-study/",
       "permanent": true,
@@ -464,7 +469,7 @@
     },
     {
       "source": "/",
-      "destination": "/new-project/",
+      "destination": "/tools/",
       "permanent": true,
       "has": [
         {
@@ -476,7 +481,7 @@
     },
     {
       "source": "/",
-      "destination": "/new-project/",
+      "destination": "/tools/",
       "permanent": true,
       "has": [
         {
