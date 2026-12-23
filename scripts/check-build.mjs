@@ -10,11 +10,12 @@
  */
 import { readFile, readdir, stat } from "node:fs/promises";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import { match, compile } from "path-to-regexp";
 import * as cheerio from "cheerio";
 
-const ROOT = new URL("..", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const DIST = join(ROOT, "dist");
 const vercel = JSON.parse(await readFile(join(ROOT, "vercel.json"), "utf8"));
 const oldUrls = JSON.parse(await readFile(join(ROOT, "src/content/wp/old-urls.json"), "utf8"));
@@ -72,7 +73,7 @@ const rows = [];
 for await (const file of htmlFiles(DIST)) {
   const html = await readFile(file, "utf8");
   const $ = cheerio.load(html);
-  const page = "/" + file.slice(DIST.length + 1).replace(/index\.html$/, "");
+  const page = "/" + file.slice(DIST.length + 1).replaceAll("\\", "/").replace(/index\.html$/, "");
 
   const refs = new Set();
   $("a[href], link[href]:not([rel=canonical])").each((_, e) => refs.add($(e).attr("href")));
