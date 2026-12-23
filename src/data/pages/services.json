@@ -4,14 +4,14 @@
  "title": "Services & Pricing",
  "modified": "2026-11-24T12:25:39",
  "seo": {
-  "title": "Services & Pricing - HJ Miranda",
-  "description": "Services &amp; pricing Fast, findable websites for local businesses. Clear packages and fixed prices. I build and fix WordPress sites for clinics, med spas and local businesses, then keep them fast, secure and visible on Google every month. Get a free website audit → Plan your project 4+ yearsbuilding WordPress sites for U.S. agencies 6s [&hellip;]",
+  "title": "WordPress Website Services & Pricing | HJ Miranda",
+  "description": "Clear packages and fixed prices. I build, fix and maintain fast, secure WordPress sites for clinics, med spas and local businesses.",
   "robots": {
    "index": true,
    "follow": true
   },
-  "ogTitle": "Services & Pricing - HJ Miranda",
-  "ogDescription": "Services &amp; pricing Fast, findable websites for local businesses. Clear packages and fixed prices. I build and fix WordPress sites for clinics, med spas and local businesses, then keep them fast, secure and visible on Google every month. Get a free website audit → Plan your project 4+ yearsbuilding WordPress sites for U.S. agencies 6s [&hellip;]",
+  "ogTitle": "WordPress Website Services & Pricing | HJ Miranda",
+  "ogDescription": "Clear packages and fixed prices. I build, fix and maintain fast, secure WordPress sites for clinics, med spas and local businesses.",
   "ogImage": "wp:2026/10/og-image-1200x630-1.jpg",
   "schema": {
    "@context": "https://schema.org",
@@ -20,7 +20,7 @@
      "@type": "WebPage",
      "@id": "{SITE}/services/",
      "url": "{SITE}/services/",
-     "name": "Services & Pricing - HJ Miranda",
+     "name": "WordPress Website Services & Pricing | HJ Miranda",
      "isPartOf": {
       "@id": "{SITE}/#website"
      },
